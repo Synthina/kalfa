@@ -104,7 +104,7 @@ milfoy | Hazır yufka ile katman :: Yufkaları eritilmiş tereyağıyla fırçal
 choux | Sıkıp dondur :: Choux'yu tepsiye sık, dondur, poşete al. İstediğin zaman donuk hâlde fırına koy, 5 dakika fazla pişir.
 custard | Mikrodalgada pastacı kreması :: Bütün malzemeyi cam kapta çırp, 1 dakikalık turlarla ısıt, her tur arası çırp. 4-6 dakikada koyulaşır, dibi tutmaz.
 custard | Termometre :: Anglaise'yi göz kararı değil termometreyle 82 °C'de durdurmak işi tümüyle kolaylaştırır.
-mereng | İsviçre merengi :: Yeni başlıyorsan İsviçre merengi yap. Ak ve şekeri ben-mari'de ısıtıp çırpmak şeker eritme derdini bitirir ve dayanıklı köpük verir.
+mereng | İsviçre merengi :: Yeni başlıyorsan İsviçre merengi yap. Ak ve şekeri ben-mari'de 71 °C'ye ısıtıp çırpmak şeker eritme derdini bitirir ve dayanıklı köpük verir.
 cikolata | Mikrodalga temperi :: İyi temperlenmiş çikolatayı 15 saniyelik turlarla, her tur arası karıştırarak erit. Bitterde 32 °C'yi hiç geçirmezsen kristaller bozulmaz, temperli kalır.
 ganache | Bekle, sonra karıştır :: Sıcak kremayı çikolatanın üstüne dök, 1-2 dakika dokunma, sonra ortadan başlayarak karıştır. Daha pürüzsüz sonuç için el blenderı kullan.
 seker-asamalari | Termometre :: Soğuk su testleri yerine dijital termometre al. Şeker işindeki hataların çoğu ortadan kalkar.
@@ -155,7 +155,7 @@ tat-aroma | Umami kaşığı :: Yavan kalan tencereye bir çay kaşığı soya s
 tasinan-isi | Erken çıkar, beklet :: Biftekte 3-4 °C, büyük rostoda 6-8 °C erken çıkar. Pişmeyi dinlenme bitirir, sen bu sürede sosu yaparsın.
 su-aktivitesi | Yumuşayanı fırında canlandır :: Nem çekmiş kraker, cips ya da kızarmış ekmeği 150 °C fırında 5 dakika tut; soğuyunca yeniden çıtır olur.
 cartouche | Katlayarak kes :: Yağlı kâğıdı ikiye, sonra üçgen hâlinde birkaç kez katla. Ucunu tencerenin ortasına koy, kenarın hizasından kes, ucu biraz kırp. Açınca delikli daire hazırdır.
-kurleme | Gravlax ile başla :: Somon filetoyu eşit tuz-şeker karışımıyla kapla, ağırlık koy, dolapta 24-48 saat beklet. Kürlemenin en kolay ve en güvenli girişidir.
+kurleme | Gravlax ile başla :: Somon filetoyu eşit tuz-şeker karışımıyla kapla, ağırlık koy, dolapta 24-48 saat beklet. Kürlemenin en kolay girişidir. Tuz paraziti güvenle öldürmez: önce -20 °C'de en az 24 saat dondurulmuş balık kullan.
 koji-garum | Beyaz miso marinasyonu :: Shio koji yoksa beyaz misoyu biraz mirin ve suyla aç, balık ya da tavuğa sür, birkaç saat beklet. Benzer enzim ve umami etkisini verir.
 jellestiriciler | Ksantanı yağda aç :: Ksantanı az yağla ya da şekerle karıştırıp sonra sıvıya ekle; topaklanmaz. Ölçü için ucuz bir 0,01 g hassas terazi al.
 kurelestirme | Agar incisi :: Agarlı sıcak sıvıyı damlalık ya da şırıngayla buz gibi soğuk yağa damlat; damlalar inerken jöleleşip inci olur. Süz, durula. Kimyasal banyo gerekmez.

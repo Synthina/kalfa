@@ -195,7 +195,7 @@ TABLO=[
 {id:'yumurta-sure',ad:'Yumurta süreleri',bas:['Süre (kaynar su)','Ak','Sarı'],sat:[
 ['5 dk','Yeni tutmuş','Tamamen akışkan'],['6 dk','Yumuşak','Akışkan'],['7 dk','Tutmuş','Reçel gibi'],['8 dk','Tutmuş','Ortası nemli'],['9 dk','Sert','Yumuşak katı'],['10-11 dk','Sert','Katı, açık sarı'],['13 dk+','Lastik','Yeşil halka başlar']]},
 {id:'saklama',ad:'Buzdolabı ömrü (0-4 °C)',bas:['Ürün','Süre'],sat:[
-['Çiğ kıyma, çiğ kümes, sakatat','1-2 gün'],['Çiğ bütün parça et','3-5 gün'],['Çiğ balık','1-2 gün, buz üstünde'],['Pişmiş yemek','3-4 gün'],['Pişmiş pilav','1-2 gün'],['Fond','3-4 gün; dondurucuda 3-6 ay'],['Çiğ yumurtalı mayonez','2-4 gün'],['Sarımsaklı/otlu yağ','3-4 gün'],['Pastacı kreması','2-3 gün'],['Laktik turşu','aylar']]}
+['Çiğ kıyma, çiğ kümes, sakatat','1-2 gün'],['Çiğ bütün parça et','3-5 gün'],['Çiğ balık','1-2 gün, buz üstünde'],['Pişmiş yemek','3-4 gün'],['Pişmiş pilav','1-2 gün'],['Fond','3-4 gün; dondurucuda 3-6 ay'],['Ev mayonezi (pastörize yumurta)','3-4 gün'],['Sarımsaklı/otlu yağ','3-4 gün'],['Pastacı kreması','2-3 gün'],['Laktik turşu','aylar']]}
 ];
 
 /* Kitaplık: gerçek kitaplar. "Ne için" sütunu özgün özetimizdir. */

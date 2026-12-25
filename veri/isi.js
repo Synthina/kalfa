@@ -218,7 +218,7 @@ Havuç, arpacık soğan, şalgam ve kestanede klasiktir. Renksiz hâli glacer à
 Soğuk tütsü pişirmez (25-30 °C altı), önceden kür gerektirir ve güvenlik açısından ciddi bilgi ister. Sıcak tütsü hem pişirir hem tütsüler.
 ~ Duman bileşikleri nemli ve hafif yapışkan yüzeye (pellicle) tutunur. Kürden sonra yüzeyi kurutup bu tabakayı oluşturmak eşit renk sağlar. İnce mavi duman iyi, yoğun beyaz duman acıdır.
 = Soğuk tütsü :: 15-28 °C, saatler-günler
-= Sıcak tütsü :: 65-110 °C
+= Sıcak tütsü (et, kümes) :: ortam 107-149 °C; içi yine güvenli sıcaklığa ulaşmalı (kümes 74 °C, kıyma 71 °C)
 = Döş (brisket) :: 107-121 °C ortam, iç 93-96 °C
 = Odun :: meşe, kayın, elma, kiraz; reçineli çam olmaz
 + Yüzey maun rengi, koku tatlı; dilde acı film yok.
@@ -276,7 +276,8 @@ Sos makarnanın üstüne dökülmez, makarna sosun içinde pişmesini tamamlar. 
 = Kayısı :: 7-7,5 dakika
 = Katı :: 10-11 dakika
 = Onsen :: 63-64 °C'de 45-60 dakika
-= Ajitasyonlu scramble :: 68-72 °C, kısık ateş, sürekli karıştırma
+= Ajitasyonlu scramble :: 71-72 °C, kısık ateş, sürekli karıştırma
+= Resmî güvenli değer :: yumurtalı yemekte 71 °C, sarı ve ak katı. Rafadan, kayısı ve akışkan sarı için pastörize yumurta seç
 + Katı yumurtada sarının çevresinde yeşil halka yok.
 - Yeşil halka :: fazla pişme; demir ve kükürt birleşir. Süreyi kıs, buzda şokla.
 - Soyulmayan yumurta :: çok tazedir ya da soğuk suda başlanmıştır. Bir haftalık yumurtayı kaynar suya koy.
@@ -356,7 +357,7 @@ Demi-glace, klasikte espagnole ile kahverengi fondun birlikte yarıya çektirilm
 > Yumurta sarısını hafif ısıyla köpürtüp tereyağını damla damla yedirerek kurulan sıcak emülsiyon.
 ~ Sarı 60-65 °C'de hava tutup koyulaşır, 70 °C'ye yaklaşınca yumurta tanelenir. Yani bütün iş on derecelik bir pencerede olur. Asit bu pencereyi biraz genişletir.
 = Oran :: 1 sarı : 60-80 g sade ya da erimiş tereyağı
-= Sabayon :: 60-65 °C
+= Sabayon :: 60-65 °C; resmî güvenli değer 71 °C olduğu için pastörize sarı kullan
 = Tereyağı :: 50-60 °C
 = Bekletme :: 60 °C üstü, en çok 2 saat
 + Kaşıktan kalın şerit hâlinde akar, hacimli ve parlaktır.
@@ -394,7 +395,7 @@ Monter au beurre aynı hareketin sos bitirme hâlidir: ateşten alınan sosa so�
 Gerçek aioli yalnızca sarımsak, tuz ve zeytinyağıdır; emülgatör sarımsaktır. Restoranda aioli denilenin çoğu sarımsaklı mayonezdir.
 = Oran :: 1 sarı : 150-200 ml yağ : 10-15 ml asit, 1 çay kaşığı hardal
 = Yağ :: nötr yağ; sızma zeytinyağı blenderda acılaşır, sonda elle ekle
-= Güvenlik :: pastörize yumurta ya da sarıyı asitle 60 °C'de birkaç dakika tut; buzdolabında 3-4 gün
+= Güvenlik :: pastörize yumurta kullan. Sade sarının pastörizasyonu 61 °C'de 3,5 ya da 60 °C'de 6,2 dakikadır; "birkaç dakika" yetmez. Buzdolabında 3-4 gün
 + Çırpıcıda tepe yapar.
 - Kesilme :: yeni kaba 1 çay kaşığı su ve hardal koy, kesik sosu damla damla ekle.
 ! Nötr yağın yerine tütsülenmiş yağ, sade yağ, kızarmış tavuk yağı koy. Teknik aynı, imza senin.

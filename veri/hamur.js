@@ -96,8 +96,8 @@ Anglaise nişastasızdır: 82-84 °C'yi geçerse yumurta kesilir. Pâtissière n
 # mereng | Mereng | beze, meringue, yumurta akı köpüğü, isviçre mereng, italyan mereng | 2 | oran:Şeker 2;Ak 1 | french swiss italian meringue
 > Yumurta akına hava ve şeker katıp dayanıklı köpük kurmak.
 ~ Çırpma proteini açar, açılan protein hava kabarcığının çevresini sarar. Asit (krem tartar, limon) bağların aşırı sıkılaşmasını engeller. Yağ köpüğü söndürür; tek damla sarı yeter.
-= Fransız :: çiğ ak + şeker; en hafif, en kırılgan
-= İsviçre :: ben-mari 60-70 °C, sonra çırp; yoğun
+= Fransız :: çiğ ak + şeker; en hafif, en kırılgan. Pişmeyecekse pastörize ak kullan
+= İsviçre :: ben-mari'de 71 °C'ye getir, sonra çırp; yoğun
 = İtalyan :: 118-121 °C şurup; en dayanıklı
 = Oran :: sert beze için 2 şeker : 1 ak
 = Kurutma :: 80-100 °C, 1,5-3 saat
@@ -217,14 +217,14 @@ Klasik salamura yoğun ve kısa sürelidir, süre kaçarsa tuzlu olur. Denge sal
 > Tuz, şeker, zaman ve gerektiğinde nitritle eti dönüştürmek ve korumak.
 Gravlax, pastırma, pancetta, bresaola ve sucuk aynı ailedendir. Kısa kürler (balık) bir-iki günde biter; kuru kürler haftalar sürer ve nem denetimi ister.
 ~ Tuz suyu çeker ve su aktivitesini düşürür. Nitrit botulinum'u engeller, pembe rengi ve kendine özgü kür tadını verir. Enzimler proteini parçalayıp umami üretir.
-= Gravlax :: balığın %3-4'ü tuz, %2-3'ü şeker, 24-48 saat
+= Gravlax :: balığın %3-4'ü tuz, %2-3'ü şeker, 24-48 saat; parazit için önce -20 °C'de en az 24 saat (merkezde) dondurulmuş balık
 = Denge kürü :: %2,5-3 tuz
 = Kür tuzu (%6,25 nitritli) :: kg ete 2,5 g; tam tart, göz kararı asla
 = Kurutma :: 10-14 °C, %70-80 nem, %30-40 ağırlık kaybına kadar
 + Kesit eşit renkli, ortası yumuşak ama çiğ değil.
 - Dış kabuğun sertleşmesi :: nem düşük, iç kurumaz. Vakumlayıp bir hafta dinlendir.
 - Nitriti atlamak :: hava almayan sucuk ve fermente ürünlerde ciddi botulizm riski.
-! Kürlemeye yumurta sarısıyla başla: tuz-şeker yatağında 24 saat, sonra kurut. Peynir gibi rendelenir, riski az, öğrettiği çoktur.
+! Kürlemeye pastörize yumurta sarısıyla başla: tuz-şeker yatağında 24 saat, sonra kurut. Peynir gibi rendelenir, öğrettiği çoktur. Kür, çiğ sarıyı pişmiş saydırmaz.
 ? Yumurta sarısını tuz-şekerde, soya sosunda ve misoda kürle.
 
 # laktik-ferment | Laktik fermentasyon | fermentasyon, fermente, lakto, turşu, kimchi, sauerkraut | 2 | egri:ferment | lacto fermentation vegetables noma
@@ -232,14 +232,14 @@ Gravlax, pastırma, pancetta, bresaola ve sucuk aynı ailedendir. Kısa kürler 
 Sirkeli turşu bir asit banyosudur, fermente değildir. Laktik turşuda asidi bakteri üretir; tat daha yuvarlak, canlı ve derindir.
 ~ Tuz istenmeyen mikropları frenler, tuza dayanan laktobasillere yer açar. pH 4,6'nın altına indikçe ürün güvenli bölgeye girer.
 = Tuz :: sebzenin %2-2,5'i; su ile yapılıyorsa su + sebze toplamının %2-3'ü
-= Sıcaklık :: 18-22 °C
-= Süre :: 5-21 gün, tadına göre
+= Sıcaklık :: 15-23 °C; 26 °C'nin üstünde yumuşar ve bozulabilir
+= Süre :: lahanada 21-23 °C'de 3-4 hafta, 15-18 °C'de 6 haftaya kadar; daha erken yiyeceksen pH'ı ölç
 = Hedef :: pH 4,0 ve altı
 + Kabarcık, hoş ekşi koku, bulanık sıvı.
 - Yüzeyde beyaz ince film (kahm) :: zararsız, al. Tüylü ve renkli küf: at.
 - Sebzenin yüzmesi :: hava teması küf yapar. Ağırlıkla bastır.
 ! Meyvede de çalışır: %2 tuzlu erik, yaban mersini, kayısı. Suyu bitmiş tabaklara asit ve umami olarak girer.
-? Aynı lahanayı %1,5, %2,5 ve %4 tuzla kur. Hız, doku ve tat farkını haftalık yaz.
+? Aynı lahanayı %2,5, %3 ve %4 tuzla kur; tuzu daha aza indirme, tuz zararlı mikropları frenler. Hız, doku ve tat farkını haftalık yaz.
 
 # koji-garum | Koji, miso ve garum | koji, miso, garum, shoyu, shio koji, balık sosu | 4 | egri:koji | koji miso garum fermentation chef
 > Aspergillus oryzae küfünün enzimleriyle protein ve nişastayı umami ve tatlılığa dönüştürmek.
@@ -284,7 +284,7 @@ Koji; sake, soya sosu, miso ve mirinin ortak başlangıcıdır. Modern mutfak on
 = Ot ve yaprak :: 40-45 °C, 4-8 saat
 = Sebze, meyve :: 55-60 °C, 8-16 saat
 = Ot yağı :: 100 g yeşil ot, 200 g nötr yağ; blenderda 60-70 °C'ye dek çek, kahve filtresinden süz
-= Saklama :: ot yağı dolapta 3-5 gün ya da dondurucuda
+= Saklama :: ot yağı dolapta en çok 4 gün ya da dondurucuda
 + Yağ zümrüt yeşili ve berrak; toz ipek gibi.
 - Yağın kahverengiye dönmesi :: fazla ısı ya da su. Buz üstünde hızla soğut.
 - Çiğ sarımsaklı, taze otlu yağı dışarıda tutmak :: botulinum riski. Her zaman soğuk ve kısa ömürlü.
@@ -297,7 +297,7 @@ V('modern', String.raw`
 > Vakumlanmış besini, hedef iç sıcaklığa eşit, sabit sıcaklıkta suda pişirmek.
 Klasik pişirmede doğru anı yakalamaya çalışırsın. Sous vide'de doğru sıcaklığı seçersin, an saatlerce sürer. Karşılığında yüzey lezzeti yoktur; bu yüzden hemen her zaman mühürle biter.
 ~ Pastörizasyon yalnızca sıcaklık değil, sıcaklık × zamandır. Düşük sıcaklıkta yeterince uzun tutmak güvenli olabilir. 54,5 °C altında birkaç saati geçme, orası bakterinin bölgesidir.
-= Bonfile, kontrfile :: 54-56 °C, 1-3 saat
+= Bonfile, kontrfile :: 54-56 °C, 1-3 saat; pastörize olması için merkez 55 °C'ye vardıktan sonra 89 dakika daha
 = Tavuk göğsü :: 62-65 °C, 1,5-3 saat (4 cm kalınlık)
 = Somon :: 46-50 °C, 30-40 dakika (pastörize değildir)
 = Kısa kaburga :: 57 °C 48-72 sa ya da 80 °C 12-16 sa
