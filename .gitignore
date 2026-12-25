@@ -1,0 +1,8 @@
+# Yalnizca sitenin kendisi yayinlanir; kurulum, metin.txt ve digerleri bu bilgisayarda kalir.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/css/
+!/js/
+!/veri/

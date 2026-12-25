@@ -1,0 +1,604 @@
+/* Gece görevinin eklediği sayfalar. Yazım kuralı veri/temel.js başındakiyle aynıdır;
+   başlık satırının 7. alanı eklenme tarihidir (YYYY-AA-GG), ana sayfada 14 gün "yeni" görünür.
+   Örnek başlık: # kimlik | Ad | takma, adlar | 2 | olcek:60-80 | arama sözcükleri | 2026-12-22
+   Her kategori için ayrı V('kategori', String.raw`...`) bloğu açılır. Bu dosyadaki kısa yollar
+   KOLAYLAR(String.raw`...`) ile, sorular SORU(String.raw`...`) ile eklenir. */
+
+V('isi', String.raw`
+# kabuklular | Kabuklu deniz ürünleri | kabuklu deniz ürünü, karides, midye, istiridye, ıstakoz, yengeç, deniz tarağı | 2 | olcek:63-77 | how to cook shrimp mussels scallops chef technique | 2026-12-22
+> Karides, ıstakoz ve yengeç gibi eklembacaklılarla midye, istiridye ve tarak gibi çift kabukluların seçimi, saklanması ve kısa süreli pişirilmesi.
+İki aileyi ayrı düşün. Karides ve ıstakoz yağsız, ince lifli kastır; birkaç dakikada pişer, birkaç dakikada da lastikleşir. Midye ve istiridye ise bütün hâlde yenir ve çoğunlukla canlı satılır; burada ilk iş pişirmek değil, canlı olanı ayırmaktır.
+Deniz tarağı ikisinin arasında durur: çift kabukludur ama tabağa çoğu zaman yalnızca kapama kası gelir. Kuru yüzey ve kızgın tava ister. Fosfatlı suda bekletilmiş tarak tavaya su salar ve kızarmak yerine haşlanır; etikette sodyum tripolifosfat yazmayanı seç.
+Midye, istiridye ve benzerleri suyu süzerek beslenir, sudaki mikrobu ve yosun zehirlerini biriktirebilir. Bu yüzden kaynağı belli, denetimli ürün al; kendi topladığın midyeye güvenme.
+~ Karideste az miktar karbonat etin pH değerini yükseltir. Protein lifleri birbirinden hafifçe uzak durur, ısıda daha az sıkışır ve suyunu tutar. Tuz da aynı yönde çalışır; sonuç dolgun ve diri bir ısırıktır.
+~ Isı Vibrio bakterisini öldürür ama yosun zehirlerini yok etmez. Limon, acı sos ve alkol ise Vibrio bakterisini de öldürmez.
+= Güvenli iç sıcaklık :: en az 63 °C, 15 saniye
+= Kabuklu midye ve istiridye, haşlama :: kabuk açıldıktan sonra 3-5 dakika daha
+= Kabuklu midye ve istiridye, buhar :: önceden buharı çıkan tencerede 4-9 dakika
+= Karides için kuru salamura :: 1 kg ayıklanmış karidese yaklaşık 10 g tuz ve 2-3 g karbonat, dolapta 15-60 dakika
+= Karidesi yumuşak poşeleme :: soğuk suda başlat, su 77 °C olunca ısıtmayı kes; merkezi yine 63 °C olmalı
+= Canlı midyeyi saklama :: üstü nemli bezle örtülü açık kapta, dolapta en çok 3-4 gün; en iyisi 2 gün içinde kullanmak
++ Karides, tarak ve ıstakoz eti sıkı, inci parlaklığında ve opaktır; ortada camsı bölge kalmamıştır.
++ Canlı midye tıklatınca kapanır, pişince kendiliğinden açılır. Taze ürün deniz kokar, amonyak kokmaz.
+- Midyeyi musluk suyunda ya da kapalı poşette bekletmek :: tatlı su ve havasızlık onu öldürür. Açık kapta, nemli bez altında tut.
+- Ölü ya da kırık kabukluyu tencereye atmak :: çiğken tıklatınca kapanmayanı ve kabuğu kırık olanı at; pişince açılmayanı da zorlama, çöpe at.
+- Karidesi rengi pembeleştikten sonra uzun süre ateşte tutmak :: lifler sıkışır, et kurur ve lastikleşir. Tek kat diz, merkez opak olunca hemen al.
+* Donmuş karides al :: Dolapta bir gece çözdür, tezgâhta bekletme. İstediğin kadarını çıkarırsın. Bedeli: fazla buzlu ya da katkılı ürün tavaya su salar; içindekiler listesini oku.
+* Ayıklanmış, kuyruklu karides :: Kabuk soyma ve damar çıkarma işi biter. Bedeli: sos ve fond için kabuk kalmaz, ızgarada da eti koruyan kılıf yoktur.
+* Midyeyi kendi suyunda pişir :: Geniş, kapaklı tencere ve az miktar şarap ya da su yeter. Midye suyunu salar, sosun hazır olur. Tuzu ancak suyu tattıktan sonra ekle.
+! Karışık deniz ürünü tenceresinde her şeyi birlikte atma. Her türü kendi süresine göre sırayla ekle, hazır olanı al, sonda birleştir. Çiğ istiridye pişmiş sayılmaz; hamileye, yaşlıya, karaciğer hastasına ve bağışıklığı zayıf olana sunma.
+? Aynı boy karidesi üçe ayır: biri sade, biri tuzlu, biri tuz ve karbonatlı. 30 dakika dolapta beklet, aynı tavada merkezi 63 °C olana dek pişir. Isırığı, salınan suyu ve rengi yan yana not et.
+
+# izgara-balik | Izgarada balık | ızgara balık, balık ızgarası, bütün balık ızgara | 2 | olcek:60-63 | how to grill fish without sticking | 2026-12-23
+> Balığı ızgarada dağıtmadan ve kurutmadan pişirmek, temiz ve kızgın bir tel, kuru bir yüzey ve doğru anda çevirme işidir.
+Balığın bağ dokusu azdır ve çabuk çözülür. Bu yüzden et kadar oynanmayı kaldırmaz. Derili fileto, bütün balık ve kılıç ya da ton gibi sıkı etli dilimler başlangıç için en rahat olanlardır. İnce ve yumuşak filetolar telde kolay parçalanır.
+Balığı kâğıt havluyla iyice kurula, ince bir kat yağ sür ve tele koy. Derili tarafla başla. Süreyi balığın en kalın yerine göre hesapla, ama son kararı termometreye ya da etin görünüşüne bırak.
+~ Çiğ protein kızgın metale tutunur. Yüzey piştikçe ve kızardıkça kendiliğinden gevşer. Bu yüzden erken zorlanan balık yırtılır, beklenen balık kalkar.
+~ Islak yüzeyde ısı önce suyu buharlaştırmaya gider. Kuru balık daha çabuk renk alır ve daha az yapışır.
+= Pişme sıcaklığı (resmî güvenli değer) :: en kalın yerde 63 °C
+= Süre için başlangıç kuralı :: 2,5 cm kalınlığa toplam yaklaşık 8-10 dakika
+= Çevirme :: sürenin yarısı dolaylarında, bir kez
+= Termometresiz işaret :: et saydamlığını yitirir, çatalla kolayca ayrılır
++ Balık spatulayla hafifçe itince telden direnmeden ayrılıyor.
+- Balığı erken çevirmek :: deri tele yapışır ve yırtılır. Kendini bırakana kadar bekle.
+- Kirli ya da ılık tele koymak :: kalıntı ve düşük ısı yapışmayı artırır. Teli ısıt, fırçala, yağlı bir bezi maşayla sür.
+- Yalnızca süreye güvenmek :: ateşin gücü ve balığın şekli değişir, balık kurur ya da içi çiğ kalır. Kalın yerden ölç.
+* Limon dilimi yatağı :: Balığı tele dizdiğin limon dilimlerinin üstüne koy. Yapışma derdi kalmaz. Bedeli: altta ızgara rengi ve çıtır deri olmaz.
+* Balık ızgara teli :: Balığı iki kapaklı tel arasında tut ve bütün hâlde çevir. Bedeli: deri tele yine yapışabilir, bu yüzden teli de yağla.
+! Bütün balıkta kalın sırta iki üç sığ çizik at. Isı daha eşit girer ve kılçığa yakın yerin pişip pişmediğini görürsün.
+? Aynı balıktan iki fileto al. Birini yıkandığı gibi ıslak, birini iyice kurulayıp yağlayarak aynı ateşe koy. Yapışmayı ve deriyi karşılaştır.
+`);
+
+V('hamur', String.raw`
+# serbetli-tatlilar | Şerbetli tatlılar | şerbetli tatlı, şekerpare, revani, kadayıf, tulumba, lokma tatlısı, şöbiyet | 2 | oran:Şeker 1;Su 1 | turkish syrup desserts serbet technique baklava tulumba | 2026-12-22
+> Fırınlanan ya da kızartılan hamurun şeker şurubunu içine çekerek tamamlandığı tatlı ailesi.
+Sonucu iki şey belirler: şerbetin koyuluğu ve döküldüğü andaki sıcaklık farkı. Genel kural sıcak tatlıya soğumuş şerbettir. Baklava, kadayıf ve şekerpare böyle çalışır. Bazı tariflerde tersi yapılır ve soğumuş baklavaya ılık şerbet verilir. Önemli olan, ikisini birden kaynar halde buluşturmamaktır.
+Kemalpaşa gibi bazı tatlılar ise sıcak ya da ılık şerbet ister. Kızartılan tulumba ve lokmada hamur sıcak, şerbet soğuktur. Parçalar şerbette gereğinden uzun kalırsa yumuşar.
+Tek bir doğru kaynatma süresi yoktur. Tencerenin genişliği ve ateş suyun uçma hızını değiştirir. Süreye değil kıvama bak.
+~ Sıcak şeker çözeltisinde limonun asidi sakarozun bir kısmını glikoz ve fruktoza ayırır. Bu karışım daha zor kristalleşir, şerbet bu yüzden daha geç şekerlenir.
+= Temel oran :: 1 ölçü şeker, 1 ölçü su
+= Limon :: birkaç damla, kaynamanın sonuna doğru
+= Sıcaklık farkı :: çoğu tatlıda tatlı sıcak, şerbet soğuk
+= Tulumba yağı :: hamur soğuk ya da ılık yağa sıkılır, ısı sonra yükselir
++ Sıcak tatlıya şerbet değince cızırtı duyuyorsun.
++ Şerbet akışkan ama kaşıkta ince bir tabaka bırakıyor.
+- Kaynayan şerbeti karıştırmak :: kristalleşmeyi başlatabilir. Şekeri kaynamadan önce erit, sonra dokunma.
+- Şerbeti fazla kaynatmak :: koyulaşır, hamur çekemez. Az sıcak su ekleyip kısık ateşte aç.
+- Tulumbayı kızgın yağa sıkmak :: dışı hemen sertleşir, içi kabaramadan hamur kalır.
+* Şerbeti önce yap :: Hamura başlamadan kaynat ve bırak soğusun. Tatlı fırından çıktığında beklemen gerekmez.
+* Bir kepçe ile dene :: Önce kenardaki bir dilime şerbet ver ve birkaç dakika bekle. Çekişi görürsün; bedeli, o dilimin diğerlerinden önce ıslanmasıdır.
+! Şerbeti her seferinde aynı tencerede, aynı ateşte yap ve süreyi not et. Kendi mutfağının kıvam süresini böyle bulursun.
+? Aynı şerbeti ikiye ayır. Sıcak iki dilim tatlıdan birine soğuk, birine sıcak şerbet dök. Yarım saat sonra dokuyu karşılaştır.
+
+# sutlu-tatlilar | Sütlü tatlılar | sütlü tatlı, sütlaç, muhallebi, kazandibi, keşkül | 2 | oran:Süt 1000;Şeker 180;Pirinç 40 | turkish milk pudding sutlac muhallebi kazandibi | 2026-12-24
+> Sütlü tatlılar, sütün pirinç, pirinç unu ya da nişastayla kıvam aldığı, kaşıkla yenen ya da dilimlenen tatlılardır.
+Kıvamı kuran nişastadır. Sütlaçta tane pirinç önce suda yumuşar, nişastasının bir kısmını sıvıya bırakır; sonra süt girer. Muhallebide tane yoktur, bütün gövdeyi pirinç unu ya da nişasta taşır. Kazandibinde koyu bir muhallebinin altı, şeker serpilmiş tepside kontrollü biçimde yakılır.
+Sıcakken akıcı görünen karışım soğudukça belirgin biçimde sıkılaşır. Kıvama tencerede değil, soğuk bir tabakta karar ver.
+~ Nişasta taneleri ısıyla su çekip şişer ve sütü koyulaştırır. Soğurken nişasta zincirleri yeniden dizilir, doku sertleşir ve bekledikçe su salabilir.
+= Sütlaç başlangıç oranı :: 1 litre süte yaklaşık 40 g pirinç, 180 g şeker
+= Sütlaçta bağlayıcı :: 1 litre süte 2 tepeleme yemek kaşığı buğday nişastası ya da 3 tepeleme yemek kaşığı pirinç unu
+= Dolaba kaldırma :: pişince en geç 2 saat içinde, 5 °C ve altında
+= Saklama :: dolapta, kapalı, en çok 2 gün
++ Soğuk tabağa damlattığın örnek yayılmadan duruyor ve kaşığın arkasını ince bir tabaka kaplıyor.
+- Nişastayı sıcak süte doğrudan dökmek :: topaklanır. Önce soğuk sıvıda ez, sonra karıştırarak ekle.
+- Karıştırmayı bırakmak :: nişasta dibe çöker, tutar ve yanık kokusu bütün tencereye geçer. Dibi sıyırarak karıştır.
+- Tencerede koyu kıvam aramak :: soğuyunca taş gibi olur. Biraz akıcıyken al.
+* Unu soğuk sütle aç :: Sütün bir kısmını baştan ayır, pirinç unu ya da nişastayı onda çırp. Topak süzmekle uğraşmazsın; bedeli bir kap daha yıkamaktır.
+* Sığ kaplara böl :: Büyük tencerede bekletme, sıcakken küçük kâselere paylaştır. Daha hızlı soğur ve servise hazır olur; bedeli dolapta daha çok yerdir.
+! Sütü, pirinci ve şekeri her seferinde tart, soğuduktan sonraki kıvamı not et. Bir sonraki sefer yalnızca tek bir ölçüyü değiştir.
+? Aynı muhallebiyi ikiye böl; birini kaynar kaynamaz al, diğerini birkaç dakika daha karıştırarak pişir. Soğuyunca kıvamlarını karşılaştır.
+`);
+
+V('mutfak', String.raw`
+# gurcu | Gürcü mutfağı | gürcü mutfağı, khinkali, hinkali, khachapuri, haçapuri, satsivi, pkhali, khmeli suneli, adjika | 2 | kase:Ceviz#a9825a;Taze ot#5f8a45;Peynir#f1e3b0;Adjika#b23a2a | georgian cuisine khinkali khachapuri pkhali satsivi technique | 2026-12-22
+> Cevizi, taze otu, peyniri ve hamuru merkeze alan Kafkas mutfağı.
+Sofrada üç aile öne çıkar. Khachapuri peynirli ekmektir ve her bölgenin kendi biçimi vardır. Imeruli en yaygın olanıdır, Acaruli kayık biçimindedir ve ortasına yumurta girer. Khinkali ağzı büzülerek kapatılan iri bir mantıdır; iç et, mantar ya da peynir olabilir.
+Üçüncü aile cevizli yemeklerdir. Pkhali pişmiş sebzeyi ceviz, sarımsak ve otla ezilmiş bir meze yapar. Satsivi tavuk ya da hindiyi baharatlı ceviz sosuyla buluşturur.
+Lezzeti khmeli suneli ve adjika taşır. Khmeli suneli kurutulmuş ot ve tohum karışımıdır, bileşimi evden eve değişir. Adjika biber, sarımsak, tuz ve baharattan yapılan keskin bir ezmedir.
+~ Ezilmiş ceviz yağını ve gövdesini sosa verir. Bu yüzden satsivi un ya da krema olmadan koyulaşır, pkhali de dağılmadan şekil alır.
+= Khinkali hamuru :: un, ılık su ve tuzdan sıkı hamur, en az 30 dakika dinlenir
+= Khinkali haşlama :: tuzlu suda, yüzeye çıkıp hamur yumuşayana dek; et içini termometreyle denetle
+= Acaruli yumurtası :: ekmek pişince eklenir, birkaç dakika daha fırınlanır, sarısı akışkan kalır
+= Khmeli suneli :: kişniş, çemen, maydanoz, dereotu, nane gibi kurutulmuş ot ve tohumlar
++ Khinkali sudan bütün çıkıyor ve ısırınca içinde sıcak et suyu var.
++ Pkhali elde top oluyor, kenarından su sızdırmıyor.
+- Pkhali sebzesini sıkmadan karıştırmak :: meze sulanır, tat seyrelir. Haşlanan otu avucunda iyice sık.
+- Khinkaliyi ince ya da yumuşak hamurla açmak :: kaynarken yırtılır, et suyu suya gider. Hamuru sıkı tut ve dinlendir.
+- Khinkaliyi tencereye üst üste doldurmak :: birbirine ve dibe yapışır. Parti parti haşla.
+* Cevizi önceden ez :: Ceviz, sarımsak, tuz ve baharatı robotta macun yap, kapalı kapta buzdolabında tut ve aynı gün kullan. Bedeli, sarımsağın keskinliğinin beklerken değişmesidir.
+* Mantıyla alıştır :: Büzme elin yatkın değilse önce küçük bohça kapat. Tadı aynı yola götürür; bedeli, klasik kulp ve pilelerin olmamasıdır.
+! Cevizli sosu tatmadan cevizi tat. Acımış ceviz bütün yemeği bozar ve baharat bunu örtmez.
+? Aynı ceviz ezmesiyle iki pkhali yap: biri ıspanaktan, biri pancardan. Tuz ve ekşiyi ayrı ayrı ayarla, sebzenin dengeyi nasıl değiştirdiğini not et.
+@ Dilbilgisi :: Ceviz gövdeyi, taze ot ferahlığı, sarımsak ve adjika keskinliği, sirke ya da nar ekşiliği verir.
+@ Ana teknikler :: Cevizi macun olana dek ezmek, haşlanmış sebzeyi sıkmak, peynirli hamur fırınlamak, büzerek kapatmak.
+% Temel :: Bir pkhali yaparsın; sulanmaz, tuzu ve ekşisi dengelidir.
+% Orta :: Imeruli khachapuriyi eşit kalınlıkta açar, peyniri sızdırmadan pişirirsin.
+% İleri :: Khinkaliyi yırtmadan kapatır, suyunu içinde tutarsın.
+% Usta :: Kendi khmeli suneli karışımını kurar, satsivi kıvamını ceviz ve et suyuyla göz kararı ayarlarsın.
+
+# etiyopya | Etiyopya mutfağı | etiyopya mutfağı, injera, teff, berbere, niter kibbeh, doro wat, shiro, kitfo, mitmita | 2 | kase:Berbere#a8341f;Niter kibbeh#d9a520;Shiro#c9822e;Injera#b59a7a | ethiopian cooking injera niter kibbeh doro wat | 2026-12-24
+> Mayalı yassı ekmek injera, baharatlı sade yağ niter kibbeh ve acı karışım berbere üzerine kurulu mutfak.
+Injera hem ekmek hem tabaktır: yahniler üstüne konur, koparılan parçayla yenir. En sevilen unu teff adlı küçük taneli, glutensiz tahıldır. Hamur, önceki mayalanmanın üstünde biriken sarımsı sıvıyla (ersho) başlatılır.
+Pişirmeden önce hamurun küçük bir kısmı suyla pişirilip bulamaç yapılır (absit), sonra ana hamura katılır ve hamur yeniden kabarır. Kızgın, yağlanmış geniş saca (mitad) dökülür, çevrilmeden tek yüzü pişer.
+Yahnilerde (wat) tat soğanı sabırla pişirmekle başlar; berbere ve niter kibbeh üstüne kurulur. Shiro nohut ya da bakla türü unuyla yapılan yahnidir. Kitfo ince kıyılmış sığırın niter kibbeh ve mitmita ile harmanlanmasıdır.
+~ Mayalanma hamura ekşilik ve gaz verir; gaz sacda yüzeye çıkıp gözleri açar. Pişmiş bulamaç nişastası su tutar ve ekmeğin yumuşak, bükülebilir kalmasına yardım eder.
+= İlk mayalanma :: oda sıcaklığında yaklaşık 1-3 gün, sıcaklığa göre değişir
+= Absit sonrası ikinci mayalanma :: yaklaşık 2-4 saat
+= Injera pişirme :: tek yüz, yaklaşık 2-3 dakika
+= Kıymalı ette güvenli merkez sıcaklığı :: 71 °C
++ Injeranın üstü sık gözlü, altı düz; katlayınca kırılmıyor.
+- Injerayı krep gibi çevirmek :: gözlü yüz ezilir ve sosu tutmaz. Kenarlar kalkınca tek yüz pişmiş olarak al.
+- Berbereyi kızgın kuru tencerede unutmak :: kırmızı biber yanıp acılaşır. Soğanın nemine ekle, ateşi kıs.
+- Niter kibbehi süzmeden ve sıcakta saklamak :: içindeki tortu ve aromatik parçaları bozulmayı hızlandırır. İyice süz, temiz kavanozda buzdolabında tut.
+* Sade yağdan başla :: Hazır sade yağı sarımsak, zencefil ve baharatla kısık ateşte demleyip süz. Tereyağı arıtmakla uğraşmazsın; bedeli pişen süt tortusunun verdiği tadın eksik kalmasıdır.
+* Karışık unla injera :: Teffi buğday ya da başka unla karıştırabilirsin. Daha kolay ve ucuzdur; bedeli tadın değişmesi ve buğdayla glutensiz olmaktan çıkmasıdır.
+! Kitfo geleneksel olarak çiğ ya da az pişmiş de yenir, ama resmî güvenlik önerisi kıymayı tamamen pişirmektir. Risk altındaki konuklara lebleb (hafif pişmiş) hâlini de çiğ hâlini de verme.
+? Aynı hamurdan bir injerayı absitsiz, birini absitli pişir. Gözleri, yumuşaklığı ve ertesi günkü bükülmeyi karşılaştır.
+@ Dilbilgisi :: Injeranın ekşisi, berberenin acı sıcaklığı ve niter kibbehin kokulu yağı dengeyi kurar.
+@ Ana teknikler :: Hamur mayalamak, absit pişirmek, sacda tek yüz pişirmek, soğanı ağır ağır pişirmek, yağı baharatla demlemek.
+% Temel :: Niter kibbeh yapıp süzer, yakmadan bir shiro pişirirsin.
+% Orta :: Berbereli wat tabanını acılaştırmadan kurar, sosu koyu kıvama getirirsin.
+% İleri :: Mayalı hamurdan sık gözlü, bükülen injera çıkarırsın.
+% Usta :: Ershoyu yaşatır, mayalanmayı mevsime göre ayarlar, sofrayı ekşi, acı ve sade tabaklarla dengelersin.
+`);
+
+V('bicak', String.raw`
+# kuzu-parcalari | Kuzu parçalarını okumak | kuzu parçaları, kuzu but, kuzu pirzola, kuzu kol, kuzu incik, kuzu gerdan | 2 | olcek:63-71 | lamb cuts butchery guide leg rack shoulder shank | 2026-12-22
+> Kuzunun her parçasını, hayvanın o bölgesinde ne kadar çalıştığına ve ne kadar bağ dokusu taşıdığına göre pişirme yöntemiyle eşleştirmektir.
+Sırt tarafı yumuşaktır: pirzolalık kafes ve bel (loin) tavaya, ızgaraya ve kısa fırına gider. Gerdan ve incik bağ dokusu boldur; braise ve güveç ister. Döş yağlıdır, ağır ateşte uzun pişince güzelleşir; kemiği alınıp doldurulabilir.
+But ve kol arada durur. But bütün olarak fırınlanır, açılıp yassıltılarak ızgara edilir ya da braise edilir. Kol daha yağlı ve bağ dokuludur; ağır fırın ve braise onda daha affedicidir.
+~ Bağ dokusundaki kolajen uzun ve nemli pişirmede jelatine döner. Yumuşak parçada çözülecek kolajen azdır, uzun pişirme ona yalnızca su kaybettirir.
+= Kuzu :: genellikle 12 aydan küçük hayvan; tanım ülkeye göre değişir
+= Daha yaşlı hayvan :: hogget ve koyun eti (mutton); tadı daha güçlü, dokusu daha sıkıdır
+= Bütün parça ve pirzola, güvenli iç sıcaklık :: en az 63 °C, ardından en az 3 dakika dinlenme
+= Kuzu kıyması :: en az 71 °C
++ Braise ettiğin incikte et kemikten kolayca ayrılıyor.
++ Pirzolanın dışı koyu renk almış, ortası sulu ve termometrede güvenli sıcaklıkta.
+- İnciği ya da gerdanı pirzola gibi hızlı pişirmek :: bağ dokusu çözülmez, et sert kalır. Nemli ve uzun pişir.
+- Butu yalnızca süreye bakarak fırından almak :: kalınlık her parçada farklıdır. En kalın yerden, kemiğe değmeden ölç.
+- Kıymayı bütün parça gibi az pişirmek :: yüzeydeki bakteri kıyarken içeri karışır. Kıymada 71 °C'ye çık.
+* Açılmış but :: Kasaptan kemiği alınmış, kelebek açılmış but iste. Daha hızlı pişer ve kolay dilimlenir; bedeli, kemikli sunumdan vazgeçmendir.
+* Kemiği kasaba bıraktır :: Pirzola kafesinde omurga kemiğini kasap ayırsın. Evde dilimlemek tek bıçak hareketine iner; kemikleri de fond için al.
+! Kasapta parçanın adını değil, yapacağın yemeği de söyle. Adlar ülkeden ülkeye, dükkândan dükkâna değişir.
+? Aynı gün bir pirzola ile bir parça gerdanı tavada eşit süre pişir ve tat. Sonra gerdanın kalanını braise et; bağ dokusunun farkını ağzında anlarsın.
+
+# sakatat | Sakatat hazırlığı | sakatat, uykuluk, kuzu ciğeri, dana ciğeri, ciğer temizleme | 3 | kase:Ciğer#6e2b28;Yürek#8c3a34;Böbrek#8a4636;Dil#c4867c;Uykuluk#e8cfc0 | how to clean and prepare offal liver kidney heart sweetbreads | 2026-12-24
+> Sakatat, hayvanın iç organları ile dil gibi karkas dışı yenen parçalarıdır; her birinin temizliği ve pişirme mantığı ayrıdır.
+İki öbekte düşün. Ciğer ve uykuluk yumuşaktır, kısa ve kuru ısıyı kaldırır. Dil uzun süre ıslak ısı ister. Böbrekte hayvana bak: sığır böbreği serttir ve uzun, sulu pişirilir. Yürek ise kaslı ve yağsız olduğu için dilimlenip tavada çevrilebilir ya da doldurulup fırınlanabilir.
+İşin yarısı bıçaktadır. Ciğerin dış zarını soy, iri damarlarını kes. Böbreğin zarını ve yağını al, ortadaki beyaz bölümü ayıkla. Yüreğin içindeki sinirleri ve damar ağızlarını temizle. Dili önce haşla, derisini sonra soy. Uykuluğu soğuk suda beklet, haşla, sonra zarını ayır.
+~ Zar ve damar ısıda yumuşak dokudan farklı davranır: zar büzülüp dilimi kıvırır, damar ağızda sert kalır. Uzun haşlama ise dilin derisinin altındaki bağı gevşetir, deri elle ayrılır.
+= Kümes ciğeri, yürek ve taşlık :: merkez en az 74 °C
+= Soğukta bekletme :: 4 °C ya da altında
+= Ciğer dilimi :: yaklaşık 1 cm, eşit kalınlık
+= Uykuluk sırası :: soğuk suda beklet, haşla, zarını al
++ Temizlenen parçada sarkan zar, sert damar ve yeşil safra lekesi kalmıyor.
++ Dilin derisi sıcakken parça parça değil, geniş şeritler halinde sıyrılıyor.
+- Ciğeri uzun pişirmek :: kurur ve kumlanır. İnce ve eşit dilimle, iyice ısınmış tavada kısa pişir; kümes ciğerinde merkez sıcaklığını ölç.
+- Kümes ciğerini pembe bırakıp ezme yapmak :: dışını mühürlemek içini güvenli yapmaz. Ezmeye girecek ciğeri merkeze kadar 74 °C'ye getir.
+- Sakatatı bekletmek :: çabuk bozulur. Aldığın gün temizle ve pişir, ya da hemen dondur.
+* Kasaba temizlet :: Ciğerin zarını soydur, böbreği ikiye açtır. Evde yalnızca son ayıklama kalır; bedeli, kesilmiş yüzeyin daha çabuk bozulacağı için aynı gün pişirmendir.
+* Hafif dondurup dilimle :: Ciğeri kısa süre dondurucuda sertleştir. Eşit dilim kolaylaşır; unutursan taş gibi donar ve kesmek zorlaşır.
+* Dili önceden haşla :: Bir gün önce haşlayıp soy, suyunda soğut ve dolaba kaldır. Servis günü yalnızca dilimleyip ısıtırsın; bedeli dolapta yer ayırmaktır.
+! Sakatatta tazelik tekniğin önündedir. Parlak, nemli ve temiz kokulu olanı al; ekşi ya da keskin kokanı hiçbir marine kurtarmaz.
+? Aynı ciğerden iki dilim kes. Birinin zarını soy, ötekinde bırak; ikisini aynı tavada pişirip kıvrılmayı ve ağızdaki farkı karşılaştır.
+`);
+
+V('temel', String.raw`
+# tahillar | Tahılları tanımak | tahıllar, bulgur, firik, karabuğday, greçka, kinoa | 2 | olcek:2-3 | how to cook whole grains bulgur freekeh buckwheat | 2026-12-22
+> Tahıl pişirmek, tanenin işlenme biçimine göre su, ısı ve süreyi ayarlamaktır.
+Bulgur önceden pişirilip kurutulmuş ve kırılmış buğdaydır, bu yüzden çabuk hazır olur. Firik genç ve yeşilken toplanıp ateşten geçirilmiş buğdaydır, dumanlı bir tadı vardır. Karabuğday ve kinoa gerçek tahıl değildir ama mutfakta tahıl gibi pişirilir. Arpa ise dişe gelen dokusunu uzun pişmede bile korur.
+Ana yöntem basittir: suyu kaynat, taneyi ekle, yeniden kaynayınca ateşi kıs ve kapağı kapat. Su çekilince ocaktan al, kabart ve kapağı kapalı dinlendir. Aşağıdaki oranlar hacimledir ve başlangıç noktasıdır; markaya ve kırım boyuna göre süre değişir, tadarak karar ver.
+~ Kırılmış ya da önceden pişirilmiş tanede suyun ve ısının merkeze gideceği yol kısalır. Kabuğu ve kepeği duran bütün tane suyu yavaş alır, daha uzun pişer ve daha diri kalır.
+= Bulgur :: 1 ölçü taneye 2 ölçü su; ince bulgur yalnızca ıslatmayla hazır olur
+= Karabuğday :: 1 ölçüye 2 ölçü su, yaklaşık 20 dakika
+= Kinoa :: 1 ölçüye 2 ölçü su, pişirmeden önce iyice yıka
+= Firik :: 1 ölçüye 2,5 ölçü su; bütün tane kırılmıştan uzun pişer
+= Arpa :: 1 ölçüye 3 ölçü su, 45-60 dakika
++ Taneler ayrı duruyor, ortası sert değil ama dişe hafif direniyor.
+- Her tahıla aynı suyu koymak :: biri lapa olur, öbürü çiğ kalır. Tahılın kendi oranıyla başla.
+- Kinoayı yıkamadan pişirmek :: dışındaki saponin acı tat bırakır. Süzgeçte akan suyla yıka.
+- Pişer pişmez karıştırıp servis etmek :: tane ezilir, nem dengesiz kalır. Kapağı kapalı dinlendir, sonra çatalla kabart.
+* Tuzlu sıcak suyla ıslat :: İnce bulguru kaynar suyla ıslatıp kapat, ocakta beklemen gerekmez. Bedeli, iri bulgurda ortanın sert kalabilmesidir.
+* Tepsiye yay :: Salata için pişirdiğin tahılı tepsiye ince yay; çabuk soğur ve lapalaşmaz. Bedeli fazladan bir tepsi yıkamaktır.
+! Salatada kullanacağın tahılı biraz erken al. Sosu emerken yumuşamaya devam eder.
+? Aynı miktar karabuğdayın yarısını kuru tavada kokusu çıkana kadar kavur, yarısını kavurma. İkisini eşit suyla pişirip yan yana tat.
+
+# mantar | Mantar türleri ve pişirme | mantar, kültür mantarı, istiridye mantarı, shiitake, kuzugöbeği, porçini, cantharellus | 2 | kase:Kültür#e8dcc8;Shiitake#8a5a3b;İstiridye#b9b2a8;Kuzugöbeği#6b4a2b | types of mushrooms how to cook mushrooms | 2026-12-23
+> Mantar pişirmek, türün dokusunu tanıyıp suyunu uçurmak ve ardından renk almasını sağlamaktır.
+Kültür mantarı yumuşak ve çok yönlüdür; kahverengi olanı daha belirgin tat verir. İstiridye mantarı elle lif lif ayrılır ve kenarları çabuk kızarır. Shiitake'nin şapkası etlidir, sapı ise serttir; sapı et suyuna ayır. Porçini ve cantharellus yoğun kokulu yabani türlerdir. Kuzugöbeğinin petekli şapkasında toprak saklanır ve çiğ yenmez.
+Tavada önce su çıkar, sonra bu su uçar, en son renk gelir. Geniş tava, yüksek ateş ve az parti bu sırayı kısaltır. Kurutulmuş mantarı ılık suda yumuşat; süzdüğün suyun dibindeki kumu bırakıp kalanını sosa ya da pilava kat.
+Yabani mantarı yalnızca türü uzman tarafından tanınmışsa ye. Zehirli türler yenebilenlere çok benzeyebilir ve pişirmek onları güvenli yapmaz.
+~ Mantarın büyük kısmı sudur. Yüzeyde su varken sıcaklık kaynama noktası dolayında kalır; kahverengileşme ancak su uçunca hızlanır.
+= Saklama :: kâğıt torbada, buzdolabı rafında, yaklaşık 4-7 gün
+= Kültür mantarı :: dilimle ya da dörde böl, geniş tavada yüksek ateş
+= Shiitake :: iyice pişir; çiğ ya da az pişmişi döküntü yapabilir
+= Kuzugöbeği :: her zaman iyice pişir, çiğ servis etme
++ Tavadaki su çekildi, cızırtı yeniden yükseldi ve kenarlar koyu altın rengi.
+- Tavayı tıka basa doldurmak :: mantar kendi suyunda haşlanır. Geniş tava kullan, parti parti pişir.
+- Suda bekletmek :: su çeker ve renk alması gecikir. Nemli bezle sil; çok topraklıysa hızlıca yıkayıp hemen kurula.
+- Kapalı plastik kapta tutmak :: nem birikir, mantar yapışkanlaşır. Kâğıt torbaya al.
+* Elle parçala :: İstiridye mantarını bıçaksız, liflerinden ayır; girintili kenarlar iyi kızarır. Bedeli parçaların eşit olmamasıdır.
+* Fırın tepsisine yay :: Çok miktarda mantarı yağlayıp tek sıra yay ve sıcak fırında kavur; başında beklemezsin. Bedeli, tavadaki kadar dip lezzeti oluşmamasıdır.
+! Tuzu ne zaman atacağını amacına göre seç. Erken tuz suyu çabuk çıkarır; diri kalsın ve az küçülsün istiyorsan renk aldıktan sonra tuzla.
+? Aynı miktar mantarın yarısını küçük, yarısını geniş tavada aynı ateşte pişir. Rengi, suyu ve tadı karşılaştır.
+`);
+
+V('sos', String.raw`
+# yesil-soslar | Yeşil ot sosları | yeşil ot sosu, pesto, chimichurri, salsa verde, gremolata | 2 | oran:Ot;Yağ;Asit;Tuzlu eşlikçi | herb sauce pesto chimichurri salsa verde technique | 2026-12-22
+> Taze otu yağ, tuz ve çoğu zaman asitle birleştiren, pişirmeden yapılan sostur.
+Pesto fesleğen, sarımsak, çam fıstığı, sert peynir ve zeytinyağıyla bağlanan bir ezmedir. Chimichurri maydanoz, kekik otu, sarımsak, sirke ve yağla daha akışkan ve taneli kalır. İtalyan salsa verde ise maydanozu kapari, ançüez ve limonla keskinleştirir.
+Dokuyu sen seçersin. Bıçakla kıymak taneleri ayrı tutar, havan otu ezerek kokusunu açar, robot en hızlı yoldur ama kısa vuruşlarla çalışmak gerekir. Sabit bir oran arama: yağı azar azar ekle, tadıp tuzu ve asidi en sonda ayarla.
+~ Kesilen ve ezilen yaprakta enzimler havayla buluşur, yaprak kararır. Kısa haşlama bu enzimleri durdurur, asit ve yüzeydeki yağ ise kararmayı yavaşlatır.
+= Fesleğeni haşlama :: kaynar suda çok kısa, hemen ardından buzlu suya
+= Ev yapımı otlu yağlı sos :: buzdolabında en çok 4 gün
+= Uzun saklama :: dondurucuda
++ Renk canlı yeşil, yağ ile ot tek kaşıkta birlikte geliyor.
+- Islak otla çalışmak :: sos sulanır ve tadı seyrelir. Yaprakları yıkadıktan sonra iyice kurut.
+- Robotu uzun süre aralıksız çalıştırmak :: ısınan ot koyulaşır ve kokusu donuklaşır. Kısa vuruşlarla çalış.
+- Otlu ya da sarımsaklı yağı tezgâhta bekletmek :: botulizm riski vardır. Hemen dolaba koy, süresi geçeni tatmadan at.
+* Sapları da kullan :: Maydanozun ince saplarını yapraklarla birlikte kıy, ayıklama süren kısalır. Bedeli biraz daha lifli bir dokudur; kalın ve odunsu sapları at.
+* Küp kalıbında dondur :: Sosu buz kalıbına bölüp dondur, donunca kapalı poşete al. Tek porsiyon hazır olur; bedeli tazeliğin bir kısmının gitmesidir.
+! Asidi servise yakın ekle. Uzun bekleyen sirke ve limon otun rengini soldurur.
+? Aynı pestoyu iki kez yap: birinde fesleğeni haşla, birinde çiğ kullan. İki saat sonra renklerini ve kokularını karşılaştır.
+
+# domates-sosu | Domates sosu | domates sosu, marinara, pomodoro, passata | 1 | oran:Domates;Yağ;Aromatik;Tuz | tomato sauce technique marinara pomodoro fresh vs slow cooked | 2026-12-23
+> Domatesin yağ, tuz ve bir aromatikle suyunu azaltarak sosa dönüşmüş hâlidir.
+İki yön vardır. Kısa pişen sos parlak, ekşimsi ve taze kokar; marinara ve pomodoro bu yöne yakındır. Uzun pişen sos daha koyu, tatlı ve derin olur. Hangisini istediğine yemeğe göre karar ver: ince makarnaya taze sos, etli ve fırınlanan yemeklere yoğun sos yakışır.
+Mevsim dışında iyi bir konserve bütün domates, soluk taze domatesten daha güvenilir sonuç verir. Elle ezersen taneli, süzgeçten ya da sebze değirmeninden geçirirsen pürüzsüz olur. Sarımsağı ya da soğanı önce yağda yumuşat, domatesi sonra ekle.
+~ Uzun kaynama suyu uçurup tadı yoğunlaştırır, ama taze kokuyu veren uçucu bileşikler de gider. İkisini birden istiyorsan domatesin bir kısmını ayır ve sona doğru ekle.
+= Taze tarz sos :: kısa pişir, suyu hafif çekince ocaktan al
+= Buzdolabında saklama :: 3-4 gün
+= Evde kavanozlama, limon suyu :: yarım litreye 1 yemek kaşığı, litreye 2 yemek kaşığı şişe limon suyu
+= Evde kavanozlama, limon tuzu :: yarım litreye çeyrek çay kaşığı, litreye yarım çay kaşığı
++ Kaşıkla tencerenin dibinde yol açtığında sos hemen geri akıp suyla dolmuyor.
+- Sarımsağı yakmak :: sosun tamamı acılaşır. Kısık ateşte açık altın rengine gelmeden domatesi ekle.
+- Asitliği yalnızca şekerle bastırmak :: tat düz ve yapışkan olur. Önce tuzu ayarla, biraz daha pişir ya da sonda bir parça tereyağı ekle.
+- Asit eklemeden kavanozlamak :: domates her zaman yeterince asitli değildir, botulizm riski doğar. Güncel resmî bir konserve tarifini süresiyle birlikte uygula ya da dondur.
+* Soğanı bütün bırak :: İkiye bölünmüş soğanı tereyağı ve domatesle birlikte pişir, sonunda çıkar. Doğramazsın; bedeli soğan tadının daha hafif kalmasıdır.
+* Geniş tavada pişir :: Geniş yüzey suyu daha hızlı uçurur, sos kısa sürede koyulaşır. Bedeli daha çok sıçrama ve dibi gözleme gereğidir.
+! Etiketi oku. Kalsiyum klorür eklenmiş konserve domates parça hâlini daha çok korur; pürüzsüz sos istiyorsan ez ya da süzgeçten geçir.
+? Aynı konserveyi ikiye böl: birini kısa, birini birkaç kat daha uzun pişir. Yan yana tat ve hangisinin hangi yemeğe gideceğini yaz.
+
+# corbalar | Çorba mantığı ve terbiye | çorbalar, terbiyeli çorba, yayla çorbası, mercimek çorbası | 2 | kase:Sıvı#d9b45a;Gövde#c9703a;Bağlayıcı#f2eee0;Bitiriş#7f9a4a | soup making liaison tempering yogurt egg soup | 2026-12-24
+> Çorba, lezzetli bir sıvının gövde, kıvam ve bitirişle kurulmuş hâlidir; terbiye ise yumurta, yoğurt ya da limonla yapılan son bağlamadır.
+Berrak çorbada iş sıvıdadır: iyi bir et ya da sebze suyu, az ve düzgün kesilmiş malzeme. Püre çorbada gövdeyi sebze ya da bakliyat verir. Terbiyeli ve yoğurtlu çorbada kıvam yumurta, un ve yoğurttan gelir ve ısı kontrolü ister.
+Sırayı koru: önce aromatikleri yağda yumuşat, sonra sıvıyı ekle, ana malzeme pişince kıvamı ayarla. Tuz, asit ve taze otu sonda tadarak bitir.
+~ Yumurta ve yoğurt proteinleri ani ısıda sıkışıp pütür pütür toplanır. Karışımı sıcak sıvıyla azar azar ılıtmak ani sıcaklık farkını azaltır; un ya da nişasta da kesilmeye karşı tampon olur.
+= Yumurtalı terbiye :: karışım en az 71 °C'ye ulaşmalı
+= Artan çorbayı ısıtma :: fokurdayarak kaynayana kadar; yumurtalı çorbada kesilmemesi için sürekli karıştır
+= Artan çorbayı dolaba koyma :: en geç 2 saat içinde, yayvan kaplarda
+= 32 °C'den sıcak ortam :: bekleme sınırı 1 saat
++ Terbiyeli çorba kaşığın arkasını ince ve pürüzsüz bir tabaka hâlinde kaplıyor.
+- Terbiyeyi doğrudan kaynayan tencereye dökmek :: yumurta topaklanır. Önce kepçeyle sıcak sıvı ekleyip ılıt, ocağı kıs ve karıştırarak kat.
+- Büyük tencereyi olduğu gibi soğumaya bırakmak :: orta kısım uzun süre ılık kalır. Yayvan kaplara böl.
+* Unu yoğurda baştan çırp :: Yoğurt, yumurta sarısı ve unu soğukken pürüzsüz çırp, sonra ılıt. Kesilme riski azalır; bedeli biraz daha koyu ve az keskin bir çorbadır.
+* Tencerede püre yap :: El blenderıyla doğrudan tencerede çek. Kap aktarmazsın; bedeli süzülmüş çorba kadar ipeksi olmamasıdır.
+! Kıvamı en sonda sıvıyla ayarla. Çorba beklerken koyulaşır; sıcak su ya da et suyu ekleyince tuzu yeniden tat.
+? Bir kepçe çorbayı üç kâseye böl: birine tuz, birine birkaç damla limon, birine ikisini ekle. Yan yana tadıp farkı not et.
+`);
+
+V('ferment', String.raw`
+# taze-sosis | Taze sosis yapımı | sosis, sosis yapımı, taze sosis, sosis kılıfı | 3 | oran:Yağsız et 75;Yağ 25 | how to make fresh sausage grinding binding casing | 2026-12-22
+> Taze sosis, tuzlanmış ve çekilmiş et ile yağın yoğrularak bağlanmasıyla yapılan, kürlenmediği için çiğ et gibi saklanıp pişirilen karışımdır.
+İyi sosisi üç şey belirler: yeterli yağ, tartılmış tuz ve soğukluk. Yağsız karışım kuru ve sert olur. Yağ ısınırsa bıçakta sıvanır, ete dağılır ve pişerken dışarı akar. Bu yüzden et, yağ ve makine parçaları çalışmaya başlamadan iyice soğutulur, hatta et kısa süre dondurucuda sertleştirilir.
+Çekilen karışım tuzla birlikte, yüzeyi yapış yapış olana kadar yoğrulur. Kılıf şart değildir: aynı karışım köfte gibi yassı ya da silindir biçiminde de pişer. Kılıfa dolduracaksan hava boşluğu bırakma ve kılıfı çatlayacak kadar sıkı doldurma.
+~ Tuz etin kas proteinlerinin bir kısmını çözer. Yoğurma bu yapışkan proteinleri parçaların arasına yayar; ısıyla pıhtılaşınca suyu ve yağı tutan bir ağ oluşur.
+= Yağ oranı :: toplam ağırlığın yüzde 20-30'u
+= Tuz :: et ve yağ ağırlığının yüzde 1,5-2'si; tartarak koy
+= İç sıcaklık (dana, kuzu, domuz) :: en az 71 °C
+= Çiğ taze sosis dolapta :: 1-2 gün; daha uzunsa dondur
++ Avucuna aldığın karışım yapışkan bir yüzey gösteriyor ve parçalar birbirinden ayrılmıyor.
++ Kesitte et ve yağ ayrı taneler olarak görünüyor, tavada erimiş yağ gölü oluşmuyor.
+- Eti ılık çekmek :: yağ sıvanır, doku yağlı ve kumlu olur. Et ve parçaları yeniden soğut.
+- Az yoğurmak :: sosis dilimlenince dağılır, suyunu bırakır. Yüzey yapışkanlaşana kadar yoğur.
+- Harlı ateşte pişirmek :: kılıf patlar, dışı yanar, içi çiğ kalır. Orta ateşte çevirerek pişir ve ortasını ölç.
+* Kılıfsız başla :: Karışımı streçle sarıp silindir yap ya da yassı köfte biçimi ver. Doldurma aleti gerekmez; bedeli kılıfın gevrek ısırığından vazgeçmektir.
+* Hazır kıymayla dene :: Kasaptan yağ oranı yüksek, iri çekilmiş kıyma iste, tuzunu tartıp yoğur. Makine gerekmez; bedeli dokuyu ve yağ oranını daha az denetlemendir.
+! Bütün partiyi doldurmadan küçük bir parça pişirip tat. Tuz ve baharatı düzeltmenin son anı budur. Tavuk ve hindi sosisi daha yüksek iç sıcaklık ister, resmî tabloya bak.
+? Aynı karışımı ikiye böl: yarısını yalnızca karıştır, yarısını yapışkanlaşana kadar yoğur. Pişirip dilimle ve dağılmayı, sululuğu karşılaştır.
+
+# kombucha | Kombucha | kombucha, kombuça, scoby | 3 | olcek:7-10 | how to brew kombucha safely at home scoby ph | 2026-12-23
+> Kombucha, şekerli çayın maya ve asetik asit bakterilerinden oluşan canlı bir kültürle mayalanmasıyla yapılan ekşi içecektir.
+Kültürün gözle görülen kısmı SCOBY denen jelimsi disktir. İşe onunla birlikte önceki partiden ayrılan ekşi sıvıyla başlanır. Bu sıvı yeni çayı ilk günden asitlendirir ve istenmeyen canlılara yer bırakmaz.
+Çay demlenir, şeker eritilir ve karışım oda ısısına inmeden kültür eklenmez. Kavanozun ağzı sinek girmeyecek ama hava alacak biçimde bezle kapatılır. Süre uzadıkça tatlılık azalır, ekşilik artar; kararı tadarak ver, güvenliği pH ölçerek denetle.
+Hamile olanlar ve bağışıklığı zayıf kişiler ev yapımı kombuchadan uzak durmalıdır. İçecekte doğal olarak bir miktar alkol de oluşur.
+~ Maya şekeri parçalayıp alkol ve gaz üretir, bakteriler alkolün bir bölümünü aside çevirir. Düşen pH küfü ve zararlı bakterileri baskılar.
+= Şeker :: litre suya yaklaşık 50 g
+= Başlangıç sıvısı :: litreye yaklaşık 60-125 ml; pH'ı 4,0 ya da altında
+= Sıcaklık :: oda ısısı, yaklaşık 21 °C
+= İlk mayalanma :: 7-10 gün
+= Bitmiş içeceğin pH'ı :: 4,2 ya da altında, 2,5'in altına inmeden
++ Yüzeyde yeni, soluk renkli ve pürüzsüz bir tabaka oluşuyor, koku ekşi ve temiz.
++ Tadı tatlıdan ekşiye dönmüş, ölçtüğün pH güvenli aralıkta.
+- Başlangıç sıvısını az koymak :: çay geç asitlenir, küf riski artar. Ekşi sıvıyı ölçerek ekle.
+- Tüylü küfü kazıyıp devam etmek :: mavi, yeşil, gri, kahverengi ya da siyah tüylenme varsa kültürü de sıvıyı da at.
+- Şişeyi oda ısısında unutmak :: gaz birikir, şişe patlayabilir. Gazlanınca buzdolabına al.
+* Hazır kültürle başla :: Güvenilir bir satıcıdan SCOBY'yi ekşi sıvısıyla birlikte al. Kendin üretmeyle uğraşmazsın; bedeli para vermektir.
+* Sade partiyi bölerek tatlandır :: Kültürü yalnızca sade çayda tut, meyve ve baharatı ayırdığın şişeye ekle. Kültür temiz kalır; bedeli fazladan şişe ve takiptir.
+! Her partiden bir sonrakine yetecek ekşi sıvıyı ilk iş olarak ayır ve her mayalanmanın gününü, sıcaklığını, pH'ını not et.
+? Yedinci günden başlayarak her gün bir kaşık tat ve pH ölç. Damağının beğendiği noktanın sayıda nereye denk geldiğini gör.
+
+# tarhana | Tarhana | tarhana, tarhana mayalama, yaş tarhana, toz tarhana | 2 | oran:Un 3;Süzme yoğurt 1 | how to make tarhana fermented yogurt soup drying | 2026-12-25
+> Tarhana, un ya da tahılın yoğurt, sebze ve baharatla yoğrulup mayalandırıldıktan sonra kurutulmasıyla yapılan çorbalıktır.
+Hamurda iki canlı birlikte çalışır: laktik asit bakterileri ekşiliği, maya ise kabarmayı ve ekmeğimsi kokuyu getirir. Yoğurt hem bakteriyi hem sütün tadını taşır. Domates, biber ve soğan oranı yöreden yöreye, evden eve değişir.
+Mayalanan hamur küçük parçalar hâlinde bez üstüne serilip kurutulur, yarı kuruyken ufalanır, iyice kuruyunca elenir. Kurutma onu yazdan kışa taşıyan adımdır. Toz, pişerken suda ya da et suyunda çözülür ve nişastasıyla çorbayı koyulaştırır.
+~ Asit pH'ı düşürür, kurutma suyu uzaklaştırır. İkisi birlikte bozulmaya yol açan canlıların çoğalmasını zorlaştırır. Bu, kirli ya da küflü hamuru temize çıkarmaz.
+= Un ve süzme yoğurt :: ağırlıkça yaklaşık 3-4 kısım una 1 kısım yoğurt
+= Mayalanma :: serin oda koşulunda yaklaşık 3-7 gün, hamurun durumuna göre
+= Kuru tarhananın nemi :: yüzde 10'un altında
+= Kuru tarhananın pH'ı :: yaklaşık 3,8-4,4
++ Hamur kabarmış, kokusu temiz ve ekşi.
++ Kuru parça ovalayınca çıtırdayarak dağılıyor, ortasında yumuşak ya da koyu nokta kalmıyor.
+- Kalın parçalarla kurutmak :: dışı kurur, içi nemli kalıp küflenebilir. İnce ve eşit parçala, sık sık çevir.
+- Küflü yeri ayıklayıp devam etmek :: küf gözle görünenden derine yayılabilir. Küflenen partiyi at.
+- Tam kurumadan kavanoza koymak :: kalan nem kapalı kapta küf yapar. Elediğin tozu bir süre daha serip öyle kaldır.
+* Sebzeyi önceden pişirip koyulaştır :: Domates ve biberi suyunu çektirip soğut, öyle yoğur. Daha az un gider ve kurutma kısalır; bedeli ocak başında geçen süre ve taze sebze kokusunun azalmasıdır.
+* Gıda kurutucu kullan :: Parçaları tek sıra diz. Havaya ve güneşe bağlı kalmazsın; bedeli elektrik ve küçük partilerdir.
+! Kurutmayı gölgede ve hava akımında yap; rengi daha iyi korunur. Hamuru kurak günlere denk getir.
+? Aynı hamurun yarısını üçüncü gün, yarısını yedinci gün kurut. İki çorbayı yan yana pişirip ekşilik ve koku farkını tat.
+`);
+
+V('usta', String.raw`
+# kahve-cay | Kahve ve çay demleme | kahve demleme, çay demleme, filtre kahve, ekstraksiyon | 2 | oran:Kahve 1;Su 18 | how to brew filter coffee and tea ratio temperature extraction | 2026-12-22
+> Demleme, suyun kahve ya da çaydan tat ve aroma maddelerini çözüp almasıdır; sonucu oran, sıcaklık, süre ve parça boyu belirler.
+Kahveyi iki ayrı ölçüyle düşün. Güç, fincandaki çözünmüş maddenin yoğunluğudur. Verim, kuru kahvenin ne kadarının suya geçtiğidir. Bir kahve hem koyu hem az çözünmüş olabilir. Gücü esas olarak oranla, verimi öğütme ve süreyle ayarlarsın.
+Çayda yaprağın türü sıcaklığı belirler. Yeşil çay sıcak suya karşı hassastır, siyah çay kaynar suya dayanır. Oolong ikisinin arasında, çoğunlukla 85-95 °C civarında demlenir. Paketteki öneri iyi bir başlangıçtır, sonrasını tadarak ayarla.
+~ İnce öğütme ve küçük yaprak parçası suyla temas eden yüzeyi büyütür, çözünme hızlanır. Sıcak su da daha hızlı ve daha çok madde çeker. Az çözünme çoğunlukla ince ve ekşi, fazla çözünme sert ve acı bir tat verir.
+= Filtre kahve oranı :: 1 litre suya yaklaşık 55 g kahve (1:18)
+= Kahve için su :: 90-96 °C
+= Hedef verim :: kuru kahvenin yüzde 18-22'si
+= Yeşil çay :: 70-80 °C, 1-3 dakika
+= Siyah çay :: 93-100 °C, 3-5 dakika
+= Dökme çay :: 240 ml suya yaklaşık 2 g; damağına göre artır
++ Kahvede tatlılık, asit ve acılık dengeli; hiçbiri tek başına öne çıkmıyor.
++ Aynı oran, öğütme ve süreyle her gün aynı fincanı alıyorsun.
+- Ölçmeden demlemek :: neyi değiştireceğini bilemezsin. Kahveyi ve suyu tart, süreyi tut.
+- Yeşil çaya kaynar su dökmek :: acı ve buruk olur. Suyu kaynattıktan sonra biraz bekletip kullan.
+- Birkaç şeyi birden değiştirmek :: hangisinin işe yaradığı anlaşılmaz. Her denemede tek değişken oynat.
+* Suyu bir kez tart :: Sürahinde ve kahve kaşığında doğru miktarı bir kez ölçüp işaretle. Her sabah terazi gerekmez; bedeli, kahve değişince ağırlığın kaymasıdır.
+* Süzgeçli demlik kullan :: Çayı süre dolunca süzgeçle birlikte çıkar. Acılaşmayı önlersin; bedeli, dar süzgeçte yaprağın rahat açılamamasıdır.
+! Kahve ekşi ve cılızsa önce öğütmeyi incelt, acı ve sertse kalınlaştır. Gücü beğenmiyorsan oranı değiştir.
+? Aynı kahveyi aynı oranla üç öğütme boyunda demle. Yan yana, ılıyınca tat ve ekşiden acıya giden çizgiyi not et.
+
+# servis-isisi | Servis sıcaklığı ve tabak ısısı | servis sıcaklığı, servis ısısı, tabak ısıtma, tabak ısısı | 2 | olcek:4-60 | serving temperature warm plates hot holding food | 2026-12-24
+> Yemeğin sofraya doğru sıcaklıkta ulaşması için tabağı, bekleme yerini ve süreyi birlikte yönetmektir.
+Tabak da pişirmenin parçasıdır. Soğuk porselen, üstüne koyduğun sosun ısısını hemen çeker; sos donuklaşır, tereyağlı bağ sertleşir. Sıcak yemeğe ılık tabak, soğuk yemeğe serin tabak hazırla.
+Damak sıcaklığa duyarlıdır. Buz gibi yemekte tat ve koku geride kalır, bu yüzden peyniri ve olgun domatesi tadarken çok soğuk olmamasına dikkat et. Tuz ayarını da yemeği servis edeceğin sıcaklıkta yap.
+Beklemek zorunda kalan yemekte lezzetten önce güvenlik gelir: sıcak olan sıcak, soğuk olan soğuk kalır. Arada kalan ılık bölge bakterilerin hızla çoğaldığı yerdir.
+~ Isı her zaman sıcaktan soğuğa akar. İnce ve yayvan duran yemek geniş yüzeyinden ve altındaki tabaktan hızla ısı kaybeder; yığılmış ve üstü örtülü yemek daha geç soğur.
+= Sıcak bekletme :: 60 °C ve üstü
+= Soğuk bekletme :: 4 °C ve altı
+= Oda sıcaklığında süre :: en çok 2 saat
+= Çok sıcak havada süre :: ortam 32 °C'yi aşıyorsa en çok 1 saat
++ Tabak elle rahat tutulacak kadar ılık ve sos ilk lokmada hâlâ akışkan.
++ Bekleyen sıcak yemeği termometreyle ölçtüğünde 60 °C'nin altına inmemiş.
+- Sıcak yemeği soğuk tabağa koymak :: sos donar, yemek hemen ılır. Tabakları servisten önce ısıt.
+- Yeşilliği ve soğuk mezeyi sıcak tabağa dizmek :: yaprak solar, yağ erir. Soğuk yemeğin tabağını ayrı ve serin tut.
+- Yemeği kısık bir ısıtıcıda güvende sanmak :: bazı ısıtıcılar 60 °C'yi tutamaz. Yemeğin kendisini ölç.
+* Sıcak suyla ısıt :: Tabakları sıcak suda beklet ve servisten hemen önce kurula. Fırında yer açman gerekmez; bedeli her tabağı tek tek kurulamaktır.
+* Küçük partiler çıkar :: Yemeğin tamamını masaya koyma, küçük kaplarla yenile. Kalanı ocakta ya da dolapta doğru sıcaklıkta tutarsın; bedeli mutfağa sık gidip gelmektir.
+! Tabağı kurmadan önce sırayı düşün: en geç soğuyan önce, en çabuk soğuyan ve eriyen en son girer.
+? Aynı sosu biri ılık biri soğuk iki tabağa koy. Birkaç dakika sonra ikisinin kıvamını, parlaklığını ve tadını karşılaştır.
+
+# sarap-eslestirme | Şarap ve yemek eşleştirme | şarap eşleştirme, şarap seçimi, tanen | 3 | cubuk:Köpüklü 5;Beyaz ve roze 9;Hafif kırmızı 13;Gövdeli kırmızı 17 | wine and food pairing basics | 2026-12-25
+> Şarap eşleştirme, yemeğin tadının şarabı nasıl değiştirdiğini hesaba katarak şişe seçmektir.
+Renk kuralından önce tabaktaki baskın tada bak. Çoğu zaman belirleyici olan etin kendisi değil, sosun tuzu, ekşisi, tatlısı ve acısıdır.
+Tuz ve yağ, tanenli ve asitli şarabı yumuşatır. Asitli yemek asitli şarap ister. Tatlı yemeğin yanında şarap en az onun kadar tatlı olmalı, yoksa ince ve ekşi gelir. Acı biber alkolün yakıcılığını artırır; düşük tanenli, hafif tatlı bir şarap daha rahat eder. Umami baskınsa genç, meyvemsi ve az tanenli olanı seç.
+~ Şarap şişede aynı kalır ama ağzındaki algı değişir. Lokmadaki tuz, asit ya da şeker, hemen ardından gelen yudumda asidi, taneni ve meyveyi daha güçlü ya da daha zayıf hissettirir.
+= Köpüklü şarap :: yaklaşık 3–7 °C
+= Beyaz ve roze :: yaklaşık 7–12 °C
+= Hafif kırmızı :: yaklaşık 12–15 °C
+= Gövdeli kırmızı :: yaklaşık 15–18 °C
++ Yudum lokmadan sonra da meyveli ve dengeli kalıyor.
++ Ne yemek şarabı ne de şarap yemeği bastırıyor.
+- Tatlının yanına sek şarap vermek :: şarap ekşi ve boş kalır. Tatlıdan daha az tatlı olmayanı seç.
+- Çok acılı yemeğe yüksek alkollü, tanenli kırmızı açmak :: yanma ve burukluk büyür. Hafif, az tanenli bir şişeye geç.
+- Kırmızıyı sıcak odada bekletmek :: alkol öne çıkar. Servisten önce kısa süre buzdolabında tut.
+* Yöreyi eşleştir :: Yemek nereninse önce oranın şarabını dene. Düşünme yükü azalır; bedeli her zaman en iyi eşi bulamamandır.
+* Tek şişe gerekiyorsa orta yolu al :: Asidi canlı, tanesi az bir şarap ya da sek bir köpüklü çok tabağa uyar; bedeli hiçbirinde çarpıcı olmamasıdır.
+! Menüde şarabı en son düşünme. Sosu tadarken yanındaki yudumu da tat; bazen şişeyi değil, tabaktaki tuzu ya da asidi ayarlamak gerekir.
+? Aynı şaraptan önce sade, sonra bir dilim limonun, en son bir tutam tuzun ardından yudum al. Üç yudumu yan yana not et.
+`);
+
+V('modern', String.raw`
+# transglutaminaz | Transglutaminaz (et yapıştırıcı) | transglutaminaz, transglutaminase, et yapıştırıcı, meat glue | 3 | olcek:8-10 | transglutaminase meat glue technique bonding restructured meat | 2026-12-23
+> Transglutaminaz, proteinleri birbirine bağlayarak ayrı parçaları tek parça gibi tutturan bir enzimdir.
+Mutfakta toz olarak kullanılır. İnce bir fileto kuyruğunu ikiye katlayıp eşit kalınlıkta porsiyon yapabilir, derisi ayrılmış tavuğa deriyi geri tutturabilir ya da küçük parçalardan düzgün bir rulo kurabilirsin. Amaç çoğunlukla eşit pişme ve düzgün dilimdir.
+Tozu kuru olarak serpebilir ya da az suyla bulamaç yapıp fırçayla sürebilirsin. Parçaları hemen birleştir, arada hava bırakmadan streçle sıkıca sar ve buzdolabında beklet. Bağ kurulduktan sonra dilimleyip pişirirsin.
+Bağlanmış et artık bütün parça sayılmaz. Dış yüzeydeki bakteriler içeri taşınmış olabilir, bu yüzden yalnızca dışını mühürleyip içini pembe bırakmak güvenli değildir. Misafire sunarken parçaların birleştirildiğini söyle.
+~ Enzim, komşu protein zincirlerindeki iki amino asit (glutamin ve lizin) arasında güçlü bir bağ kurar. Bağ için zaman ve sıkı temas gerekir; arada boşluk kalan yer tutmaz.
+= Doz :: 1 kg ürüne yaklaşık 8-10 g; ürünün etiketine bak
+= Bekletme :: buzdolabında en az 4 saat, 24 saate kadar
+= Bağlanmış dana, kuzu, domuz :: merkezde en az 71 °C
+= Bağlanmış kümes eti :: merkezde en az 74 °C
++ Streci açtığında parça tek gövde gibi kalkıyor, ek yeri kendiliğinden ayrılmıyor.
++ Dilimde kalınlık her yerde eşit ve pişme dengeli.
+- Bol toz serpmek :: fazlası bağı güçlendirmez, yüzeyde istenmeyen tat ve doku bırakabilir. İnce ve eşit bir tabaka yeter.
+- Gevşek sarmak :: arada hava kalır ve ek yeri pişerken açılır. Streci uçlarından çevirerek sıkılaştır.
+- Bağlanmış bifteği az pişirmek :: içte kalan yüzey bakterileri ölmeyebilir. Merkezi termometreyle ölç.
+* Bulamaçla sür :: Tozu az suyla karıştırıp fırçayla sür; toz havaya kalkmaz ve dağılım eşitlenir. Bedeli, karışımı hemen kullanmak zorunda olmandır.
+* Streçle rulo yap :: Parçaları streç üstünde dizip sucuk gibi sar. Kalıp ya da vakum makinesi gerekmez; bedeli biraz el alışkanlığıdır.
+! Toz enzimi soluma ve havaya savurma. Eldiven tak, büyük miktarda çalışıyorsan maske kullan; açtığın paketi ağzı sıkı kapalı ve ürünün söylediği sıcaklıkta sakla.
+? İki eş tavuk göğsü şeridini al. Birine enzim sür, birine sürme; ikisini aynı şekilde sarıp beklet, pişirip dilimle ve ek yerlerini karşılaştır.
+
+# sodyum-sitrat | Sodyum sitratlı peynir sosu | sodyum sitrat, eritme tuzu, peynir sosu | 3 | olcek:2-3 | sodium citrate cheese sauce technique emulsifying salt | 2026-12-24
+> Sodyum sitrat, peynirin erirken yağını salmadan pürüzsüz bir sosa dönüşmesini sağlayan bir eritme tuzudur.
+Un ve meyane olmadan, neredeyse yalnızca peynir tadı taşıyan bir sos kurarsın. Sıvıda sitratı erit, ocağı kıs ve rendelenmiş peyniri azar azar ekleyip karıştır ya da el blenderıyla çek. Sıvı su, süt ya da bira olabilir.
+Kıvamı sıvı miktarı belirler. Az sıvı koyu bir kaplama ve soğuyunca dilimlenebilen bir kütle, çok sıvı akışkan bir sos verir. Sitrat ekşimsi ve tuzlu bir iz bırakır; fazlası peynirin tadını da köreltir, bu yüzden tuzu en sonda ayarla.
+~ Peynirde süt proteinlerini kalsiyum köprüleri bir arada tutar. Sitrat kalsiyumu bağlar, yerine sodyum geçer. Proteinler suda daha iyi dağılır ve yağı sıvının içinde tutan bir emülgatör gibi çalışır.
+= Sitrat :: peynir ağırlığının yüzde 2-3'ü
+= Sıvı :: 100 g peynire yaklaşık 50-100 g; koyuluğa göre ayarla
+= Sıcak tutma :: en az 57 °C
+= Oda sıcaklığında en çok :: 2 saat
+= Sıcak tutulacak artan sosu yeniden ısıtma :: en az 74 °C
++ Sos kaşıktan kesintisiz akıyor, üstünde ayrılmış yağ ya da pütür yok.
+- Peyniri bir kerede dökmek :: topak oluşur ve ortası geç erir. Azar azar ekle, her parti eriyince devam et.
+- Sitratı göz kararı artırmak :: tat tuzlu ve ekşimsi olur. Tart ve alt sınırdan başla.
+- Sosu ocak kenarında ılık bekletmek :: bakteri çoğalır. Sıcak tut ya da sığ kaplara bölüp hızla soğut.
+* Dilim peynir yap :: Az sıvıyla hazırladığın sosu kâğıt serili kaba ince dök, dolapta dondurup kes. Burgerde düzgün erir; bedeli beklemek ve dolapta yer ayırmaktır.
+* Artık peynirleri birleştir :: Kalan sert ve yarı sert parçaları rendeleyip aynı sosta erit. Fire azalır; bedeli tadın her seferinde değişmesidir.
+! Sosun karakteri peynirden gelir. Eriyen genç bir peyniri gövde, olgun bir peyniri tat için birlikte kullan.
+? Aynı peynirden iki küçük parti yap: birine sitrat koy, birine koyma. Aynı kısık ateşte erit ve yağın ayrılıp ayrılmadığını karşılaştır.
+
+# akiskan-jel | Akışkan jel (fluid gel) | akışkan jel, fluid gel, agar sosu | 3 | cubuk:Akıcı sos (g agar/kg) 5;Koyu kıvam (g agar/kg) 20 | fluid gel agar technique plating sauce | 2026-12-25
+> Akışkan jel, önce katı olarak dondurulan bir jelin blenderda parçalanmasıyla elde edilen, püre gibi duran ama kaşıkla rahat akan sostur.
+Meyve suyu, et suyu, kahve ya da turşu suyu gibi ince bir sıvıyı un, nişasta ve uzun çektirme olmadan parlak bir sosa çevirir. En yaygın aracı agardır: sıvıda kaynatılır, soğuyunca sert jel olur, sonra pürüzsüzleşene kadar çekilir.
+Kıvamı agar miktarı belirler. Az agar akıcı bir sos, çok agar tabakta dik duran koyu bir krema verir. Çektikten sonra hâlâ pütürlüyse ince süzgeçten geçir; çok koyuysa azar azar sıvı ekleyip yeniden çek.
+~ Agar soğurken suyu tutan bir ağ kurar. Blender bu ağı küçücük jel parçalarına böler. Parçalar birbirine dayandığı için sos tabakta durur, kaşık ya da sıkma şişesi itince kayıp akar.
+= Agar oranı :: sıvı ağırlığının %0,5-2'si; az olanı akıcı, çok olanı koyu
+= Başlangıç denemesi :: 400 g sıvıya 4 g agar (%1)
+= Eritme :: karıştırarak kaynama noktasına (100 °C) getir
+= Donma :: ılıklaşınca, yaklaşık 45 °C'nin altında
+= Erime :: yaklaşık 80 °C'ye kadar jel kalır
++ Kaşıkla bıraktığın nokta yayılmadan duruyor, yüzeyi parlak ve pürüzsüz.
+- Agarı kaynatmadan bırakmak :: toz tam çözünmez, jel tutmaz. Karıştırarak kaynat.
+- Jel tam donmadan çekmek :: kıvam düzensiz olur. Sığ bir kapta soğut ve sertleşmesini bekle.
+- Ekşi sıvıda az agar kullanmak :: asit jeli zayıflatır. Agarı nötr bir sıvıda kaynat, ekşi kısmı sonra kat ya da oranı biraz artır.
+* Sığ tepside dondur :: Sıcak karışımı ince bir tabaka hâlinde dök ve dolaba koy. Çabuk sertleşir; bedeli dolapta düz bir yer ayırmaktır.
+* El blenderıyla dar kapta çek :: Jeli küp küp kesip yüksek ve dar bir kaba koy. Küçük miktarda bile bıçaklar boşa dönmez; bedeli robot kadar pürüzsüz olmayabilmesidir.
+* Sıkma şişesine doldur :: Servisten önce şişeye al, dolapta tut. Noktaları hızla atarsın; bedeli sık süzmezsen ucun tıkanmasıdır.
+! Sosun tadını jel yapmadan önce ayarla, serviste bir kez daha tat. Soğuk yenecek bir sosu soğukken dene.
+? Aynı meyve suyundan %0,5 ve %1,5 agarlı iki küçük jel yap, çek ve tabağa birer kaşık koy. Hangisinin yayıldığını, hangisinin dik durduğunu gör.
+`);
+
+V('kolay', String.raw`
+# cozdurme | Güvenli çözdürme | çözdürme, buz çözdürme, çözündürme, donmuş et | 1 | cubuk:Kıyma, kümes, deniz ürünü (gün) 2;Büyük kırmızı et parçası (gün) 5 | how to thaw frozen meat safely refrigerator cold water | 2026-12-23
+> Donmuş besini, dışı bakterilerin hızla çoğaldığı sıcaklığa çıkmadan yumuşatma işidir.
+Üç güvenli yol vardır: buzdolabı, soğuk su ve mikrodalga. Buzdolabı en yavaş ama en rahat olanıdır: akşamdan indirir, suyu akıp başka yiyeceğe damlamasın diye bir kabın içinde en alt rafa koyarsın. Büyük parçalar bir günden uzun isteyebilir.
+Acelen varsa eti sızdırmaz bir poşete koyup soğuk suya batır. Mikrodalga en hızlısıdır ama bazı köşeler pişmeye başlar, bu yüzden hemen ocağa geçmen gerekir.
+~ Çözülme dıştan içe ilerler. Tezgâhta bekleyen parçanın ortası hâlâ buz tutarken dışı ısınır ve bakteri çoğalmaya başlar. Soğuk su ısıyı soğuk havadan çok daha hızlı taşır, ama besini yine serin tutar.
+= Buzdolabı sıcaklığı :: 4 °C ya da altı
+= Soğuk suda süre :: bütün hindide her 500 g için yaklaşık 30 dakika
+= Soğuk suyu değiştirme :: 30 dakikada bir
+= Çözüldükten sonra dolapta kıyma, kümes, deniz ürünü :: 1-2 gün
+= Çözüldükten sonra dolapta büyük kırmızı et parçası :: 3-5 gün
++ Parça baştan sona bükülüyor, ortasında sert buz çekirdeği kalmamış.
+- Tezgâhta ya da sıcak suda çözdürmek :: dış yüzey tehlikeli sıcaklıkta bekler. Dolap, soğuk su ya da mikrodalga kullan.
+- Soğuk suda ya da mikrodalgada çözüleni çiğ hâlde yeniden dondurmak :: önce pişir, sonra dondur. Yalnızca dolapta çözülen pişirmeden yeniden dondurulabilir, kalitesi biraz düşer.
+- Poşetsiz suya koymak :: et su çeker, tadı dağılır ve bakteri çevreye yayılabilir. Sızdırmaz poşet kullan.
+* Yassı dondur :: Kıymayı ve kuşbaşını poşette ince bir levha hâlinde yay, öyle dondur. Çok daha çabuk çözülür; bedeli dondururken porsiyonlamaya ayırdığın birkaç dakikadır.
+* Donmuşken pişir :: Küçük parçaları, kıymayı ve balık filetosunu doğrudan tavada pişirebilirsin. Çözdürme beklemezsin; bedeli sürenin uzaması ve mühür renginin zayıf kalmasıdır. İçini termometreyle ölç.
+! Yarının etini bu akşamdan dolaba indirmeyi mise en place listene yaz. İyi mutfakta çözdürme acil iş değil, planlı iştir.
+? Aynı ağırlıkta iki kıyma paketinden birini top, birini yassı dondur. İkisini soğuk suda çöz ve süreleri karşılaştır.
+
+# sogutma-isitma | Artıkları güvenle soğutma ve ısıtma | hızlı soğutma, yeniden ısıtma, buz banyosu, artık yemek | 1 | cubuk:57 °C'den 21 °C'ye (en çok saat) 2;21 °C'den 5 °C'ye (en çok saat) 4 | how to cool and reheat leftovers safely ice bath shallow pan | 2026-12-26
+> Pişmiş yemeği bakterilerin çoğaldığı sıcaklık aralığından hızla geçirip sonra güvenle yeniden ısıtma işidir.
+Büyük ve derin bir tencere dolapta bile saatlerce ortasından ılık kalır. Yemeği sığ kaplara böl, büyük eti parçala. Çorba ve yahniyi yarısı buz, yarısı su dolu lavaboya oturtup karıştırarak soğut.
+Sığ kaptaki sıcak yemeği dolaba koyabilirsin. Soğuyana kadar kapağı aralık bırak ya da gevşek ört, soğuyunca sıkıca kapat. Çiğ besinlerin üstündeki bir rafa yerleştir.
+~ Isı yemeğin ortasından yüzeye yavaş ilerler. Sığ kap bu yolu kısaltır, yüzeyi büyütür. Karıştırmak ortadaki sıcak kısmı soğuk kenara taşır.
+= Dolaba girme süresi :: pişirme ya da servisten sonra en geç 2 saat; ortam 32 °C'den sıcaksa 1 saat
+= Profesyonel mutfak ölçütü :: 57 °C'den 21 °C'ye 2 saatte, ardından 5 °C ve altına 4 saatte
+= Kaptaki yemek derinliği :: 5-7 cm'yi geçmesin
+= Yeniden ısıtma :: merkezde en az 74 °C
+= Dolapta bekleme :: 3-4 gün
++ Isıttığın yemeğin en kalın yerinde termometre 74 °C gösteriyor; çorba ve sos fokur fokur kaynıyor.
+- Tencereyi soğusun diye gece boyu ocakta bırakmak :: yemek uzun süre tehlikeli aralıkta kalır. Böl ve 2 saat dolmadan dolaba kaldır.
+- Koklayıp güvenli saymak :: hastalık yapan bakteri koku ve görüntü değiştirmeyebilir. Süreyi ve tarihi esas al.
+- Sıcak yemeği derin kapta sıkıca kapatmak :: ısı içeride hapsolur. Sığ kap kullan, soğuyana kadar gevşek ört.
+* Tarihli bant :: Her kaba pişirme gününü yaz. Neyi ne zaman atacağını düşünmezsin; bedeli bant ve kalemi el altında tutmaktır.
+* Porsiyonla soğut :: Yemeği baştan yiyeceğin porsiyonlara ayır. Hem çabuk soğur hem yalnızca gerekeni ısıtırsın; bedeli daha çok kap yıkamaktır.
+! Soğutmayı pişirme planının parçası say: ocağı kapatmadan önce kaplar ve buz hazır olsun.
+? Aynı çorbanın yarısını derin kapta, yarısını sığ kapta buz banyosuna oturt. Yarım saat sonra iki merkezi termometreyle ölç.
+`);
+
+KOLAYLAR(String.raw`
+fond |Karides kabuğu poşeti :: Karides kabuklarını ve kafalarını dondurucuda biriktir. Dolunca az yağda kavur, üstünü suyla ört ve kısa süre tıkırdat; risotto ve makarna sosu için hazır deniz tabanın olur.
+sote | Havlu arasında 10 dakika :: Deniz tarağı ve karidesi iki kat kâğıt havlu arasına al, hafifçe bastır ve dolapta 10 dakika beklet. Kuru yüzey tavada daha çabuk renk alır.
+seker-asamalari | Kenarı ıslak fırçayla sil :: Tencerenin kenarında biriken şeker taneleri şurubun tamamını kristalleştirebilir. Suya batırılmış fırçayla bir kez silmen yeter.
+yufka-acma | Baklavayı pişmeden dilimle :: Dilimleri fırına girmeden, keskin bıçakla kes. Pişmiş yufka kesilirken dağılır; çiğken kesilen dilim şerbeti de aralardan alır.
+blanching | Haşlanmış otu bezle sık :: Ispanağı soğuttuktan sonra temiz bir beze koy ve burarak sık. Elle sıkmaktan hızlıdır; bedeli yıkanacak bir bezdir.
+baharat-acma | Karışımı küçük kavanozda kur :: Sık kullandığın kuru ot ve tohumları az miktarda önceden karıştır ve tarih yaz. Her yemekte tek tek ölçmezsin; bedeli, oranı sonradan ayıramamandır.
+braise | Bir gün önceden pişir :: Braise'i soğutup dolapta beklet, donan yağı kaşıkla al ve ertesi gün ısıt. Yağ süzmek kolaylaşır; bedeli dolapta yer ve plan yapmaktır. Sıcak tencereyi tezgâhta uzun bırakma, küçük kaplara bölerek hızlı soğut.
+rosto | Kemiksiz parçayı iple bağla :: Kalınlığı eşitlenen parça daha dengeli pişer ve düzgün dilimlenir. Birkaç halka yeter; kasaptan bağlı da isteyebilirsin.
+dinlendirmeli-pilav | Karabuğdayı yumurtayla kapla :: Tencereye girmeden önce karabuğdayı çırpılmış yumurtayla karıştırıp tavada taneler ayrılana kadar kurut, sonra sıcak suyu ekle. Taneler lapalaşmadan kalır; bedeli bir yumurta ve birkaç dakikadır.
+kolay-saklama | Pişmiş tahılı yassı paketle :: Fazla pişirdiğin bulgur ya da arpayı tepside soğut, poşete ince bir tabaka hâlinde koyup dondur. Gerektiği kadar kırıp alırsın; bedeli dokunun biraz yumuşamasıdır.
+vinaigrette | Kavanozun dibini değerlendir :: Biten hardal kavanozuna sirke, yağ ve tuz koyup kapağı kapat ve çalkala. Kâse kirletmezsin; bedeli ölçünün göz kararı kalmasıdır.
+izgara | Ot demetini fırça yap :: Biberiye ve kekik dallarını iple bağla, yağa batırıp ete sür. Ayrı fırça gerekmez. Çiğ ete değen demeti ve yağı servis sosu olarak kullanma.
+kurleme | Küçük parçayla tat testi :: Kıymalı bir karışımı kılıfa ya da kalıba almadan önce fındık kadar bir parça pişirip tat. Tuz hatasını parti bitmeden yakalarsın; bedeli bir tava kirletmektir. Çiğ karışımı tatma.
+kolay-temizlik | Et makinesini ekmekle süpür :: Çekim bitince birkaç parça bayat ekmek geçir; içeride kalan et ve yağı önüne katar. Ardından parçaları yine söküp sıcak sabunlu suyla yıka ve kurula.
+kolay-aletler | French press ile süz :: Aromatik yağı ya da ılık süt infüzyonunu French press'e al ve pistonu yavaşça indir. Bez süzgeç aramazsın; bedeli ince tortunun bir kısmının geçmesi ve kokunun hazneye sinebilmesidir.
+kolay-misafir | Çayı koyu demle, bardakta aç :: Küçük demlikte koyu bir dem hazırla, her bardağı sıcak suyla isteğe göre aç. Kalabalıkta herkes kendi koyuluğunu alır; bedeli, uzun bekleyen demin acılaşmasıdır.
+sous-vide | Ruloyu önce streçle biçimlendir :: Eti streçle sıkı rulo yapıp dolapta dinlendir, sonra poşete koy. Şekil daha düzgün kalır ve dilim dağılmaz; bedeli bekleme süresidir.
+tavuk-parcalama | Kemiksiz budu rulo sar :: Budu açıp kalınlığı eşitle, baharatla ve sıkıca sarıp bağla. Eşit pişer, kolay dilimlenir; bedeli kemiği ayırmak için birkaç dakikadır.
+balik-fileto | Deriye sığ çizik at :: Filetonun derisine keskin bıçakla birkaç sığ kesik aç. Deri ısıda büzülüp eti kıvırmaz. Bedeli, derin kesersen etin açılıp kurumasıdır.
+muhurleme | Kâğıtla yapışmaz mühür :: İnce balık filetosunu tavaya pişirme kâğıdı serip üstünde mühürle. Deri yapışmadan kalkar; bedeli rengin biraz daha açık olması ve dipte az fond kalmasıdır.
+terletme | Mantarı robotta kıy :: Duxelles için mantarı robotta kısa darbelerle çek, sonra suyu uçana kadar kavur. Elde kıymaktan hızlıdır; bedeli fazla çekersen püreleşmesidir.
+fond | Mantar sapı poşeti :: Temiz mantar saplarını ve kırpıntılarını dondurucuda biriktirip sebze suyuna kat. Ek malzemesiz derinlik verir; bedeli suyun rengini koyulaştırmasıdır.
+wok | Yarı donmuş eti dilimle :: Eti dondurucuda sertleşene ama taş kesmeyene kadar tut, sonra liflere dik ince dilimle. İnce dilim kolaylaşır; bedeli süreyi kaçırırsan bıçağın zor girmesidir.
+kolay-misafir | Çözdürmeyi takvime yaz :: Davet menüsündeki donmuş parçaları hangi gün dolaba indireceğini listeye ekle. Son gün telaşı kalmaz; bedeli dolapta yer ayırman gerekmesidir.
+makarna-baglama | Makarnayı sos tavasında bitir :: Makarnayı biraz diri süz, domates sosunun içinde kısaca çevir ve haşlama suyundan bir kaşık ekle. Sos yapışır, ayrıca koyulaştırman gerekmez; bedeli geniş bir tava kirletmektir.
+puree-coulis | Domatesi rendele :: Yaz domatesini ikiye kes ve kesik yüzünden iri rendeye sür; kabuk elinde kalır. Soymakla uğraşmazsın; bedeli çekirdeklerin sosta kalmasıdır.
+laktik-ferment | Kavanozun altına tabak koy :: Mayalanan kavanozu derin bir tabağın üstünde beklet. Taşan su tezgâha yayılmaz; bedeli bir tabağın günlerce meşgul kalmasıdır.
+sirke-tursu | Sıcak salamurayla hızlandır :: İnce dilimlenmiş sebzenin üstüne sıcak sirkeli karışımı dök ve soğuyunca dolaba kaldır. Tat daha çabuk işler; bedeli sebzenin biraz yumuşamasıdır.
+tabaklama | Boş tabakta prova yap :: Servisten önce parçaların yerini boş bir tabakta kurup fotoğrafını çek. Sıcak yemek elindeyken düşünmezsin; bedeli birkaç dakikalık ön hazırlıktır.
+jus | Sosu termosta beklet :: Bitmiş tava sosunu önceden sıcak suyla ısıtılmış bir termosa koy. Ocakta yer açılır ve sos koyulaşıp gitmez; bedeli kısa süre içinde kullanmak ve termosu iyi yıkamaktır.
+ana-soslar | Sosun üstüne kâğıt değdir :: Beşameli bekletecek ya da soğutacaksan pişirme kâğıdını doğrudan yüzeyine yapıştır. Kabuk tutmaz, süzmekle uğraşmazsın; bedeli bir parça kâğıttır.
+kizartma | Paneli parçayı tel üstünde beklet :: Kaplanan parçaları tabağa yığmak yerine tel ızgaraya diz ve dolapta beklet. Altı ıslanmaz; bedeli dolapta yer ve yıkanacak bir teldir.
+custard | Kremayı geniş tepside soğut :: Pastacı kremasını ince bir tabaka halinde yay ve yüzeyine pişirme kâğıdı değdir. Hızlı soğur, kabuk tutmaz; bedeli fazladan bir tepsidir.
+nisasta | Kıvamı soğuk tabakta sına :: Servis tabağını dolapta beklet ve üstüne bir kaşık karışım damlat. Soğuk hali erken görürsün; bedeli birkaç dakika beklemektir.
+yag | Sade yağı küçük porsiyonla :: Baharatlı ya da sade yağı küçük temiz kaplara bölüp dolaba koy. Büyük kavanozu her seferinde açmazsın; bedeli birkaç kap daha yıkamaktır.
+eksi-maya | Mayanın yerini işaretle :: Besledikten sonra kavanoza seviye hizasında bir lastik geçir. Ne kadar kabardığını bir bakışta görürsün; bedeli her beslemede lastiği kaydırmaktır.
+tavuk-parcalama | Sakatatı ayrı kaba al :: Tavuğu parçalamadan önce ciğer, yürek ve taşlığı çıkarıp ayrı bir kapla dolaba koy ya da dondur. Ziyan olmaz; bedeli bir kap daha yıkamaktır.
+bileme | Temizlikten önce masatla :: Zar ve damar ayıklamadan önce küçük bıçağın ağzını masattan geçir. Bıçak dokuyu çekiştirmeden keser; bedeli yarım dakikadır.
+fond | Suyu porsiyonla dondur :: Süzülmüş et suyunu soğutup küçük kaplarda dondur. Çorbaya hazır taban olur; bedeli dondurucuda yer kaplamasıdır.
+roux | Fazla meyane hazırla :: Meyaneyi soğutup küçük parçalar hâlinde dolapta ya da dondurucuda sakla. Çorbayı hızla koyulaştırırsın; bedeli baştan biraz daha karıştırmaktır.
+yogurt-peynir | Yoğurdu akşamdan süz :: Bezli süzgeci bir kabın üstüne koyup buzdolabında beklet. Sabaha koyu yoğurdun hazır olur; bedeli ayrılan suyla miktarın azalmasıdır.
+kurutma-toz | Kuruyanı ele :: Yarı kuru parçaları iri delikli süzgeçten ovarak geçir. Yüzey büyür, kurutma hızlanır; bedeli elle uğraşmaktır.
+damak-egitimi | Tek bardakla kıyasla :: Bir bardak suya limon, öbürüne tuz ekleyip aynı lokmanın ardından dene. Tatların birbirini nasıl değiştirdiğini ucuza öğrenirsin; bedeli birkaç bardak yıkamaktır.
+menu-yazimi | Menüyü tek kâğıtta sına :: Her tabağın yanına baskın tadını tek sözcükle yaz. Art arda gelen tekrarları hemen görürsün; bedeli ayrıntıların bu listede görünmemesidir.
+jole | Jelden küçük deneme al :: Bütün karışımı dökmeden önce soğuk bir tabağa bir kaşık damlat ve dolapta beklet. Kıvamı erken görürsün; bedeli birkaç dakika beklemektir.
+puree-coulis | Coulis'i şişede tut :: Süzülmüş coulis'i sıkma şişesine al ve dolapta sakla. Tabakta hızlı ve temiz çalışırsın; bedeli şişeyi yıkamaktır.
+wok | Sosu kâsede önceden karıştır :: Soya, sirke, şeker ve nişastayı ocağı açmadan tek kâsede birleştir, dökmeden önce bir kez daha karıştır. Kızgın wokta şişe aramazsın; bedeli bir kâse daha yıkamaktır.
+kizartma | Yağı soğuyunca süz :: Tamamen soğuyan kızartma yağını ince süzgeçten kapaklı bir kaba al. Dipteki kırıntılar bir sonraki partide yanmaz; bedeli süzgeci ve kabı yıkamaktır. Kötü kokan ya da köpüren yağı atman gerekir.
+`);
+
+SORU(String.raw`
+S: Pişince açılmayan midye yenir mi?
+C: Yeme, at. Resmî öneri yalnızca pişerken açılanları yemektir. Pişirmeden önce de seç: açık duran midyeyi tıklat, kapanmıyorsa at; kabuğu kırık olanı hiç kullanma. Haşlıyorsan kabuk açıldıktan sonra 3-5 dakika daha pişir.
+S: Şekerlenen şerbet kurtarılır mı?
+C: Çoğu zaman evet. Biraz su ve birkaç damla limon ekle, kristaller eriyene kadar kısık ateşte ısıt. Kaynamaya başlayınca karıştırma.
+S: Khinkali haşlanırken neden patlar?
+C: Çoğunlukla hamur ince ya da yumuşaktır, ağzı iyi büzülmemiştir veya tencere kalabalıktır. Hamuru sıkı yoğurup dinlendir, pileleri sıkıca birleştir ve parti parti haşla.
+S: Kuzunun ağır kokusu nasıl azaltılır?
+C: Koku büyük ölçüde yağdadır. Dıştaki kalın yağ ve zarı incelt, daha genç hayvanın etini seç. Sarımsak, biberiye, kimyon ve limon gibi güçlü eşlikçiler de tadı dengeler.
+S: Tahıl pişti ama tencerede su kaldı, ne yapmalı?
+C: Tane kıvamındaysa fazla suyu süz, sıcak tencereye geri koy ve kapağı kapalı birkaç dakika beklet. Ortası hâlâ sertse süzme, kısık ateşte biraz daha pişir.
+S: Pesto neden kararır, nasıl önlenir?
+C: Kesilen yaprak havayla tepkimeye girer. Fesleğeni kaynar suda çok kısa haşlayıp buzlu suya al, iyice kurut ve sosun üstünü ince bir yağ tabakasıyla ört.
+S: Sosis pişerken neden patlar?
+C: Çoğunlukla ateş fazla yüksektir ya da kılıf çok sıkı doldurulmuştur. Doldururken biraz pay bırak, hava kabarcıklarını ince bir iğneyle al ve orta ateşte çevirerek pişir.
+S: Kahvem neden bir gün ekşi, bir gün acı oluyor?
+C: Çoğunlukla ölçü, öğütme ya da süre değişiyordur. Kahveyi ve suyu tart, süreyi tut. Ekşiyse öğütmeyi biraz incelt, acıysa biraz kalınlaştır.
+S: Et yapıştırıcıyla birleştirilmiş biftek az pişmiş yenir mi?
+C: Güvenli değildir. Yüzey bakterileri birleşme yerinden içeride kalabilir. Merkezi dana ve kuzuda en az 71 °C, kümes etinde en az 74 °C olana kadar pişir.
+S: Balık ızgaraya neden yapışır?
+C: Çoğunlukla tel kirli ya da yeterince kızgın değildir, balık ıslaktır veya erken çevrilmiştir. Teli ısıtıp fırçala ve yağla, balığı kurula, kendiliğinden ayrılana kadar dokunma.
+S: Mantar yıkanır mı?
+C: Saklamadan önce yıkama. Pişirmeden hemen önce nemli bezle sil; çok topraklıysa akan suda hızlıca yıka, suda bekletme ve iyice kurula.
+S: Çözülen et yeniden dondurulur mu?
+C: Buzdolabında çözüldüyse pişirmeden yeniden dondurabilirsin, yalnızca kalitesi biraz düşer. Soğuk suda ya da mikrodalgada çözdüysen önce pişir.
+S: Domates sosum çok ekşi oldu, ne yapmalı?
+C: Önce tuzunu ayarla ve birkaç dakika daha pişir. Hâlâ keskinse bir parça tereyağı ya da uzun pişmiş soğan ekle; şekeri en son ve çok az kullan.
+S: Kombuchada küf mü, yeni tabaka mı, nasıl anlarım?
+C: Yeni tabaka ıslak, pürüzsüz ve soluk renklidir. Kuru ve tüylü, renkli lekeler küftür; kültürü ve sıvıyı at, kabı iyice yıka.
+S: Sofrada bekleyen yemek ne kadar sonra atılır?
+C: Sıcak ya da soğuk tutulmadan 2 saati geçtiyse at. Ortam 32 °C'den sıcaksa bu süre 1 saattir. Görünüşü ve kokusu güvenli olduğunu göstermez.
+S: Peynir sosum neden yağ salıp pütürlendi?
+C: Çoğunlukla ateş yüksek kalmıştır; proteinler sıkışır ve yağ ayrılır. Ocağı kıs, biraz sıcak sıvı ekleyip blenderdan geçir. Sodyum sitrat kullanmak bu ayrılmayı büyük ölçüde önler.
+S: Sütlacım neden soğuyunca su saldı ya da sertleşti?
+C: Soğurken nişasta zincirleri yeniden dizilir; fazla bağlayıcı sert doku verir, uzun beklemede su ayrılır. Bağlayıcıyı azalt ve tatlıyı taze tüket.
+S: Injeramda neden göz açılmıyor?
+C: Çoğunlukla hamur yeterince mayalanmamıştır, çok koyudur ya da sac yeterince kızgın değildir. Hamurda kabarcık görene kadar bekle, gerekirse biraz su ekle ve sacı iyice ısıt.
+S: Ciğer ezmesi için ciğer pembe bırakılır mı?
+C: Kümes ciğerinde bırakma. Bakteri yalnızca yüzeyde değil, içeride de olabilir. Merkez en az 74 °C olana kadar pişir ve termometreyle ölç.
+S: Çorbanın terbiyesi kesildi, düzelir mi?
+C: Çoğu zaman görünüşü toparlanır. Ocaktan al ve el blenderıyla çek. Bir dahaki sefere karışımı sıcak sıvıyla azar azar ılıt ve kattıktan sonra ateşi kısık tut.
+S: Tarhana çorbası neden topaklanır?
+C: Toz sıcak suya birden girince dışı hemen şişer, içi kuru kalır. Önce soğuk suda ezip beklet, sonra karıştırarak ısıt.
+S: Balığın yanında kırmızı şarap olur mu?
+C: Olabilir. Az tanenli, hafif bir kırmızıyı serin servis et; domatesli ya da mantarlı balıkta rahat uyar. Tanenli ve ağır olanlardan kaçın.
+S: Akışkan jelim neden pütürlü oldu?
+C: Çoğunlukla yeterince uzun çekilmemiştir ya da agar tam kaynamadığı için topak kalmıştır. Biraz sıvı ekleyip yeniden çek ve ince süzgeçten geçir.
+S: Sıcak yemek doğrudan buzdolabına konur mu?
+C: Konur, ama sığ kaplara bölerek. Büyük ve derin tencereyi önce bölmen ya da buz banyosunda soğutman gerekir; yoksa ortası uzun süre ılık kalır.
+`);
