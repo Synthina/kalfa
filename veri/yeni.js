@@ -87,6 +87,26 @@ Sıcakken akıcı görünen karışım soğudukça belirgin biçimde sıkılaş�
 * Sığ kaplara böl :: Büyük tencerede bekletme, sıcakken küçük kâselere paylaştır. Daha hızlı soğur ve servise hazır olur; bedeli dolapta daha çok yerdir.
 ! Sütü, pirinci ve şekeri her seferinde tart, soğuduktan sonraki kıvamı not et. Bir sonraki sefer yalnızca tek bir ölçüyü değiştir.
 ? Aynı muhallebiyi ikiye böl; birini kaynar kaynamaz al, diğerini birkaç dakika daha karıştırarak pişir. Soğuyunca kıvamlarını karşılaştır.
+
+# brioche | Brioche ve zengin hamur | brioche, briyoş, zengin hamur | 3 | oran:Un 100;Tereyağı 50 | brioche dough butter incorporation | 2026-12-26
+> Brioche, bol tereyağı ve yumurtayla yoğrulan, yumuşak içli mayalı bir hamurdur.
+Önce tereyağı dışındaki malzemeyle gluten ağı kurulur, tereyağı sonra parça parça yedirilir. Yağ baştan girerse ağın kurulması zorlaşır.
+Hamur yoğrulurken ısınmamalıdır: yumurta ve sıvı soğuk, tereyağı serin oda sıcaklığında ve bükülebilir olmalı. Soğukta dinlenen hamur sertleşir ve çok daha kolay şekillenir.
+~ Yağ, yumurta ve suyla birlikte emülsiyon gibi hamurun içine dağılır. Hamur fazla ısınırsa tereyağı erir, ayrılır ve hamur yağlı, çizgili bir görünüm alır.
+= Klasik tereyağı oranı :: un ağırlığının yaklaşık yüzde 50'si
+= Soğukta dinlendirme :: birkaç saat ya da bir gece
+= Son mayalanma :: 27-30 °C'de yaklaşık 1-1,5 saat; buzdolabından çıkan hamurda daha uzun
+= Somun için fırın :: yaklaşık 175 °C
+= Piştiğinde merkez :: en az 88 °C
++ Yoğurma sonunda hamur pürüzsüzdür ve kopmadan ince bir zar gibi açılır.
++ Mayalanmış hamura parmağınla hafifçe bastığında iz yavaşça geri döner.
+- Tereyağını eritip ya da çok yumuşak katmak :: hamur yağlanır ve gevşer. Bükülebilir ama hâlâ serin yağ kullan.
+- Tüm tereyağını birden atmak :: hamur parçalanır. Her parça kaybolunca yenisini ekle.
+- Yalnızca kabuk rengine bakmak :: zengin hamur erken kızarır, içi çiğ kalabilir. Termometreyle ölç, üstü fazla koyulaşıyorsa gevşekçe folyo ört.
+* Bir gün önceden yoğur :: Hamuru akşam hazırlayıp buzdolabında beklet, ertesi gün soğukken şekillendir. Yapışma azalır; bedeli son mayalanmanın uzamasıdır.
+* Makineye bırak :: Yoğurmayı hamur kancasıyla yap, arada kenarları sıyır. Elin yağlanmaz; bedeli makinenin ve hamurun ısınmasını izlemektir.
+! Yoğurmayı saate göre değil hamura göre bitir. Tereyağını, hamur esnemeye başladıktan sonra ver.
+? Aynı hamuru ikiye böl; birini hemen şekillendir, diğerini bir gece soğukta beklet. Şekil verme kolaylığını ve tadı karşılaştır.
 `);
 
 V('mutfak', String.raw`
@@ -595,6 +615,8 @@ kesim-boylari | Önce düz bir taban aç :: Yuvarlak sebzenin bir yanından ince
 kolay-hazirlik | Tezgâha kırpıntı kâsesi koy :: Kabuk ve sapları tek kâsede topla, işin sonunda bir kerede boşalt. Çöpe gidip gelmezsin; bedeli bir kâse daha yıkamaktır.
 izgara | Sosu hazır dilim yap :: Ateşten önce aromalı tereyağını hazırla, et dinlenirken üstüne bir dilim koy. Tava sosuyla uğraşmazsın; bedeli yağı önceden soğutmaktır.
 kolay-restoran | Sade sebzeye yağlı bitiriş :: Haşlanmış sıcak sebzeyi süzüp bir dilim otlu tereyağıyla salla. Parlak ve kokulu olur; bedeli tabağın yağının artmasıdır.
+gluten | Unu ve suyu önce buluştur :: Unla suyu karıştırıp bir süre beklet, sonra yoğur. Gluten kendiliğinden gelişmeye başlar, yoğurma kısalır; bedeli beklemektir.
+ekmek | Kabı işaretle :: Hamuru düz kenarlı şeffaf kapta mayalandır ve ilk seviyesini bantla işaretle. Kabarmayı saatle tahmin etmezsin; bedeli uygun bir kap bulundurmaktır.
 `);
 
 SORU(String.raw`
@@ -650,4 +672,6 @@ S: Kararan elma dilimi yenir mi?
 C: Taze kesilmiş ve yalnızca rengi dönmüşse yenir. Kötü koku, küf ya da yapışkanlık varsa at.
 S: Sarımsaklı tereyağı dolapta ne kadar durur?
 C: Taze sarımsaklıysa temkinli davran: 4 gün içinde kullan ya da dondur. Bu süre yağda sarımsak ve ot için verilen öneriden uyarlanmıştır. Oda sıcaklığında bekletme.
+S: Brioche hamurum yağlandı ve yapışıyor, kurtulur mu?
+C: Çoğu zaman evet. Hamur ısınmıştır; kabı kapatıp buzdolabında soğut, sonra düşük hızda yeniden yoğur.
 `);
