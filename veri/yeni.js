@@ -223,6 +223,26 @@ Yabani mantarı yalnızca türü uzman tarafından tanınmışsa ye. Zehirli tü
 ? Aynı miktar mantarın yarısını küçük, yarısını geniş tavada aynı ateşte pişir. Rengi, suyu ve tadı karşılaştır.
 `);
 
+V('temel', String.raw`
+# enzimatik-kararma | Enzimatik kararma | enzimatik kararma, polifenol oksidaz, elma kararması, askorbik asit | 2 | olcek:Taze kesik-Kararmış | enzymatic browning prevent cut apples ascorbic acid | 2026-12-26
+> Kesilen ya da ezilen meyve ve sebzenin, kendi enzimleri hava ile buluşunca kahverengiye dönmesidir.
+Elma, armut, muz, avokado, patates ve enginar bunun tanıdık örnekleridir. Bıçak hücreleri parçalar; ayrı duran enzim ve renksiz bileşikler karışır, havadaki oksijenle koyu pigmentlere dönüşür. Ezilme de aynı kapıyı açar.
+Bu tepkime Maillard ya da karamelizasyon gibi ısı istemez, tezgâhta kendiliğinden yürür. Onu üç yerden durdurursun: havayı kesersin, askorbik asit gibi bir koruyucu kullanırsın ya da enzimi ısıyla bozarsın.
+~ Askorbik asit, yani C vitamini, oluşan ara maddeleri pigmente dönmeden geri çevirir. Bu sırada kendisi tükenir, bu yüzden koruma süresiz değildir. Limon suyu da yavaşlatır ama saf askorbik asit çözeltisi kadar güçlü değildir.
+~ Kaynar su ya da buhar enzimi bozar. Haşlanan parça artık kolay kararmaz, ama dokusu ve tadı da pişmiş olana yaklaşır.
+= C vitamini tableti :: 500 mg'lık 6 ezilmiş tablet yaklaşık 1 çay kaşığı askorbik asit eder
+= Kesilmiş meyve dışarıda :: en çok 2 saat, sonra buzdolabı; çok sıcak havada süre daha kısadır
++ Kesik yüzey ilk rengini koruyor ve dokusu hâlâ diri.
+- Hepsini soyup açıkta bekletmek :: ilk dilimler sona kalmadan kararır. Parça parça kes ve hemen koruyucu suya al.
+- Yalnızca sitrik aside güvenmek :: askorbik asidin yerini tam tutmaz. Limon suyu ya da C vitamini kullan.
+- Kararmayı bozulma sanmak :: taze kesikte oluşan renk zararsızdır. Kötü koku, küf ya da yapışkanlık varsa at.
+* Suya al :: Dilimleri limonlu ya da C vitaminli suya daldırıp süz. Hızlıdır; bedeli limonun tada geçebilmesidir.
+* En son kes :: Kararan malzemeyi hazırlık listesinin sonuna koy. Hiçbir şey eklemen gerekmez.
+* Yüzeyi kapat :: Ezmelerde streç filmi yüzeye değecek biçimde bastır. Hava azalır, renk daha yavaş döner.
+! Koruyucuyu yemeğe göre seç. Limon tadı yakışmıyorsa saf askorbik asit kullan, çünkü belirgin bir tat eklemez.
+? Bir elmayı dörde böl. Birini açıkta bırak, birini suya, birini limonlu suya, birini C vitaminli suya daldır. Yarım saat arayla renklerine bak.
+`);
+
 V('sos', String.raw`
 # yesil-soslar | Yeşil ot sosları | yeşil ot sosu, pesto, chimichurri, salsa verde, gremolata | 2 | oran:Ot;Yağ;Asit;Tuzlu eşlikçi | herb sauce pesto chimichurri salsa verde technique | 2026-12-22
 > Taze otu yağ, tuz ve çoğu zaman asitle birleştiren, pişirmeden yapılan sostur.
@@ -550,6 +570,8 @@ jole | Jelden küçük deneme al :: Bütün karışımı dökmeden önce soğuk 
 puree-coulis | Coulis'i şişede tut :: Süzülmüş coulis'i sıkma şişesine al ve dolapta sakla. Tabakta hızlı ve temiz çalışırsın; bedeli şişeyi yıkamaktır.
 wok | Sosu kâsede önceden karıştır :: Soya, sirke, şeker ve nişastayı ocağı açmadan tek kâsede birleştir, dökmeden önce bir kez daha karıştır. Kızgın wokta şişe aramazsın; bedeli bir kâse daha yıkamaktır.
 kizartma | Yağı soğuyunca süz :: Tamamen soğuyan kızartma yağını ince süzgeçten kapaklı bir kaba al. Dipteki kırıntılar bir sonraki partide yanmaz; bedeli süzgeci ve kabı yıkamaktır. Kötü kokan ya da köpüren yağı atman gerekir.
+kesim-boylari | Önce düz bir taban aç :: Yuvarlak sebzenin bir yanından ince bir dilim al ve o yüze yatır. Sebze yuvarlanmaz, kesimler eşitlenir; bedeli küçük bir kırpıntıdır, onu et suyuna ayır.
+kolay-hazirlik | Tezgâha kırpıntı kâsesi koy :: Kabuk ve sapları tek kâsede topla, işin sonunda bir kerede boşalt. Çöpe gidip gelmezsin; bedeli bir kâse daha yıkamaktır.
 `);
 
 SORU(String.raw`
@@ -601,4 +623,6 @@ S: Akışkan jelim neden pütürlü oldu?
 C: Çoğunlukla yeterince uzun çekilmemiştir ya da agar tam kaynamadığı için topak kalmıştır. Biraz sıvı ekleyip yeniden çek ve ince süzgeçten geçir.
 S: Sıcak yemek doğrudan buzdolabına konur mu?
 C: Konur, ama sığ kaplara bölerek. Büyük ve derin tencereyi önce bölmen ya da buz banyosunda soğutman gerekir; yoksa ortası uzun süre ılık kalır.
+S: Kararan elma dilimi yenir mi?
+C: Taze kesilmiş ve yalnızca rengi dönmüşse yenir. Kötü koku, küf ya da yapışkanlık varsa at.
 `);
