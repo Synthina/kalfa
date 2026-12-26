@@ -47,6 +47,24 @@ Balığı kâğıt havluyla iyice kurula, ince bir kat yağ sür ve tele koy. De
 * Balık ızgara teli :: Balığı iki kapaklı tel arasında tut ve bütün hâlde çevir. Bedeli: deri tele yine yapışabilir, bu yüzden teli de yağla.
 ! Bütün balıkta kalın sırta iki üç sığ çizik at. Isı daha eşit girer ve kılçığa yakın yerin pişip pişmediğini görürsün.
 ? Aynı balıktan iki fileto al. Birini yıkandığı gibi ıslak, birini iyice kurulayıp yağlayarak aynı ateşe koy. Yapışmayı ve deriyi karşılaştır.
+
+# papillote | Kâğıtta pişirme (en papillote) | papillote, en papillote, kâğıtta balık, pişirme kâğıdı paketi | 2 | olcek:200-220 | fish en papillote technique | 2026-12-26
+> Besini pişirme kâğıdından kapalı bir paketin içinde, kendi suyunun buharıyla fırında pişirmektir.
+Paket küçük bir buhar odasıdır. Balık, ince doğranmış sebze, ot ve az sıvı birlikte pişer; suyu ve kokusu dışarı kaçmaz, dipte kendi sosunu yapar.
+Hızlı pişen, yumuşak besinlere uyar: balık filetosu, kabuklu, körpe sebze. Kızarma ve çıtırlık beklenmez. İri sebze balıkla aynı sürede pişmez; ya çok ince doğra ya da önden yarı pişir.
+~ Kâğıt buharı hapseder. Buhar besinin yüzeyine çarpıp yoğuşurken ısısını bırakır, bu yüzden pişme hızlıdır ve yüzey kurumaz.
+= Fırın :: ince fileto için 200-220 °C, yaklaşık 10-15 dakika; kalın parça daha uzun ister
+= Balığın iç sıcaklığı :: ABD gıda dairesi FDA 63 °C, Health Canada 70 °C önerir
+= Önden hazırlama :: paketi buzdolabında en çok birkaç saat beklet
++ Paket şişmiş ve kâğıdın rengi hafifçe dönmüş.
++ Balığın eti saydamlığını yitirmiş, çatalla kolayca katmanlarına ayrılıyor.
+- Gevşek katlamak :: buhar kaçar, balık kurur. Kenarı üst üste binen küçük kıvrımlarla kapat.
+- İri sebze koymak :: balık piştiğinde sebze diri kalır. İnce dilimle ya da önden pişir.
+- Fırını kâğıdın sınırının üstüne çıkarmak :: kâğıt kavrulup kararır. Kutudaki en yüksek sıcaklığa bak.
+* Ortadan katla :: Kâğıdı ikiye katla, malzemeyi bir yarıya koy, açık kenarı küçük kıvrımlarla bir uçtan ötekine kapat. İp ve zımba gerekmez; bedeli ilk denemelerde sızdırabilmesidir.
+* Tabakta aç :: Paketi kapalı olarak tabağa koy, masada aç. Sos ve koku yerinde kalır, tepsi temiz çıkar; bedeli pişme durumunu önceden görememendir.
+! Paketleri aynı kalınlıkta parçalarla kur. İlk paketi açıp kontrol et, sürede düzeltmeyi ona göre yap.
+? Aynı filetodan iki parça al. Birini pakette, birini açık tepside aynı sürede pişir. Nemi, kokuyu ve dipte kalan suyu karşılaştır.
 `);
 
 V('hamur', String.raw`
@@ -666,6 +684,8 @@ baharat-acma | Ezmeyi önceden kavur :: Sık kullandığın baharat ezmesini bir
 kolay-saklama | Pirinci tepsiye yay :: Ertesi gün için pişirdiğin pirinci geniş tepsiye ince yay, buharı çıkınca hemen dolaba koy. Çabuk soğur ve taneler ayrılır; bedeli bir tepsi yıkamaktır.
 kabuklular | Tavayı parti parti doldur :: Deniz ürününü tavaya az az koy; yüzey soğumaz, su bırakıp haşlanmaz. Bedeli birkaç tur beklemektir.
 balik-fileto | Kâğıtla kavra :: Kaygan deriyi ya da zarı kâğıt havluyla tutarak çek; parmakların kaymaz. Bedeli biraz kâğıt harcamaktır.
+buhar | Sepetsiz buhar paketi :: Buhar sepetin yoksa balığı ya da sebzeyi pişirme kâğıdında kapatıp fırına ver; kendi suyuyla buğulanır. Bedeli paketi açmadan kontrol edememektir.
+kolay-misafir | Kişiye özel paket :: Her konuğa ayrı kâğıt paket hazırlayıp buzdolabında kısa süre beklet, servise yakın hepsini birlikte fırına ver. Porsiyonlama derdi kalmaz; bedeli tepside yer ve kâğıt harcamaktır.
 `);
 
 SORU(String.raw`
@@ -727,4 +747,6 @@ S: Nasi goreng için dünden kalan pirinç güvenli mi?
 C: Pişince hemen soğutulup buzdolabında tutulduysa kullanılır. Oda sıcaklığında uzun beklemiş pirinci at, çünkü bakterinin bıraktığı toksin yeniden ısıtmayla yok olmayabilir. Dolaptaki pirinci bekletmeden tüket ve iyice ısıt.
 S: Kalamarım lastik gibi oldu, kurtarabilir miyim?
 C: Çoğu zaman evet. Az sıvı ekle, kapağını kapat ve kısık ateşte yumuşayana kadar pişirmeyi sürdür. Çıtır ya da mühürlü doku geri gelmez; onu sosa ya da yahniye çevir.
+S: Pişirme kâğıdı yerine alüminyum folyo ile paket yapabilir miyim?
+C: Yaparsın, ama limon ya da domates gibi ekşi malzemede kâğıdı seç. Folyoyu mikrodalgaya koyma.
 `);
