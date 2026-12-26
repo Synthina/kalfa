@@ -226,6 +226,26 @@ But ve kol arada durur. But bütün olarak fırınlanır, açılıp yassıltıla
 * Dili önceden haşla :: Bir gün önce haşlayıp soy, suyunda soğut ve dolaba kaldır. Servis günü yalnızca dilimleyip ısıtırsın; bedeli dolapta yer ayırmaktır.
 ! Sakatatta tazelik tekniğin önündedir. Parlak, nemli ve temiz kokulu olanı al; ekşi ya da keskin kokanı hiçbir marine kurtarmaz.
 ? Aynı ciğerden iki dilim kes. Birinin zarını soy, ötekinde bırak; ikisini aynı tavada pişirip kıvrılmayı ve ağızdaki farkı karşılaştır.
+
+# kafadan-bacakli | Kalamar, sübye ve ahtapot | kalamar, ahtapot, sübye, mürekkep balığı, kafadan bacaklı | 2 | tava:braise | how to clean squid cuttlefish octopus | 2026-12-26
+> Kafadan bacaklılar, ya çok kısa ve sıcak ya da uzun ve kısık pişirildiğinde yumuşak kalan deniz ürünleridir.
+Kalamarda önce kolları çekip iç organları gövdeden çıkar. Kolları gözlerin altından kes, ortadaki gagayı sıkıp at. Gövdeden kanatları ayır, zarı parmağınla sıyır, içteki şeffaf kemiği çek ve içini temizle. Mürekkebi kullanacaksan keseyi patlatmadan, bütün olarak al.
+Küçük kalamar hızlı pişirmeye, büyük ve sert olan ağır pişirmeye yakışır. Gövdeyi açıp yarı derinliğe kadar çapraz çizersen ince bir ızgara ya da tava parçası elde edersin.
+Ahtapot uzun tıkırdatma ister. Bıçağın ucu en kalın yerine kolayca giriyorsa hazırdır; bundan sonra yüksek ateşte renk verebilirsin.
+~ Kısa pişirmede kaslar sıkışıp su bırakmaya fırsat bulmaz. Orta sürede sıkışır ve lastikleşir. Uzun pişirmede bağ dokusundaki kolajen jelatine döner ve et yeniden yumuşar.
+= Çiğ, temizlenmiş ürün buzdolabında :: 4 °C ve altında, en geç 2 gün
+= Dondurucuda :: -18 °C, en iyi kalite için yaklaşık 3 ay
+= Orta boy ahtapotu tıkırdatma :: yaklaşık 45-60 dakika, büyüdükçe uzar
+= Çözdürme :: buzdolabında, bir gece
++ Hızlı pişen kalamar mat, parlak beyaza döndüğü anda hazırdır.
++ Ahtapota batırdığın bıçak haşlanmış patatese girer gibi ilerliyor.
+- Kalamarı tavada oyalamak :: lastikleşir. Tavayı iyice ısıt, az parça koy ve rengi döner dönmez al.
+- Sertleşen parçayı hemen atmak :: orta aşamada kalmıştır. Sıvı ekleyip kısık ateşte yumuşayana kadar sürdür.
+- Ahtapotu süreye bakarak sudan almak :: boyu süreyi değiştirir. En kalın yerden bıçakla yokla.
+* Temizlenmiş al :: Balıkçıya temizletirsen yalnızca yıkayıp doğrarsın; bedeli mürekkebi ve parça seçimini kaçırmaktır.
+* Ahtapotu önceden pişir :: Bir gün önce yumuşat, soğutup dolaba koy; servis anında yalnızca renk ver. Bedeli iki aşamalı plan yapmaktır.
+! Kalamar ile ahtapotta saat yerine dokuya bak. Aynı tencereden çıkan iki hayvan farklı anda hazır olabilir.
+? Bir kalamarı halka kes. Yarısını çok sıcak tavada rengi döner dönmez al, yarısını birkaç dakika daha tut; çiğneyerek karşılaştır.
 `);
 
 V('temel', String.raw`
@@ -644,6 +664,8 @@ gluten | Unu ve suyu önce buluştur :: Unla suyu karıştırıp bir süre bekle
 ekmek | Kabı işaretle :: Hamuru düz kenarlı şeffaf kapta mayalandır ve ilk seviyesini bantla işaretle. Kabarmayı saatle tahmin etmezsin; bedeli uygun bir kap bulundurmaktır.
 baharat-acma | Ezmeyi önceden kavur :: Sık kullandığın baharat ezmesini bir kerede kavur, soğutup porsiyonlar halinde dondur. Yemeğe doğrudan tabandan başlarsın; bedeli kokunun bir miktar solmasıdır.
 kolay-saklama | Pirinci tepsiye yay :: Ertesi gün için pişirdiğin pirinci geniş tepsiye ince yay, buharı çıkınca hemen dolaba koy. Çabuk soğur ve taneler ayrılır; bedeli bir tepsi yıkamaktır.
+kabuklular | Tavayı parti parti doldur :: Deniz ürününü tavaya az az koy; yüzey soğumaz, su bırakıp haşlanmaz. Bedeli birkaç tur beklemektir.
+balik-fileto | Kâğıtla kavra :: Kaygan deriyi ya da zarı kâğıt havluyla tutarak çek; parmakların kaymaz. Bedeli biraz kâğıt harcamaktır.
 `);
 
 SORU(String.raw`
@@ -703,4 +725,6 @@ S: Brioche hamurum yağlandı ve yapışıyor, kurtulur mu?
 C: Çoğu zaman evet. Hamur ısınmıştır; kabı kapatıp buzdolabında soğut, sonra düşük hızda yeniden yoğur.
 S: Nasi goreng için dünden kalan pirinç güvenli mi?
 C: Pişince hemen soğutulup buzdolabında tutulduysa kullanılır. Oda sıcaklığında uzun beklemiş pirinci at, çünkü bakterinin bıraktığı toksin yeniden ısıtmayla yok olmayabilir. Dolaptaki pirinci bekletmeden tüket ve iyice ısıt.
+S: Kalamarım lastik gibi oldu, kurtarabilir miyim?
+C: Çoğu zaman evet. Az sıvı ekle, kapağını kapat ve kısık ateşte yumuşayana kadar pişirmeyi sürdür. Çıtır ya da mühürlü doku geri gelmez; onu sosa ya da yahniye çevir.
 `);
