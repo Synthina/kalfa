@@ -295,6 +295,27 @@ Sırayı koru: önce aromatikleri yağda yumuşat, sonra sıvıyı ekle, ana mal
 * Tencerede püre yap :: El blenderıyla doğrudan tencerede çek. Kap aktarmazsın; bedeli süzülmüş çorba kadar ipeksi olmamasıdır.
 ! Kıvamı en sonda sıvıyla ayarla. Çorba beklerken koyulaşır; sıcak su ya da et suyu ekleyince tuzu yeniden tat.
 ? Bir kepçe çorbayı üç kâseye böl: birine tuz, birine birkaç damla limon, birine ikisini ekle. Yan yana tadıp farkı not et.
+
+# aromali-tereyagi | Aromalı tereyağı | aromalı tereyağı, bileşik tereyağı, beurre composé, maître d'hôtel, otlu tereyağı | 2 | kase:Tereyağı#f2d57e;Taze ot#5f8a3a;Limon kabuğu#e8c53a | compound butter herb butter log | 2026-12-26
+> Yumuşak tereyağına ot, baharat ya da narenciye kabuğu yedirip soğutarak hazırlanan, sıcak yemeğin üstünde eriyip sosa dönüşen yağdır.
+Izgara et, balık, sebze ve ekmek için hazır bir bitiriş sosudur. Maydanoz ve limonlu maître d'hôtel en bilinen örneğidir; sarımsak, hardal, ançüez ya da acı biberle sonsuz çeşitlenir.
+Tereyağı yumuşak olmalı ama erimemeli. Erimiş yağ ayrışır ve rulo tutmaz. Karışımı yağlı kâğıda koyup rulo yap, sertleşince dilimle.
+~ Aroma bileşiklerinin çoğu yağda çözünür. Tereyağı bu kokuları tutar ve sıcak yemeğin üstünde erirken yavaşça bırakır.
+~ Ottaki ve sarımsaktaki su, yağın içinde bakterilere yer açar. Bu yüzden tereyağı da taze bir gıda gibi soğukta tutulur.
+= Temel oran :: 115 g tereyağına 1-2 yemek kaşığı ek malzeme
+= Rulo kalınlığı :: yaklaşık 2,5 cm
+= Buzdolabında, genel tarif önerisi :: en çok 1 hafta
+= Taze sarımsak ya da otluysa temkinli sınır :: 4 gün (yağda ot ve sarımsak kuralından uyarlama)
+= Dondurucuda :: 1 ay içinde kullan
++ Parmağınla bastırınca tereyağı kolayca göçüyor ama parlayıp akmıyor; karıştırmaya hazır.
++ Dilim sıcak etin üstünde yavaşça eriyor ve otlar eşit dağılmış görünüyor.
+- Tereyağını eritip karıştırmak :: doku ayrışır, rulo olmaz. Oda sıcaklığında yumuşat.
+- Otları ıslak doğramak :: yağ suyu tutmaz, damlalar kalır ve ömrü kısalır. Yaprakları iyice kurula.
+- Ruloyu tezgâhta unutmak :: taze malzemeli yağ ılık ortamda güvenli kalmaz. Gereken dilimi kes, kalanı hemen dolaba koy.
+* Dilimleyip dondur :: Sertleşen ruloyu dilimle ve dilimleri kapalı kapta dondur. İstediğin kadarını alırsın; bedeli dondurucuda biraz daha yer tutmasıdır.
+* Kırpıntı otu değerlendir :: Elde kalan yumuşak otları kurulayıp doğra ve tereyağına kat. İsraf azalır; bedeli karışımın tadının her seferinde değişmesidir.
+! Tuzu azar azar ekle ve küçük bir parçayı sıcak ekmekte tat. Soğuk yağ, tuzu ve asidi olduğundan sönük gösterir.
+? Aynı tereyağını ikiye böl: birine yalnızca maydanoz, ötekine maydanoz ve limon kabuğu kat. İkisini sıcak patateste yan yana tat.
 `);
 
 V('ferment', String.raw`
@@ -572,6 +593,8 @@ wok | Sosu kâsede önceden karıştır :: Soya, sirke, şeker ve nişastayı oc
 kizartma | Yağı soğuyunca süz :: Tamamen soğuyan kızartma yağını ince süzgeçten kapaklı bir kaba al. Dipteki kırıntılar bir sonraki partide yanmaz; bedeli süzgeci ve kabı yıkamaktır. Kötü kokan ya da köpüren yağı atman gerekir.
 kesim-boylari | Önce düz bir taban aç :: Yuvarlak sebzenin bir yanından ince bir dilim al ve o yüze yatır. Sebze yuvarlanmaz, kesimler eşitlenir; bedeli küçük bir kırpıntıdır, onu et suyuna ayır.
 kolay-hazirlik | Tezgâha kırpıntı kâsesi koy :: Kabuk ve sapları tek kâsede topla, işin sonunda bir kerede boşalt. Çöpe gidip gelmezsin; bedeli bir kâse daha yıkamaktır.
+izgara | Sosu hazır dilim yap :: Ateşten önce aromalı tereyağını hazırla, et dinlenirken üstüne bir dilim koy. Tava sosuyla uğraşmazsın; bedeli yağı önceden soğutmaktır.
+kolay-restoran | Sade sebzeye yağlı bitiriş :: Haşlanmış sıcak sebzeyi süzüp bir dilim otlu tereyağıyla salla. Parlak ve kokulu olur; bedeli tabağın yağının artmasıdır.
 `);
 
 SORU(String.raw`
@@ -625,4 +648,6 @@ S: Sıcak yemek doğrudan buzdolabına konur mu?
 C: Konur, ama sığ kaplara bölerek. Büyük ve derin tencereyi önce bölmen ya da buz banyosunda soğutman gerekir; yoksa ortası uzun süre ılık kalır.
 S: Kararan elma dilimi yenir mi?
 C: Taze kesilmiş ve yalnızca rengi dönmüşse yenir. Kötü koku, küf ya da yapışkanlık varsa at.
+S: Sarımsaklı tereyağı dolapta ne kadar durur?
+C: Taze sarımsaklıysa temkinli davran: 4 gün içinde kullan ya da dondur. Bu süre yağda sarımsak ve ot için verilen öneriden uyarlanmıştır. Oda sıcaklığında bekletme.
 `);
