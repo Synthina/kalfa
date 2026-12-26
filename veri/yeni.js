@@ -160,6 +160,31 @@ Yahnilerde (wat) tat soğanı sabırla pişirmekle başlar; berbere ve niter kib
 % Orta :: Berbereli wat tabanını acılaştırmadan kurar, sosu koyu kıvama getirirsin.
 % İleri :: Mayalı hamurdan sık gözlü, bükülen injera çıkarırsın.
 % Usta :: Ershoyu yaşatır, mayalanmayı mevsime göre ayarlar, sofrayı ekşi, acı ve sade tabaklarla dengelersin.
+
+# endonezya | Endonezya mutfağı | endonezya mutfağı, bumbu, rendang, sambal, nasi goreng, kecap manis, tempeh | 2 | kase:Arpacık soğanı#c9838f;Acı biber#b23a2a;Zerdeçal#d99a1f;Hindistan cevizi#efe6d2 | indonesian cuisine bumbu rendang sambal nasi goreng technique | 2026-12-26
+> Takımadalara yayılan bu mutfağın omurgası, yağda kokusu açılan taze baharat ezmesi bumbu ile acı biberli sambaldır.
+Bumbu hem baharat karışımının hem de ezmenin adıdır. Geleneksel olarak taş havanda nemli bir macun olana kadar dövülür; blender da iş görür. Beyaz, sarı, kırmızı gibi temel renkleri vardır ve her biri farklı yemeklerin tabanını kurar.
+Rendang, etin baharatlı hindistan cevizi sütünde açık kapta uzun süre pişmesidir. Süt çektikçe yağı ayrılır, pişirme haşlamadan kavurmaya döner ve et koyulaşan sosunda kızarır. Sulu kalan gulai bir köridir, rendang ise kuru biter.
+Sofrada sambalın pek çok çeşidi döner. Kecap manis koyu ve tatlı bir soya sosudur. Tempeh, Cava kökenli mayalanmış soya fasulyesidir. Nasi goreng ise bir gün beklemiş pirinçle yapılan kızarmış pilavdır.
+~ Ezme çiğ halde su doludur. Yağda sabırla pişince su uçar, yağda çözünen kokular açılır ve çiğ soğan sarımsak tadı kaybolur. Yağın ezmeden ayrılması bunun işaretidir.
+= Tavuk parçaları (satay, ayam goreng) :: merkez en az 74 °C
+= Pişmiş pirinci dolaba kaldırma :: en geç 2 saat içinde, ne kadar erken o kadar iyi
+= Rendang bitişi :: sıvı çekilmiş, yağ ayrılmış, et koyu renkli
++ Bumbu koyulaşmış, güzel kokuyor ve kenarından yağ salıyor.
++ Nasi goreng pirincinin taneleri tavada ayrı ayrı duruyor.
+- Ezmeyi kısa kavurup sıvıyı hemen eklemek :: çiğ ve keskin tat kalır. Yağ ayrılana kadar karıştırarak pişir.
+- Rendangın kapağını kapatmak :: sıvı çekmez, yemek sulu kalır. Açık kapta pişir ve sona doğru sık karıştır.
+- Kızarmış pilavı sıcak, taze pirinçle yapmak :: taneler ezilip lapa olur. Hızla soğutulmuş, bir gün beklemiş pirinç kullan.
+* Ezmeyi toplu yap :: Bumbuyu bir kerede kavurup kapalı kapta buzdolabında tut, fazlasını dondur. Akşam yemeği kısalır; bedeli tazeliğin bir miktar azalmasıdır.
+* Havan yerine blender :: Malzemeyi blenderda az yağla çek. Kolun yorulmaz; bedeli dokunun daha sulu olması ve kavurmanın biraz uzamasıdır.
+! Rendangda sona yaklaşınca tencerenin başından ayrılma. Sıvı bitince dip hızla tutar.
+? Aynı ezmeyi ikiye böl; birini iki dakika, diğerini yağ ayrılana kadar kavur. İkisine de hindistan cevizi sütü ekleyip tat.
+@ Dilbilgisi :: Acı, tatlı, tuzlu ve ekşi aynı sofrada dengelenir. Derinlik taze ezmeden, tatlılık kecap manis ve hindistan cevizi şekerinden, ateş sambaldan gelir.
+@ Ana teknikler :: Bumbu dövme, ezmeyi yağda açma (tumis), hindistan cevizi sütünde ağır pişirme, yüksek ateşte kızarmış pilav, derin kızartma, köz üstünde şiş.
+% Temel :: Taze bir sambal ve taneli bir nasi goreng yaparsın.
+% Orta :: Bumbuyu yağ ayrılana kadar kavurur, rengine ve kokusuna bakıp yönetirsin.
+% İleri :: Rendangı dibini tutturmadan kuru kıvama getirirsin.
+% Usta :: Yemeğe göre ezmeyi kurar, sofradaki tatları birbirine göre ayarlarsın.
 `);
 
 V('bicak', String.raw`
@@ -617,6 +642,8 @@ izgara | Sosu hazır dilim yap :: Ateşten önce aromalı tereyağını hazırla
 kolay-restoran | Sade sebzeye yağlı bitiriş :: Haşlanmış sıcak sebzeyi süzüp bir dilim otlu tereyağıyla salla. Parlak ve kokulu olur; bedeli tabağın yağının artmasıdır.
 gluten | Unu ve suyu önce buluştur :: Unla suyu karıştırıp bir süre beklet, sonra yoğur. Gluten kendiliğinden gelişmeye başlar, yoğurma kısalır; bedeli beklemektir.
 ekmek | Kabı işaretle :: Hamuru düz kenarlı şeffaf kapta mayalandır ve ilk seviyesini bantla işaretle. Kabarmayı saatle tahmin etmezsin; bedeli uygun bir kap bulundurmaktır.
+baharat-acma | Ezmeyi önceden kavur :: Sık kullandığın baharat ezmesini bir kerede kavur, soğutup porsiyonlar halinde dondur. Yemeğe doğrudan tabandan başlarsın; bedeli kokunun bir miktar solmasıdır.
+kolay-saklama | Pirinci tepsiye yay :: Ertesi gün için pişirdiğin pirinci geniş tepsiye ince yay, buharı çıkınca hemen dolaba koy. Çabuk soğur ve taneler ayrılır; bedeli bir tepsi yıkamaktır.
 `);
 
 SORU(String.raw`
@@ -674,4 +701,6 @@ S: Sarımsaklı tereyağı dolapta ne kadar durur?
 C: Taze sarımsaklıysa temkinli davran: 4 gün içinde kullan ya da dondur. Bu süre yağda sarımsak ve ot için verilen öneriden uyarlanmıştır. Oda sıcaklığında bekletme.
 S: Brioche hamurum yağlandı ve yapışıyor, kurtulur mu?
 C: Çoğu zaman evet. Hamur ısınmıştır; kabı kapatıp buzdolabında soğut, sonra düşük hızda yeniden yoğur.
+S: Nasi goreng için dünden kalan pirinç güvenli mi?
+C: Pişince hemen soğutulup buzdolabında tutulduysa kullanılır. Oda sıcaklığında uzun beklemiş pirinci at, çünkü bakterinin bıraktığı toksin yeniden ısıtmayla yok olmayabilir. Dolaptaki pirinci bekletmeden tüket ve iyice ısıt.
 `);
