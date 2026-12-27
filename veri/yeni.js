@@ -680,6 +680,26 @@ Sığ kaptaki sıcak yemeği dolaba koyabilirsin. Soğuyana kadar kapağı aral�
 * Porsiyonla soğut :: Yemeği baştan yiyeceğin porsiyonlara ayır. Hem çabuk soğur hem yalnızca gerekeni ısıtırsın; bedeli daha çok kap yıkamaktır.
 ! Soğutmayı pişirme planının parçası say: ocağı kapatmadan önce kaplar ve buz hazır olsun.
 ? Aynı çorbanın yarısını derin kapta, yarısını sığ kapta buz banyosuna oturt. Yarım saat sonra iki merkezi termometreyle ölç.
+
+# yesillik-saklama | Yeşillik ve taze otları yıkamak, saklamak | yeşillik yıkama, yeşillik saklama, taze ot saklama, marul, fesleğen saklama | 1 | kase:Marul#8fbf5a;Maydanoz#3f8f3a;Fesleğen#2f6b2f;Roka#5a9a45 | how to wash dry and store leafy greens and fresh herbs | 2026-12-27
+> Yaprağı temiz, kuru ve canlı tutmak için ne zaman yıkanacağını ve nerede bekleyeceğini bilmektir.
+Marul ve benzeri yaprakları saklarken kural basit: torbada, dolabın sebzeliğinde beklet, kullanacağın zaman yıka. Yaprakları ayır, serin suda kısaca çalkala, akan suda durula ve salata kurutucusu ya da temiz havluyla kurut.
+Fesleğen soğuğu sevmez, dolapta çabuk kararır. Saplarının ucunu kesip tezgâhta bir bardak suya koy, üstüne ağzı açık bir torba geçir ve doğrudan güneşten uzak tut. Suyunu sık sık değiştir.
+Paketinde yıkandığı yazan salata yeniden yıkanmadan kullanılabilir. Alırken soğutulan ya da buz üstünde duran paketi seç.
+~ Fazla nem bozulmayı hızlandırır. Yıkayıp ıslak kaldırdığın yaprak bu yüzden erken yumuşar.
+~ Yıkamak bakteriyi azaltır ama yok etmez. Bu yüzden soğuk tutmak ve temiz alet kullanmak yıkama kadar önemlidir.
+= Dolap sıcaklığı :: 4 °C ya da altı
+= El yıkama :: yaprağa dokunmadan önce sabunla en az 20 saniye
+= Kesilmiş ürün :: en geç 2 saat içinde dolaba
++ Yaprak diri, yüzeyi kuru, kesik ucu kararmamış.
++ Yıkama suyunun dibinde kum kalmıyor.
+- Yaprağı sabun ya da deterjanla yıkamak :: kalıntı yaprağa geçebilir ve hasta edebilir. Yalnızca akan su kullan.
+- Fesleğeni dolaba koymak :: soğuk yaprağı karartır. Tezgâhta suda beklet.
+- Islak yaprağı torbaya kapatmak :: nem çürümeyi hızlandırır. Kaldıracağın yaprak kuru olsun.
+* Buket yöntemi :: Fesleğeni çiçek gibi suya koy; elinin altında durur ve soğuktan kararmaz. Bedeli tezgâhta yer tutması ve su değiştirmektir.
+* Havluyla döndür :: Salata kurutucun yoksa yaprakları temiz bir havluya sar, uçlarını tutup hafifçe salla. Bedeli ıslak bir havlu ve ezilmemesi için dikkattir.
+! Yaprağı gününe göre al: ince ve körpe olanı önce kullan, her gün bak, yumuşayanı ayır.
+? İki eş fesleğen demetinden birini dolaba, birini tezgâhta suya koy. Ertesi gün renklerini ve kokularını karşılaştır.
 `);
 
 KOLAYLAR(String.raw`
@@ -749,6 +769,8 @@ mise-en-place | Alerjenli siparişi ayır :: Fişi işaretle, tezgâhı ve aletl
 servis-brigad | Tek elden teslim :: Alerjili tabağı hazırlayan ya da sorumlu şef, adını söyleyerek servise versin; diğer tabaklarla karışmaz. Bedeli pasta kısa bir duraklamadır.
 aromali-tereyagi | Tereyağını toza çevir :: Erittiğin aromalı tereyağını tapyoka maltodekstriniyle toz yap, sıcak tabağa son anda serp. Bedeli özel bir malzeme almak ve aromanın biraz hafiflemesidir.
 kolay-restoran | Zeytinyağı tozu :: Güçlü bir zeytinyağını maltodekstrinle toz yapıp domates ya da peynirin yanına servis anında koy. Bedeli nemli yüzeyde çabuk erimesidir.
+vinaigrette | Yaprağı kuru sosla :: Salatayı soslamadan önce yaprakları iyice kurut; sos sulanmaz ve yaprağa tutunur. Bedeli kurutmaya ayırdığın zamandır.
+kolay-temizlik | Lavabo yerine geniş kap :: Yaprakları geniş bir kapta suda çalkala, kumu dipte bırakıp elle yukarıdan al, sonra akan suda durula. Lavabo kumla dolmaz; bedeli bir kap daha yıkamaktır.
 `);
 
 SORU(String.raw`
@@ -818,4 +840,6 @@ S: Konuk fıstık alerjisi olduğunu söyledi. Tabağın üstündeki fıstığı
 C: Hayır. Kalıntı tabakta kalır. Temiz alet ve kapla baştan hazırla; sosta ya da yağda fıstık olup olmadığını da etiketten denetle.
 S: Yağ tozum macun gibi kaldı, neden?
 C: Yağ fazla gelmiş ya da maltodekstrin yoğun bir tür olabilir. Azar azar toz ekleyip yeniden karıştır; düzelmezse yağ için üretilmiş tapyoka maltodekstrini kullan.
+S: Paketteki yıkanmış salatayı yine de yıkamalı mıyım?
+C: Pakette yıkandığı yazıyorsa yıkamadan kullanabilirsin. Yeniden yıkayacaksan temiz el, kap ve tezgâhla çalış; yoksa kirliliği sen eklersin.
 `);
