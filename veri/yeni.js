@@ -543,6 +543,24 @@ Tuz ve yağ, tanenli ve asitli şarabı yumuşatır. Asitli yemek asitli şarap 
 * Tek şişe gerekiyorsa orta yolu al :: Asidi canlı, tanesi az bir şarap ya da sek bir köpüklü çok tabağa uyar; bedeli hiçbirinde çarpıcı olmamasıdır.
 ! Menüde şarabı en son düşünme. Sosu tadarken yanındaki yudumu da tat; bazen şişeyi değil, tabaktaki tuzu ya da asidi ayarlamak gerekir.
 ? Aynı şaraptan önce sade, sonra bir dilim limonun, en son bir tutam tuzun ardından yudum al. Üç yudumu yan yana not et.
+
+# alerjen | Mutfakta alerjen yönetimi | alerjen, alerjen yönetimi, anafilaksi, çapraz temas, gıda alerjisi | 3 | olcek:ABD 9-İngiltere 14 | restaurant food allergen cross contact kitchen training | 2026-12-27
+> Alerjen yönetimi, hangi tabakta ne olduğunu kesin bilmek ve bir alerjenin istemeden başka yemeğe geçmesini önlemektir.
+Alerjisi olan konuk için eser miktar bile tehlikeli olabilir. İş sosun, marinenin, süslemenin ve hazır ürünün etiketini bilmekle başlar. Tedarikçi ya da tarif değişince alerjen listesi de güncellenir.
+Zorunlu liste ülkeye göre değişir. ABD listesinde süt, yumurta, balık, kabuklular, sert kabuklu yemişler, yer fıstığı, buğday, soya ve susam vardır. İngiltere listesi ayrıca kereviz, hardal, acı bakla, yumuşakçalar, sülfit ve buğday dışındaki glutenli tahılları da kapsar. Çalıştığın ülkenin güncel mevzuatını esas al.
+~ Alerjiyi tetikleyen proteindir ve pişirmenin onu zararsız yaptığına güvenemezsin. Aynı yağ, aynı tahta ya da aynı kaşık onu bir tabaktan ötekine taşır.
+= ABD'de başlıca alerjen :: 9
+= İngiltere'de bildirilmesi zorunlu alerjen :: 14
+= Belirtiler düzelmezse ikinci adrenalin kalemi :: 5 dakika sonra
++ Servisteki herkes bir tabağın içindekini tahmin etmeden, yazılı listeden söyleyebiliyor.
++ Alerjili sipariş temizlenmiş tezgâhta, ayrı aletle hazırlanıp karışmayacak biçimde servise çıkıyor.
+- Alerjeni tabaktan ayıklayıp geri göndermek :: kalıntı kalır. Tabağı temiz kapta baştan hazırla.
+- Glutensiz ya da alerjensiz istenen kızartmayı ortak yağda yapmak :: yağ önceki üründen iz taşır. Ayrı yağ ve ayrı kap kullan.
+- Tezgâhı kuru ya da nemli bezle silip geçmek :: protein yüzeyde kalır. Sıcak, sabunlu suyla yıka.
+* Sos ve süslemeyi listeye yaz :: Her yemeğin yanına gizli kaynakları da not et; soru gelince mutfağa koşmazsın. Bedeli listeyi güncel tutmaktır.
+* Kapalı ve etiketli kap :: Alerjenli malzemeyi adı yazılı, kapaklı kapta ayrı tut; karışma ve arama azalır. Bedeli raf yeridir.
+! Emin değilsen "yoktur" deme. Güvenli hazırlayamayacağını açıkça söylemek doğru cevaptır. Nefes darlığı, boğazda ya da dilde şişme veya bayılma hissi varsa hemen acil yardım çağır, varsa adrenalin kalemini kullandır, kişiyi yatır ve ayağa kaldırma.
+? Menünden bir yemek seç ve sosundaki, süslemesindeki, hazır ürünlerindeki her etiketi oku. İlk tahminine göre kaç alerjen kaçırdığını say.
 `);
 
 V('modern', String.raw`
@@ -709,6 +727,8 @@ buhar | Sepetsiz buhar paketi :: Buhar sepetin yoksa balığı ya da sebzeyi pi�
 kolay-misafir | Kişiye özel paket :: Her konuğa ayrı kâğıt paket hazırlayıp buzdolabında kısa süre beklet, servise yakın hepsini birlikte fırına ver. Porsiyonlama derdi kalmaz; bedeli tepside yer ve kâğıt harcamaktır.
 yogurt-peynir | Kefirle hızlı sos :: Süzme yoğurdun sosa ağır geldiği yerde sade kefiri tuz ve otla çırp; akışkan, ekşi bir sos hazır olur. Bedeli tabakta tutunmamasıdır.
 vinaigrette | Kefirli salata sosu :: Yağın bir kısmı yerine kefir kullan; sos kremamsı ve ekşi olur, asidi buna göre azalt. Bedeli buzdolabında saklama zorunluluğu ve kısa ömürdür.
+mise-en-place | Alerjenli siparişi ayır :: Fişi işaretle, tezgâhı ve aletleri yıka, o tabağın malzemesini ayrı kaplardan al. Bedeli servisin biraz yavaşlamasıdır.
+servis-brigad | Tek elden teslim :: Alerjili tabağı hazırlayan ya da sorumlu şef, adını söyleyerek servise versin; diğer tabaklarla karışmaz. Bedeli pasta kısa bir duraklamadır.
 `);
 
 SORU(String.raw`
@@ -774,4 +794,6 @@ S: Pişirme kâğıdı yerine alüminyum folyo ile paket yapabilir miyim?
 C: Yaparsın, ama limon ya da domates gibi ekşi malzemede kâğıdı seç. Folyoyu mikrodalgaya koyma.
 S: Kefirim ikiye ayrıldı, altta sarımsı su var. Bozuldu mu?
 C: Çoğu zaman yalnızca fazla mayalanmıştır; karıştırıp kullanabilirsin. Sonraki turda süreyi kısalt ya da sütü artır. Küf, garip renk ya da kötü koku varsa kefiri ve taneyi at.
+S: Konuk fıstık alerjisi olduğunu söyledi. Tabağın üstündeki fıstığı alsam yeter mi?
+C: Hayır. Kalıntı tabakta kalır. Temiz alet ve kapla baştan hazırla; sosta ya da yağda fıstık olup olmadığını da etiketten denetle.
 `);
