@@ -460,6 +460,27 @@ Mayalanan hamur küçük parçalar hâlinde bez üstüne serilip kurutulur, yar�
 * Gıda kurutucu kullan :: Parçaları tek sıra diz. Havaya ve güneşe bağlı kalmazsın; bedeli elektrik ve küçük partilerdir.
 ! Kurutmayı gölgede ve hava akımında yap; rengi daha iyi korunur. Hamuru kurak günlere denk getir.
 ? Aynı hamurun yarısını üçüncü gün, yarısını yedinci gün kurut. İki çorbayı yan yana pişirip ekşilik ve koku farkını tat.
+
+# kefir | Süt kefiri | kefir, süt kefiri, kefir tanesi, kefir mayalama | 2 | olcek:20-25 | how to make milk kefir with grains | 2026-12-27
+> Süt kefiri, süte kefir taneleri katılıp oda sıcaklığında mayalanan, ekşi ve hafif gazlı bir içecektir.
+Kefir tanesi tahıl değildir. Küçük karnabahar çiçeklerine benzeyen, içinde laktik asit bakterileri, asetik asit bakterileri ve mayalar yaşayan bir topaktır. Süzüp yeni süte attıkça yeniden kullanırsın.
+Yoğurttan farkı mayanın da çalışmasıdır. Bu yüzden karbondioksit ve az miktarda alkol oluşur. Mayalanma uzadıkça tat keskinleşir, süzme altı ayrılır.
+Pastörize süt kullan; çiğ sütteki zararlı bakteriler kısa mayalanmadan sağ çıkabilir. Uzun ömürlü (UHT) süt yerine günlük pastörize sütü seç. Kavanozu, süzgeci ve elini temiz tut.
+~ Bakteriler süt şekerini asite çevirir. Asit arttıkça süt proteini pıhtılaşır, içecek koyulaşır ve zararlıların çoğalması zorlaşır. Bu koruma sonradan bulaşan her şeyi yok etmez.
+= Tane oranı :: sütün ağırlıkça yüzde 2-10'u
+= Mayalanma sıcaklığı :: 20-25 °C
+= Mayalanma süresi :: yaklaşık 18-24 saat
+= Buzdolabı :: 4 °C veya altı
+= Saklama :: ev kefiri için 3-12 gün
++ Süt hafif koyulaşmış ama hâlâ akıyor, taze ve ekşi kokuyor.
++ Taneler diri, beyazdan açık sarıya; renk ve koku her seferinde benzer.
+- Kavanozun kapağını sıkıca kapatmak :: gaz basınç yapar. Ağzı temiz bez ya da kâğıt filtreyle gevşekçe ört.
+- Süzme altı ayrılana kadar bekletmek :: tat fazla ekşir. Karıştırıp kullan; sonraki turda süreyi kısalt ya da sütü artır.
+- Garip renkli ya da kötü kokulu taneyle devam etmek :: kültür bozulmuş olabilir. Taneyi de kefiri de at.
+* Oranla hızı ayarla :: Kefir yavaş kalıyorsa tane oranını, çok hızlıysa süt miktarını artır. Bedeli birkaç tur deneme yapmaktır.
+* Taneyi sütte beklet :: Ara vereceksen taneleri taze süte koyup buzdolabına kaldır. Dönüşte canlanması için bir iki tur gerekebilir ve ilk partiler zayıf olabilir.
+! Kefirde az da olsa alkol bulunabilir; uzun mayalanma ve sıcakta saklama artırır. Küçük çocuklara, hamilelere ya da alkolden tümüyle kaçınanlara sunmadan önce bunu söyle.
+? Aynı sütü iki kavanoza böl, birine iki kat tane koy. Birkaç saatte bir kokla ve tat; oranın hızı ve ekşiliği nasıl değiştirdiğini not et.
 `);
 
 V('usta', String.raw`
@@ -686,6 +707,8 @@ kabuklular | Tavayı parti parti doldur :: Deniz ürününü tavaya az az koy; y
 balik-fileto | Kâğıtla kavra :: Kaygan deriyi ya da zarı kâğıt havluyla tutarak çek; parmakların kaymaz. Bedeli biraz kâğıt harcamaktır.
 buhar | Sepetsiz buhar paketi :: Buhar sepetin yoksa balığı ya da sebzeyi pişirme kâğıdında kapatıp fırına ver; kendi suyuyla buğulanır. Bedeli paketi açmadan kontrol edememektir.
 kolay-misafir | Kişiye özel paket :: Her konuğa ayrı kâğıt paket hazırlayıp buzdolabında kısa süre beklet, servise yakın hepsini birlikte fırına ver. Porsiyonlama derdi kalmaz; bedeli tepside yer ve kâğıt harcamaktır.
+yogurt-peynir | Kefirle hızlı sos :: Süzme yoğurdun sosa ağır geldiği yerde sade kefiri tuz ve otla çırp; akışkan, ekşi bir sos hazır olur. Bedeli tabakta tutunmamasıdır.
+vinaigrette | Kefirli salata sosu :: Yağın bir kısmı yerine kefir kullan; sos kremamsı ve ekşi olur, asidi buna göre azalt. Bedeli buzdolabında saklama zorunluluğu ve kısa ömürdür.
 `);
 
 SORU(String.raw`
@@ -749,4 +772,6 @@ S: Kalamarım lastik gibi oldu, kurtarabilir miyim?
 C: Çoğu zaman evet. Az sıvı ekle, kapağını kapat ve kısık ateşte yumuşayana kadar pişirmeyi sürdür. Çıtır ya da mühürlü doku geri gelmez; onu sosa ya da yahniye çevir.
 S: Pişirme kâğıdı yerine alüminyum folyo ile paket yapabilir miyim?
 C: Yaparsın, ama limon ya da domates gibi ekşi malzemede kâğıdı seç. Folyoyu mikrodalgaya koyma.
+S: Kefirim ikiye ayrıldı, altta sarımsı su var. Bozuldu mu?
+C: Çoğu zaman yalnızca fazla mayalanmıştır; karıştırıp kullanabilirsin. Sonraki turda süreyi kısalt ya da sütü artır. Küf, garip renk ya da kötü koku varsa kefiri ve taneyi at.
 `);
