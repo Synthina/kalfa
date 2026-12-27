@@ -203,6 +203,32 @@ Sofrada sambalın pek çok çeşidi döner. Kecap manis koyu ve tatlı bir soya 
 % Orta :: Bumbuyu yağ ayrılana kadar kavurur, rengine ve kokusuna bakıp yönetirsin.
 % İleri :: Rendangı dibini tutturmadan kuru kıvama getirirsin.
 % Usta :: Yemeğe göre ezmeyi kurar, sofradaki tatları birbirine göre ayarlarsın.
+
+# arjantin | Arjantin mutfağı | arjantin mutfağı, asado, parrilla, parrillero, empanada, salmuera, locro, provoleta | 2 | kase:İri tuz#e8e4da;Köz#c4512d;Maydanoz#4f7d32;Kırmızı biber#a8321f | argentine asado parrilla empanada chimichurri technique | 2026-12-27
+> Odun közünde ağır ağır pişen eti, elde katlanan empanadayı ve uzun kaynayan mısır yemeklerini bir araya getiren bir sofra mutfağıdır.
+Asado hem pişirme biçimi hem de buluşmadır. Parrilla, yüksekliği ayarlanabilen açık bir ızgaradır; ateş yanda bir sepette yanar, oluşan köz ızgaranın altına çekilir. Sofraya önce sakatat ve sosisler, sonra büyük parçalar gelir.
+Et çoğunlukla yalnızca iri tuzla pişirilir. Uzun pişen parçalara salmuera denen ılık ya da soğuk otlu tuzlu su sürülebilir. Chimichurri marine olarak değil, sofrada sos olarak sunulur.
+Izgara dışında empanada ve locro da temel duraklardır. Empanadanın iç harcı bölgeden bölgeye değişir. Locro ise beyaz mısır, fasulye, balkabağı ve etle saatlerce tıkırdayan koyu bir yemektir.
+~ Alevsiz köz düzenli ve ayarlanabilir ısı verir. Yanda yanan ateşten azar azar köz çekersen ısıyı saatlerce korursun; yağın alevlenip eti islemesi de azalır.
+= Kişi başı et :: yaklaşık 450-500 g, bol etli bir asado için
+= Bütün dana parçası, güvenli en düşük :: merkez 63 °C ve kesmeden önce 3 dakika dinlenme
+= Kıyma ve taze sosis :: merkez en az 71 °C
+= Locro mısırını ıslatma :: en az 12 saat
++ Közün üstü külle grileşmiş, ızgaranın altında alev yok.
++ Locro koyulaşmış, mısır yumuşamış ve balkabağı sosa karışmış.
+- Alev üstünde pişirmek :: dışı yanar, içi geride kalır. Közün oluşmasını bekle, ısıyı köz miktarı ve ızgara yüksekliğiyle ayarla.
+- Empanada kenarını gevşek kapatmak :: iç harç pişerken dışarı akar. Kenarı sıkıca bastırıp kıvırarak kapat.
+- Bütün közü baştan ızgaranın altına yığmak :: ısı önce fazla olur, sonra söner. Yedek ateşi yanda besle.
+* Kapaklı mangalda iki bölge :: Közü bir yana topla, öbür yanı serin bırak; parrilla olmadan ağır pişirirsin. Bedeli ısıyı ızgara yüksekliği kadar ince ayarlayamamaktır.
+* Empanada harcını bir gün önce yap :: Soğuk harç daha kolay doldurulur ve kapatılır. Bedeli işi iki güne bölmektir; harcı hemen soğutup dolapta tut.
+! Izgarayı sırayla doldur: uzun pişecek parçalar önce, ince parçalar sonra. Misafir beklerken sakatat ve sosis çıkar, büyük parçayı aceleye getirmezsin.
+? Aynı etten iki parça al. Birini yalnızca iri tuzla pişir, diğerine pişerken otlu tuzlu su da sür. Kabuk, nem ve tuz farkını tat.
+@ Dilbilgisi :: Ana tat et, tuz ve odun dumanıdır. Ekşilik ve ot chimichurriden gelir; baharat empanada ve locroda öne çıkar.
+@ Ana teknikler :: Köz yönetimi, ağır ızgara, haça gerip ateş karşısında pişirme, elde empanada kapatma, uzun tıkırdatma.
+% Temel :: Közü hazırlar, bir parçayı iri tuzla pişirip termometreyle denetlersin.
+% Orta :: Isıyı köz ve yükseklikle ayarlar, empanadayı akıtmadan kapatırsın.
+% İleri :: Farklı kalınlıkta parçaları aynı ızgarada sırayla yetiştirirsin.
+% Usta :: Bütün bir asadoyu ateşten sofraya tek ritimle yönetirsin.
 `);
 
 V('bicak', String.raw`
@@ -771,6 +797,8 @@ aromali-tereyagi | Tereyağını toza çevir :: Erittiğin aromalı tereyağın�
 kolay-restoran | Zeytinyağı tozu :: Güçlü bir zeytinyağını maltodekstrinle toz yapıp domates ya da peynirin yanına servis anında koy. Bedeli nemli yüzeyde çabuk erimesidir.
 vinaigrette | Yaprağı kuru sosla :: Salatayı soslamadan önce yaprakları iyice kurut; sos sulanmaz ve yaprağa tutunur. Bedeli kurutmaya ayırdığın zamandır.
 kolay-temizlik | Lavabo yerine geniş kap :: Yaprakları geniş bir kapta suda çalkala, kumu dipte bırakıp elle yukarıdan al, sonra akan suda durula. Lavabo kumla dolmaz; bedeli bir kap daha yıkamaktır.
+izgara | Yedek köz sepeti :: Ana ızgaranın yanında küçük bir ateş yak ve gerektikçe köz aktar; ısı düşmez. Bedeli daha fazla odun ya da kömürdür.
+yesil-soslar | Ete fırça niyetine ot demeti :: Tuzlu suyu biberiye demetiyle sür; fırça aramazsın ve et hafif koku alır. Bedeli yaprakların bir kısmının ızgaraya dökülmesidir.
 `);
 
 SORU(String.raw`
@@ -842,4 +870,6 @@ S: Yağ tozum macun gibi kaldı, neden?
 C: Yağ fazla gelmiş ya da maltodekstrin yoğun bir tür olabilir. Azar azar toz ekleyip yeniden karıştır; düzelmezse yağ için üretilmiş tapyoka maltodekstrini kullan.
 S: Paketteki yıkanmış salatayı yine de yıkamalı mıyım?
 C: Pakette yıkandığı yazıyorsa yıkamadan kullanabilirsin. Yeniden yıkayacaksan temiz el, kap ve tezgâhla çalış; yoksa kirliliği sen eklersin.
+S: Parrillam yok, evde asado tadını nasıl yaklaştırırım?
+C: Kömürlü mangalda közü bir yana topla, eti iri tuzla dolaylı ısıda pişir, sonunda közün üstünde kızart. Chimichurriyi sofrada ver.
 `);
