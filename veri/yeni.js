@@ -350,6 +350,23 @@ Bu tepkime Maillard ya da karamelizasyon gibi ısı istemez, tezgâhta kendiliğ
 * Yüzeyi kapat :: Ezmelerde streç filmi yüzeye değecek biçimde bastır. Hava azalır, renk daha yavaş döner.
 ! Koruyucuyu yemeğe göre seç. Limon tadı yakışmıyorsa saf askorbik asit kullan, çünkü belirgin bir tat eklemez.
 ? Bir elmayı dörde böl. Birini açıkta bırak, birini suya, birini limonlu suya, birini C vitaminli suya daldır. Yarım saat arayla renklerine bak.
+# sebze-rengi | Pişirmede sebze rengi | sebze rengi, klorofil, antosiyanin, karotenoid, antoksantin, feofitin | 2 | kase:Klorofil#4f8a3c;Antosiyanin#7b2d6b;Karotenoid#e5862a;Antoksantin#efe8cf | vegetable color pigments cooking chlorophyll anthocyanin | 2026-12-27
+> Sebzenin rengi birkaç pigment ailesinden gelir ve her biri ısıya, aside, baza ve suya farklı tepki verir.
+Yeşili klorofil verir. Kırmızı lahananın mor-kırmızısı antosiyanindir, havuç ve balkabağının turuncusu karotenoid, karnabahar ve soğanın beyazı antoksantindir. Rengi korumak için önce tencerede hangisinin olduğunu bil.
+Yeşil sebze kaynar suda önce parlar, sonra zeytin yeşiline, griye döner. Antosiyanin asitte kırmızıya, bazda maviye kayar ve suya kolay geçer. Karotenoid en dayanıklısıdır; asit ve baz onu belirgin biçimde değiştirmez. Beyaz sebze fazla pişince ya da sert suda sararır veya grileşir.
+~ Klorofilin ortasında bir magnezyum atomu vardır. Isı ve asit onun yerine hidrojen geçirir; oluşan feofitin donuk renklidir. Başta görülen parlaklık ise hücreler arasındaki havanın çıkmasındandır.
+= Yeşil ve beyaz sebze :: kapaksız pişir
+= Sarı, turuncu ve kırmızı sebze :: kapaklı, az suda pişir
+= Asit ne zaman :: yeşil sebzeye serviste; kırmızı lahanaya pişerken
++ Yeşil sebze parlak yeşil ve dişe hafif diri. Renk donmaya başlamadan sudan al.
++ Kırmızı lahana mora ya da maviye kaçmıyor, kırmızısı canlı.
+- Yeşil sebzeye pişerken limon ya da sirke koymak :: renk zeytin yeşiline döner. Asidi servis anında ekle.
+- Rengi korusun diye karbonat atmak :: yeşil parlar ama doku yumuşayıp lapalaşır. Karbonatı bırak, süreyi kısalt.
+- Kırmızı lahanayı bol suda haşlamak :: pigment suya geçer, sebze solar. Az suda, kısa pişir ve biraz sirke ekle.
+* Buhara al :: Sebzeyi suya batırmak yerine buharda pişir; suya daha az renk ve tat geçer. Bedeli, tek kat dizmezsen eşit pişmemesidir.
+* Asidi ikiye böl :: Limonlu ya da domatesli yemekte asidin azını başta, kalanını sebze yumuşayınca ekle. Asit yumuşamayı geciktirdiği için süre uzamaz; bedeli ocak başında ikinci kez tatmaktır.
+! Keskin kokulu sebzede (lahana, brokoli, karnabahar, Brüksel lahanası) bol su ve açık tencere kokunun bir kısmını uzaklaştırır. Karşılığında suya tat ve besin de geçer; amacına göre seç.
+? Kırmızı lahanayı ince doğra, üç küçük tencereye az suyla böl. Birine sirke, birine bir tutam karbonat koy, birini sade bırak. Renkleri ve dokuyu karşılaştır.
 `);
 
 V('sos', String.raw`
@@ -799,6 +816,8 @@ vinaigrette | Yaprağı kuru sosla :: Salatayı soslamadan önce yaprakları iyi
 kolay-temizlik | Lavabo yerine geniş kap :: Yaprakları geniş bir kapta suda çalkala, kumu dipte bırakıp elle yukarıdan al, sonra akan suda durula. Lavabo kumla dolmaz; bedeli bir kap daha yıkamaktır.
 izgara | Yedek köz sepeti :: Ana ızgaranın yanında küçük bir ateş yak ve gerektikçe köz aktar; ısı düşmez. Bedeli daha fazla odun ya da kömürdür.
 yesil-soslar | Ete fırça niyetine ot demeti :: Tuzlu suyu biberiye demetiyle sür; fırça aramazsın ve et hafif koku alır. Bedeli yaprakların bir kısmının ızgaraya dökülmesidir.
+blanching | Sosu serviste dök :: Blanşe yeşil sebzeye limonlu sosu tabağa giderken ekle; renk donmaz, yeniden pişirmek gerekmez. Bedeli sosun içine az işlemesidir.
+buhar | Renge göre ayrı koy :: Kırmızı lahanayı yeşil sebzeden ayrı pişir; akan rengi ötekine bulaşmaz. Bedeli ikinci bir tur ya da kattır.
 `);
 
 SORU(String.raw`
@@ -872,4 +891,6 @@ S: Paketteki yıkanmış salatayı yine de yıkamalı mıyım?
 C: Pakette yıkandığı yazıyorsa yıkamadan kullanabilirsin. Yeniden yıkayacaksan temiz el, kap ve tezgâhla çalış; yoksa kirliliği sen eklersin.
 S: Parrillam yok, evde asado tadını nasıl yaklaştırırım?
 C: Kömürlü mangalda közü bir yana topla, eti iri tuzla dolaylı ısıda pişir, sonunda közün üstünde kızart. Chimichurriyi sofrada ver.
+S: Kırmızı lahanam pişerken neden maviye döndü?
+C: Rengi veren antosiyanin bazik ortamda maviye kayar; sert su ya da karbonat buna yol açabilir. Biraz sirke ya da limon ekle, renk kırmızıya döner.
 `);
