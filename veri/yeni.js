@@ -622,6 +622,24 @@ Kıvamı agar miktarı belirler. Az agar akıcı bir sos, çok agar tabakta dik 
 * Sıkma şişesine doldur :: Servisten önce şişeye al, dolapta tut. Noktaları hızla atarsın; bedeli sık süzmezsen ucun tıkanmasıdır.
 ! Sosun tadını jel yapmadan önce ayarla, serviste bir kez daha tat. Soğuk yenecek bir sosu soğukken dene.
 ? Aynı meyve suyundan %0,5 ve %1,5 agarlı iki küçük jel yap, çek ve tabağa birer kaşık koy. Hangisinin yayıldığını, hangisinin dik durduğunu gör.
+
+# yag-tozu | Yağ tozu (tapyoka maltodekstrini) | yağ tozu, maltodekstrin, toz zeytinyağı, n-zorbit | 2 | oran:Yağ 2;Maltodekstrin 1 | tapioca maltodextrin olive oil powder technique | 2026-12-27
+> Yağ tozu, çok hafif bir tapyoka maltodekstriniyle karıştırılan yağın kuru, serpilebilir bir toza dönüşmüş hâlidir.
+Zeytinyağı, fındık yağları, erimiş ördek ya da pastırma yağı ve fındık kreması gibi yumuşak yağlı ürünler toz olabilir. Oda sıcaklığında sıvı ya da yumuşak olanlar en kolayıdır; katı yağı önce erit. Ağızda toz çözülür ve geriye yağın kendi tadı kalır.
+Her maltodekstrin bu işi görmez: aradığın, yağ için üretilmiş, hacmine göre çok hafif tapyoka türüdür. Tadı hafif tatlıdır ve yağın aromasını biraz seyreltir, bu yüzden güçlü tatlı yağlar daha iyi sonuç verir.
+~ Bu maltodekstrin çok gözenekli ve hafiftir; geniş yüzeyi yağı tutar, karışım sıvı olmaktan çıkar. Maltodekstrin suda çözünür. Ağızdaki nem onu dağıtınca yağ serbest kalır.
+= Akıcı toz için başlangıç :: 100 g yağa 50 g maltodekstrin
+= Daha kuru toz :: 100 g yağa 60-70 g maltodekstrin
+= Saklama :: hava almaz kapta, serin, karanlık ve kuru yerde
++ Karışım önce topaklanır; süzgeçten geçince ince, kuru bir toza dönüşür.
++ Dile değdiğinde erir ve yağın tadı hemen gelir.
+- Sulu yüzeye serpmek :: nem tozu çözer. Kuru bir yüzeye, servis anında koy.
+- Sıradan, yoğun maltodekstrin kullanmak :: toz yerine macun çıkabilir. Yağ için üretilmiş tapyoka türünü seç.
+- Bütün maltodekstrini ya da yağı tartmadan katmak :: oran yağa göre değişir. Tart, yavaş ekle ve kıvama bakarak tamamla.
+* Robotta çek :: Küçük hazne ile yağ ve toz hızla birleşir; arada kenarları sıyır. Robot yoksa çırpma teli de olur, bedeli daha çok emektir.
+* Süzgeçten geçir :: Topakları ince süzgeçte kaşık ya da çırpma teliyle bastır. Toz incelir; bedeli süzgeç bulaşığıdır.
+! Yağı önce tat. Zayıf bir yağ toz olunca daha da silikleşir; tuzu da karışımın içine küçük bir tutamla ayarla.
+? Aynı zeytinyağından bir damla ve bir tutam toz tat. Aromanın ne kadar geç ve ne kadar hafif geldiğini karşılaştır.
 `);
 
 V('kolay', String.raw`
@@ -729,6 +747,8 @@ yogurt-peynir | Kefirle hızlı sos :: Süzme yoğurdun sosa ağır geldiği yer
 vinaigrette | Kefirli salata sosu :: Yağın bir kısmı yerine kefir kullan; sos kremamsı ve ekşi olur, asidi buna göre azalt. Bedeli buzdolabında saklama zorunluluğu ve kısa ömürdür.
 mise-en-place | Alerjenli siparişi ayır :: Fişi işaretle, tezgâhı ve aletleri yıka, o tabağın malzemesini ayrı kaplardan al. Bedeli servisin biraz yavaşlamasıdır.
 servis-brigad | Tek elden teslim :: Alerjili tabağı hazırlayan ya da sorumlu şef, adını söyleyerek servise versin; diğer tabaklarla karışmaz. Bedeli pasta kısa bir duraklamadır.
+aromali-tereyagi | Tereyağını toza çevir :: Erittiğin aromalı tereyağını tapyoka maltodekstriniyle toz yap, sıcak tabağa son anda serp. Bedeli özel bir malzeme almak ve aromanın biraz hafiflemesidir.
+kolay-restoran | Zeytinyağı tozu :: Güçlü bir zeytinyağını maltodekstrinle toz yapıp domates ya da peynirin yanına servis anında koy. Bedeli nemli yüzeyde çabuk erimesidir.
 `);
 
 SORU(String.raw`
@@ -796,4 +816,6 @@ S: Kefirim ikiye ayrıldı, altta sarımsı su var. Bozuldu mu?
 C: Çoğu zaman yalnızca fazla mayalanmıştır; karıştırıp kullanabilirsin. Sonraki turda süreyi kısalt ya da sütü artır. Küf, garip renk ya da kötü koku varsa kefiri ve taneyi at.
 S: Konuk fıstık alerjisi olduğunu söyledi. Tabağın üstündeki fıstığı alsam yeter mi?
 C: Hayır. Kalıntı tabakta kalır. Temiz alet ve kapla baştan hazırla; sosta ya da yağda fıstık olup olmadığını da etiketten denetle.
+S: Yağ tozum macun gibi kaldı, neden?
+C: Yağ fazla gelmiş ya da maltodekstrin yoğun bir tür olabilir. Azar azar toz ekleyip yeniden karıştır; düzelmezse yağ için üretilmiş tapyoka maltodekstrini kullan.
 `);
