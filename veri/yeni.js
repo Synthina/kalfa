@@ -480,6 +480,25 @@ Tereyağı yumuşak olmalı ama erimemeli. Erimiş yağ ayrışır ve rulo tutma
 * Kırpıntı otu değerlendir :: Elde kalan yumuşak otları kurulayıp doğra ve tereyağına kat. İsraf azalır; bedeli karışımın tadının her seferinde değişmesidir.
 ! Tuzu azar azar ekle ve küçük bir parçayı sıcak ekmekte tat. Soğuk yağ, tuzu ve asidi olduğundan sönük gösterir.
 ? Aynı tereyağını ikiye böl: birine yalnızca maydanoz, ötekine maydanoz ve limon kabuğu kat. İkisini sıcak patateste yan yana tat.
+
+# yemisli-soslar | Yemişli soslar: tarator ve romesco | tarator, romesco, muhammara, yemişli sos, cevizli sos | 2 | kase:Yemiş#b08a5a;Ekmek#e3c99a;Zeytinyağı#b5b84a;Asit#f0d860 | tarator romesco walnut sauce technique | 2026-12-28
+> Yemişli sos, dövülmüş ceviz, badem ya da fındığın ekmek, yağ ve asitle koyu bir macuna dönüştürülmesidir.
+Türk taratoru ceviz, sarımsak, ıslatılmış ekmek, limon ve zeytinyağıyla kurulur. Lübnan ve Suriye'de tarator adı çoğunlukla tahinli sosu anlatır. İspanyol romescosu aynı aileye közlenmiş kırmızı biber ve şeri sirkesi ekler.
+Kıvamı yemişin öğütülme derecesi belirler. Kısa çalıştırırsan taneli, uzun çalıştırırsan pürüzsüz olur. Koyulaşan sosu suyla aç.
+~ Ekmek suyu tutup sosa gövde verir ve keskin tatları yumuşatır. Kavurmak yemişin aromasını belirginleştirir.
+= Fırında yemiş kavurma süresi :: 5-10 dakika, bir iki kez karıştırarak; renge ve kokuya bak
+= Tavada kavurma ısısı :: yağsız tavada orta ateş, sürekli karıştır
+= Romesco için şeri sirkesi :: bir kavanoz közlenmiş bibere yaklaşık 1,5 yemek kaşığı
+= Kavrulmuş yemişi dondurmak :: hava almayan kapta en az 1 ay dayanır
++ Yemiş mis gibi kokuyor ve rengi bir ton koyulaşmış.
++ Sos kaşıkta duruyor, yüzeyinde ayrılmış yağ gölü yok.
+- Yemişi fırında unutmak :: kısa sürede yanar ve acılaşır. Kenarlı tepsi kullan, sık bak.
+- Hepsini uzun süre çalıştırmak :: doku kaybolur. Kısa darbelerle çalıştır ve arada bak.
+- Misafire içindekini söylememek :: ceviz, badem, fındık ve buğday ekmeği alerjendir. Servisten önce belirt.
+* Kavanoz biberi :: Romesco için közlenmiş biberi hazır al, süzüp kullan. Bedeli taze köz kokusunun azalmasıdır.
+* Toplu kavur :: Yemişi bir kerede kavurup soğut ve dondur. Bedeli dondurucuda yer ayırmaktır.
+! Tuzu ve asidi sosu biraz beklettikten sonra bir kez daha tat; sosu oda sıcaklığında servis et.
+? Aynı taratoru yarı kavrulmuş, yarı çiğ cevizle iki kâse yap ve ekmekle yan yana tat.
 `);
 
 V('ferment', String.raw`
@@ -860,6 +879,8 @@ sogan-dograma | Kabuk kâsesi :: Tahtanın yanına bir kâse koy, kabuk ve kökl
 bileme | Sırtla süpür :: Doğradığını tahtadan bıçağın ağzıyla değil sırtıyla it; ağız tahtaya sürtüp yıpranmaz. Bedeli elini buna alıştırmaktır.
 puree-coulis | Püre sebzesini mikrodalgada yumuşat :: Sebzeyi küçük doğra, az suyla ört ve arada karıştırarak yumuşat; ocakta tencere tutmazsın. Bedeli büyük miktarda eşit pişirmenin zorlaşmasıdır.
 sogutma-isitma | Ortayı boşalt :: Isıtacağın yemeği tabakta ortası boş bir halka yap; soğuk merkez kalmaz. Bedeli geniş bir tabaktır.
+yesil-soslar | Fıstığı tavada kavur :: Pesto yapacaksan çam fıstığını ya da cevizi yağsız tavada orta ateşte karıştırarak kavur, soğutup ekle. Bedeli, gözünü ayırırsan yanmasıdır.
+kolay-saklama | Kavrulmuş yemişi dondur :: Soğuyan yemişi hava almayan kapta dondur; sos ve salata için hazır bekler. Bedeli dondurucu yeridir.
 `);
 
 SORU(String.raw`
@@ -939,4 +960,6 @@ S: Ahşap kesme tahtasında çiğ et doğranır mı?
 C: İyi temizlenip tam kurutulursa kullanılabilir, ama plastiği dezenfekte etmek daha kolaydır. Hangisini seçersen seç, çiğ ete ayrı tahta ayır.
 S: Mikrodalgada ısıttığım su neden birden taşabilir?
 C: Su kaynama noktasını kabarcık çıkarmadan aşabilir ve kıpırdatınca fışkırır. Önerilen süreyi aşma; kahve ya da şeker gibi bir şey ekleyeceksen ısıtmadan önce eklemek riski azaltır.
+S: Taratorum çok koyu ve ağır oldu, ne yapayım?
+C: Azar azar su ekleyip karıştır. Sonra tuzu ve limonu yeniden tat, çünkü su ikisini de seyreltir.
 `);
