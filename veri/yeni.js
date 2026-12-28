@@ -604,6 +604,24 @@ Pastörize süt kullan; çiğ sütteki zararlı bakteriler kısa mayalanmadan sa
 * Taneyi sütte beklet :: Ara vereceksen taneleri taze süte koyup buzdolabına kaldır. Dönüşte canlanması için bir iki tur gerekebilir ve ilk partiler zayıf olabilir.
 ! Kefirde az da olsa alkol bulunabilir; uzun mayalanma ve sıcakta saklama artırır. Küçük çocuklara, hamilelere ya da alkolden tümüyle kaçınanlara sunmadan önce bunu söyle.
 ? Aynı sütü iki kavanoza böl, birine iki kat tane koy. Birkaç saatte bir kokla ve tat; oranın hızı ve ekşiliği nasıl değiştirdiğini not et.
+
+# zeytin-kurma | Sofralık zeytin kurma | zeytin kurma, sofralık zeytin, kırma zeytin, çizik zeytin, zeytin tatlandırma | 3 | kase:Yeşil#7d8c3c;Alacalı#8a4a55;Siyah#2b1d2b | home olive curing water brine dry salt safety | 2026-12-28
+> Zeytin kurma, daldan yenemeyecek kadar acı olan meyveyi su, salamura, kuru tuz ya da kostikle yenir hale getirme işidir.
+Acılığın kaynağı oleuropeindir. Suda bekletme en sade yoldur: zeytini kırar ya da çizersin, suyu her gün yenilersin; hafif bir acılık kalır. Salamurada doğal laktik fermentasyon yürür, tat derinleşir ama sabır ister. Kuru tuz olgun siyah zeytinden su çeker, buruşuk ve yoğun tatlı bir sonuç verir. Kostik en hızlısıdır, fakat yakıcıdır ve ayrı bir güvenlik bilgisi gerektirir.
+Yöntemi meyvenin olgunluğu belirler. Yeşil zeytin sıkınca sütlü beyaz bir su bırakır; kırmaya ve çizmeye uygundur. Tam kararmış zeytin kolay ezilir, nazik davran. Yalnızca yeni toplanmış, beresiz meyve kullan.
+~ Oleuropein suda çözünür. Kırmak ya da çizmek suya yol açar; salamurada ise fermentasyon bu bileşiğin şekerle bağını da çözer.
+= Suda tatlandırma :: su her gün yenilenir, en az bir hafta
+= Salamurada olgunlaşma :: aylar sürer, altı ayı bulabilir ya da aşabilir
+= Kostikten sonra yıkama :: su sık yenilenir, yaklaşık bir hafta sürebilir
++ Tadınca acılık sevdiğin düzeye inmiş, et hâlâ diri.
++ Kostikle yapılanda yıkama bitince ağızda sabunsu tat kalmaz.
+- Bereli ya da bekletilmiş zeytinle başlamak :: yumuşar. Toplandıktan sonra birkaç gün içinde işle.
+- Yumuşamış, küflü ya da kötü kokulu zeytini denemek :: tadına bile bakma, at.
+- Ev zeytinini kaynar su banyosunda konserve etmek :: botulizm riski vardır. Zeytin az asitlidir; konserve yalnızca basınçlı konserve kabında ve test edilmiş tarifle yapılır.
+* Kır, çizme :: Yeşil zeytini tokmakla çekirdeği ezmeden kır; su daha çabuk işler. Bedeli, görüntünün dağınık ve etin daha hassas olmasıdır.
+* Küçük parti, ayrı kavanoz :: Zeytinleri boy ve renge göre ayır; aynı anda hazır olurlar. Bedeli daha çok kap ve etikettir.
+! Tuz ve saklama süresi yönteme göre değişir. Tuzu göz kararı azaltma; denenmiş bir tarifin oranına uy ve emin değilsen zeytini buzdolabında tut.
+? Bir avuç yeşil zeytinin yarısını kır, yarısını çiz. Suyu her gün değiştir, iki günde bir birer tane tat ve hangisinin önce tatlandığını not et.
 `);
 
 V('usta', String.raw`
@@ -906,6 +924,8 @@ yesil-soslar | Fıstığı tavada kavur :: Pesto yapacaksan çam fıstığını 
 kolay-saklama | Kavrulmuş yemişi dondur :: Soğuyan yemişi hava almayan kapta dondur; sos ve salata için hazır bekler. Bedeli dondurucu yeridir.
 domates-sosu | Konserve domatesi elle ez :: Bütün konserve domatesi parmaklarınla ez; alet aramazsın, çekirdekler de parçalanıp acılık vermez. Bedeli sıçramasıdır, derin kapta ez.
 ekmek | Dinlenen hamurun üstünü ört :: Hamuru nemli bezle ya da ters çevrilmiş kapla ört; yüzey kuruyup kabuk bağlamaz. Bedeli, bezi arada nemlendirmektir.
+salamura | Yüzeni tabakla bastır :: Salamuradaki sebze ya da meyvenin üstüne tabak veya su dolu gıda poşeti koy; her şey suyun altında kalır. Bedeli kapta biraz yer kaplamasıdır.
+laktik-ferment | Kavanoza başlangıç tarihini yaz :: Etikete tarihi ve tuz miktarını yaz; tatmaya ne zaman başlayacağını ve neyi değiştireceğini bilirsin. Bedeli bir dakikalık iştir.
 `);
 
 SORU(String.raw`
@@ -989,4 +1009,6 @@ S: Taratorum çok koyu ve ağır oldu, ne yapayım?
 C: Azar azar su ekleyip karıştır. Sonra tuzu ve limonu yeniden tat, çünkü su ikisini de seyreltir.
 S: Pizza hamurum açarken sürekli geri toplanıyor, ne yapayım?
 C: Zorlama. Üstünü örtüp birkaç dakika dinlendir, sonra yeniden aç; gevşeyen gluten daha kolay uzar.
+S: Kurduğum zeytin yumuşadı, yenir mi?
+C: Yeme, tadına da bakma. Yumuşama, küf ya da kötü koku bozulma işaretidir; partiyi at.
 `);
