@@ -702,6 +702,26 @@ Zorunlu liste ülkeye göre değişir. ABD listesinde süt, yumurta, balık, kab
 * Kapalı ve etiketli kap :: Alerjenli malzemeyi adı yazılı, kapaklı kapta ayrı tut; karışma ve arama azalır. Bedeli raf yeridir.
 ! Emin değilsen "yoktur" deme. Güvenli hazırlayamayacağını açıkça söylemek doğru cevaptır. Nefes darlığı, boğazda ya da dilde şişme veya bayılma hissi varsa hemen acil yardım çağır, varsa adrenalin kalemini kullandır, kişiyi yatır ve ayağa kaldırma.
 ? Menünden bir yemek seç ve sosundaki, süslemesindeki, hazır ürünlerindeki her etiketi oku. İlk tahminine göre kaç alerjen kaçırdığını say.
+
+# mal-kabul | Mal kabul ve soğuk depo dizilimi | mal kabul, teslim alma, depo düzeni, raf düzeni, dolap dizilimi | 2 | olcek:0-5 | receiving deliveries food storage order walk-in cooler | 2026-12-28
+> Mal kabul, gelen ürünü içeri girmeden denetlemek ve bozmadan doğru rafa koymaktır.
+Denetim kapıda başlar. Aracın temizliğine, soğutulan ürünün iç sıcaklığına, ambalajın bütünlüğüne ve tarihe bakarsın. Şartı tutmayan ürünü teslim almazsın; dolaba girdikten sonra sorunun kaynağını bulmak zordur.
+Kabul ettiğini bekletmeden kaldırırsın: önce soğuk ürünler, sonra donmuşlar, en son kuru gıda. Her kabın üstüne adını ve geliş tarihini yaz. Eski stoğu öne çek, yeniyi arkaya koy.
+Soğuk dolapta yerleşimi pişirme sıcaklığı belirler. En üstte yenmeye hazır yiyecekler durur. Alta indikçe daha yüksek sıcaklıkta pişirilmesi gereken çiğ ürünler gelir: bütün parça et, altında kıyma, en altta kanatlı.
+~ Çiğ üründen damlayan sıvı alt rafa iner. En riskli olan en altta durursa, daha düşük sıcaklıkta pişecek ya da hiç pişmeyecek yiyeceğe damlayamaz.
+= Soğuk ürün kabulü :: iç sıcaklık en çok 4-5 °C
+= Donmuş ürün :: kaskatı; dondurucu -18 °C ya da altı
+= Kabuklu çiğ yumurta :: en çok 7 °C ortamda kabul et ve sakla
+= Raf sırası (yukarıdan aşağı) :: yenmeye hazır, bütün et (63 °C), kıyma (68 °C), kanatlı (74 °C)
++ Donmuş ürün sert, kolinin dibi kuru, içinde iri buz kristali yok.
++ Dolapta hiçbir çiğ ürün pişmiş ya da yenmeye hazır yiyeceğin üstünde değil.
+- Teslimatı kapıda bekletip sonra bakmak :: soğuk zincir kırılır. Gelir gelmez ölç ve kaldır.
+- Ezik, paslı ya da şişmiş konserveyi, yırtık paketi almak :: içerik bozulmuş ya da kirlenmiş olabilir. Geri gönder.
+- Yeni geleni öne koymak :: eskisi arkada unutulur. Her kabulde sırayı çevir.
+* Önce yer aç :: Teslimat gelmeden rafları düzenle; ürün beklemeden yerine girer. Bedeli teslimattan önce ayrılan zamandır.
+* Alta tepsi koy :: Çiğ eti ve tavuğu derin bir tepside tut; sızıntı tek yerde kalır, temizlik kısalır. Bedeli biraz raf yeridir.
+! Faturayı imzalamadan önce ölç ve bak. Geri çevirmek kapıda en kolaydır.
+? Kendi dolabını raf raf yaz ve bu sırayla karşılaştır. Yanlış yerde duran her kabı taşı.
 `);
 
 V('modern', String.raw`
@@ -926,6 +946,8 @@ domates-sosu | Konserve domatesi elle ez :: Bütün konserve domatesi parmaklar�
 ekmek | Dinlenen hamurun üstünü ört :: Hamuru nemli bezle ya da ters çevrilmiş kapla ört; yüzey kuruyup kabuk bağlamaz. Bedeli, bezi arada nemlendirmektir.
 salamura | Yüzeni tabakla bastır :: Salamuradaki sebze ya da meyvenin üstüne tabak veya su dolu gıda poşeti koy; her şey suyun altında kalır. Bedeli kapta biraz yer kaplamasıdır.
 laktik-ferment | Kavanoza başlangıç tarihini yaz :: Etikete tarihi ve tuz miktarını yaz; tatmaya ne zaman başlayacağını ve neyi değiştireceğini bilirsin. Bedeli bir dakikalık iştir.
+gida-guvenligi | Alışverişte soğukları sona bırak :: Et, balık ve süt ürününü sepete en son al, eve gelince ilk onları kaldır. Bedeli market turunu buna göre planlamaktır.
+alerjen | Teslimatta etiketi karşılaştır :: Marka ya da ürün değiştiyse içindekiler listesini kapıda oku; yeni alerjen menüye habersiz girmez. Bedeli birkaç dakikadır.
 `);
 
 SORU(String.raw`
@@ -1011,4 +1033,6 @@ S: Pizza hamurum açarken sürekli geri toplanıyor, ne yapayım?
 C: Zorlama. Üstünü örtüp birkaç dakika dinlendir, sonra yeniden aç; gevşeyen gluten daha kolay uzar.
 S: Kurduğum zeytin yumuşadı, yenir mi?
 C: Yeme, tadına da bakma. Yumuşama, küf ya da kötü koku bozulma işaretidir; partiyi at.
+S: Donmuş teslimatta kolinin dibinde buz ve sıvı izi var, alayım mı?
+C: Alma. Sıvı izi ve iri buz kristalleri ürünün çözünüp yeniden donduğunu gösterir; geri gönder ve tedarikçiye bildir.
 `);
