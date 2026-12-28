@@ -146,6 +146,29 @@ Hamur yoğrulurken ısınmamalıdır: yumurta ve sıvı soğuk, tereyağı serin
 * Makineye bırak :: Yoğurmayı hamur kancasıyla yap, arada kenarları sıyır. Elin yağlanmaz; bedeli makinenin ve hamurun ısınmasını izlemektir.
 ! Yoğurmayı saate göre değil hamura göre bitir. Tereyağını, hamur esnemeye başladıktan sonra ver.
 ? Aynı hamuru ikiye böl; birini hemen şekillendir, diğerini bir gece soğukta beklet. Şekil verme kolaylığını ve tadı karşılaştır.
+
+# pizza-hamuru | Napoli usulü pizza hamuru | pizza, pizza hamuru, napoli pizzası, cornicione | 3 | olcek:55-62 | neapolitan pizza dough hand stretching | 2026-12-28
+> Un, su, tuz ve mayadan oluşan, uzun mayalanıp elle açılan ve çok sıcak tabanda hızla pişen ince hamurdur.
+Napoli geleneğinde hamura yağ ve şeker girmez. Un orta kuvvettedir: uzun mayalanmaya dayanır ama açarken inatla geri toplanmaz. Yoğrulan hamur önce kütle halinde dinlenir, sonra toplara bölünür ve ikinci kez bekler.
+Açarken parmak uçlarıyla ortadan kenara bastırılır, sonra hamur elde çevrilerek genişletilir. Amaç içteki gazı kenara itmektir; kabarık kenar (cornicione) buradan doğar. Merdane gazı ezip çıkarır.
+Ev fırını odun fırınının sıcaklığına ulaşmaz. Pizza daha uzun pişer ve daha kuru olur. Taban için önceden iyice ısıtılmış taş ya da çelik, üst için ızgara ısısı kullanılır.
+~ Uzun bekleme sırasında enzimler nişasta ve proteinleri parçalar. Hamur daha az geri çeker, daha kolay açılır ve tat kazanır. Çok sıcak taban ise kenardaki gazı ve suyu aniden genleştirip hamuru kabartır.
+= Su oranı :: un ağırlığının yaklaşık %55-62'si
+= Toplam mayalanma :: oda sıcaklığında 12-24 saat
+= Top ağırlığı :: bir pizza için yaklaşık 200 g
+= Orta kalınlığı :: yaklaşık 0,25 cm
+= Odun fırınında süre :: 60-90 saniye
+= Odun fırınında kubbe :: yaklaşık 485 °C
++ Top yumuşak ve esnek; açarken geri toplanmadan uzuyor, yırtılmıyor.
++ Kenar kabarmış ve altın kahverengi, orta ince; dilim yırtılmadan katlanıyor.
+- Merdane kullanmak :: gaz ezilir, kenar kabarmaz. Parmakla ortadan kenara doğru aç.
+- Tezgâha bol un serpmek :: alta yapışan fazla un yanar ve acılık verir. Az kullan, fazlasını silkele.
+- Sosu ve peyniri yığmak :: su salar, orta ıslak kalır. İnce yay, sulu mozzarellayı önceden süzdür.
+* Geceden yoğur :: Az mayayla akşam yoğur, ertesi gün pişir. İş iki kısa parçaya bölünür; bedeli sıcak mutfakta hamurun fazla kabarabilmesidir.
+* Sosu pişirme :: Konserve bütün domatesi elle ez, tuzunu kat, çiğ sür; fırında pişer. Bedeli, sulu domatesi süzmen gerekebilmesidir.
+* Taş yoksa ters tepsi :: Tepsiyi ters çevirip fırınla birlikte iyice ısıt, pizzayı üstüne kaydır. Bedeli, taban taştaki kadar çabuk renk almaz.
+! Hamuru saate göre değil eline göre kullan: geri çekiliyorsa üstünü örtüp biraz daha dinlendir.
+? Aynı hamurdan iki top yap. Birini elle, birini merdaneyle aç, aynı koşulda pişir ve kenarları kesip gözenekleri karşılaştır.
 `);
 
 V('mutfak', String.raw`
@@ -881,6 +904,8 @@ puree-coulis | Püre sebzesini mikrodalgada yumuşat :: Sebzeyi küçük doğra,
 sogutma-isitma | Ortayı boşalt :: Isıtacağın yemeği tabakta ortası boş bir halka yap; soğuk merkez kalmaz. Bedeli geniş bir tabaktır.
 yesil-soslar | Fıstığı tavada kavur :: Pesto yapacaksan çam fıstığını ya da cevizi yağsız tavada orta ateşte karıştırarak kavur, soğutup ekle. Bedeli, gözünü ayırırsan yanmasıdır.
 kolay-saklama | Kavrulmuş yemişi dondur :: Soğuyan yemişi hava almayan kapta dondur; sos ve salata için hazır bekler. Bedeli dondurucu yeridir.
+domates-sosu | Konserve domatesi elle ez :: Bütün konserve domatesi parmaklarınla ez; alet aramazsın, çekirdekler de parçalanıp acılık vermez. Bedeli sıçramasıdır, derin kapta ez.
+ekmek | Dinlenen hamurun üstünü ört :: Hamuru nemli bezle ya da ters çevrilmiş kapla ört; yüzey kuruyup kabuk bağlamaz. Bedeli, bezi arada nemlendirmektir.
 `);
 
 SORU(String.raw`
@@ -962,4 +987,6 @@ S: Mikrodalgada ısıttığım su neden birden taşabilir?
 C: Su kaynama noktasını kabarcık çıkarmadan aşabilir ve kıpırdatınca fışkırır. Önerilen süreyi aşma; kahve ya da şeker gibi bir şey ekleyeceksen ısıtmadan önce eklemek riski azaltır.
 S: Taratorum çok koyu ve ağır oldu, ne yapayım?
 C: Azar azar su ekleyip karıştır. Sonra tuzu ve limonu yeniden tat, çünkü su ikisini de seyreltir.
+S: Pizza hamurum açarken sürekli geri toplanıyor, ne yapayım?
+C: Zorlama. Üstünü örtüp birkaç dakika dinlendir, sonra yeniden aç; gevşeyen gluten daha kolay uzar.
 `);
