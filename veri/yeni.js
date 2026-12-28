@@ -65,6 +65,27 @@ Hızlı pişen, yumuşak besinlere uyar: balık filetosu, kabuklu, körpe sebze.
 * Tabakta aç :: Paketi kapalı olarak tabağa koy, masada aç. Sos ve koku yerinde kalır, tepsi temiz çıkar; bedeli pişme durumunu önceden görememendir.
 ! Paketleri aynı kalınlıkta parçalarla kur. İlk paketi açıp kontrol et, sürede düzeltmeyi ona göre yap.
 ? Aynı filetodan iki parça al. Birini pakette, birini açık tepside aynı sürede pişir. Nemi, kokuyu ve dipte kalan suyu karşılaştır.
+
+# mikrodalga | Mikrodalgada pişirme | mikrodalga, mikrodalga fırın, mikrodalgada pişirme | 1 | cubuk:Balık 63;Kıyma 71;Tavuk 74 | microwave cooking technique even heating standing time | 2026-12-28
+> Mikrodalga, besindeki su gibi molekülleri titreştirerek ısı üretir; hızlıdır ama ısıyı eşit dağıtmaz.
+Dalgalar besinin yalnızca dış katmanına işler, kalın parçanın ortası ısının içeri iletilmesiyle pişer. Bu yüzden aynı tabakta kaynayan bir köşe ile soğuk bir merkez yan yana durabilir.
+Sulu sebze, balık ve yeniden ısıtma için güçlü bir araçtır. Kabuk ve koyu renk bekliyorsan tava ya da fırın kullan.
+~ Soğuk noktalarda bakteri canlı kalabilir. Karıştırmak, çevirmek, üstünü örtmek ve beklemek ısıyı bu noktalara taşır: örtü buharı tutar, bekleme sırasında ısı içeri yayılmayı sürdürür.
+= Artık ve sulu fırın yemeği :: 74 °C
+= Tavuk ve hindi :: her parçası 74 °C
+= Kıyma (dana, kuzu) :: 71 °C
+= Bütün parça kırmızı et :: 63 °C, ardından en az 3 dakika dinlenme
+= Balık :: 63 °C
+= Kap denemesi :: kabın yanında bir bardak suyla en yüksek güçte 1 dakika; kap ısınırsa mikrodalgada kullanma
++ Termometre birkaç ayrı noktada, özellikle merkezde ve kalın yerde hedef sıcaklığı gösteriyor.
+- Tabağı tepeleme doldurup tek seferde çalıştırmak :: kenar kurur, orta soğuk kalır. Eşit yay, yarıda karıştır ya da çevir.
+- Eti mikrodalgada yarı pişirip sonraya bırakmak :: bakteri için uygun bir ara durum yaratır. Ön pişirme ya da çözdürmeden hemen sonra pişirmeyi tamamla.
+- Metal kap ya da folyo koymak :: dalgayı yansıtır, eşit pişmeyi bozar ve cihaza zarar verebilir.
+* Gevşek kapak :: Tabağı hafif aralık bir kapakla ya da ters bir tabakla ört; buhar ısıyı yayar, sıçrama azalır. Bedeli yüzeyin yumuşak kalmasıdır.
+* Halka diz :: Parçaları tabağın kenarına halka gibi yerleştir, ortayı boş bırak; daha eşit ısınır. Bedeli daha geniş bir tabaktır.
+* Büyük parçada gücü düşür :: Orta güçte daha uzun çalıştır; dış kısım kurumadan merkez yetişir. Bedeli süredir.
+! Süreyi kısa tut, karıştır, bekle, ölç, gerekirse ekle. Fazla pişen geri dönmez.
+? Aynı yemekten iki eş tabak hazırla. Birini açık ve karıştırmadan, ötekini örtülü ve yarıda karıştırarak aynı sürede ısıt; beş ayrı noktayı ölç.
 `);
 
 V('hamur', String.raw`
@@ -837,6 +858,8 @@ blanching | Sosu serviste dök :: Blanşe yeşil sebzeye limonlu sosu tabağa gi
 buhar | Renge göre ayrı koy :: Kırmızı lahanayı yeşil sebzeden ayrı pişir; akan rengi ötekine bulaşmaz. Bedeli ikinci bir tur ya da kattır.
 sogan-dograma | Kabuk kâsesi :: Tahtanın yanına bir kâse koy, kabuk ve kökleri hemen içine at; tahta açık kalır. Bedeli yıkanacak bir kâsedir.
 bileme | Sırtla süpür :: Doğradığını tahtadan bıçağın ağzıyla değil sırtıyla it; ağız tahtaya sürtüp yıpranmaz. Bedeli elini buna alıştırmaktır.
+puree-coulis | Püre sebzesini mikrodalgada yumuşat :: Sebzeyi küçük doğra, az suyla ört ve arada karıştırarak yumuşat; ocakta tencere tutmazsın. Bedeli büyük miktarda eşit pişirmenin zorlaşmasıdır.
+sogutma-isitma | Ortayı boşalt :: Isıtacağın yemeği tabakta ortası boş bir halka yap; soğuk merkez kalmaz. Bedeli geniş bir tabaktır.
 `);
 
 SORU(String.raw`
@@ -914,4 +937,6 @@ S: Kırmızı lahanam pişerken neden maviye döndü?
 C: Rengi veren antosiyanin bazik ortamda maviye kayar; sert su ya da karbonat buna yol açabilir. Biraz sirke ya da limon ekle, renk kırmızıya döner.
 S: Ahşap kesme tahtasında çiğ et doğranır mı?
 C: İyi temizlenip tam kurutulursa kullanılabilir, ama plastiği dezenfekte etmek daha kolaydır. Hangisini seçersen seç, çiğ ete ayrı tahta ayır.
+S: Mikrodalgada ısıttığım su neden birden taşabilir?
+C: Su kaynama noktasını kabarcık çıkarmadan aşabilir ve kıpırdatınca fışkırır. Önerilen süreyi aşma; kahve ya da şeker gibi bir şey ekleyeceksen ısıtmadan önce eklemek riski azaltır.
 `);
