@@ -290,6 +290,23 @@ Ahtapot uzun tıkırdatma ister. Bıçağın ucu en kalın yerine kolayca giriyo
 * Ahtapotu önceden pişir :: Bir gün önce yumuşat, soğutup dolaba koy; servis anında yalnızca renk ver. Bedeli iki aşamalı plan yapmaktır.
 ! Kalamar ile ahtapotta saat yerine dokuya bak. Aynı tencereden çıkan iki hayvan farklı anda hazır olabilir.
 ? Bir kalamarı halka kes. Yarısını çok sıcak tavada rengi döner dönmez al, yarısını birkaç dakika daha tut; çiğneyerek karşılaştır.
+
+# kesme-tahtasi | Kesme tahtası: seçim ve bakım | kesme tahtası, doğrama tahtası, kesme tahtaları | 1 | kase:Sebze ve meyve#6a8f4e;Çiğ et ve balık#a5443a | cutting board care cleaning sanitizing wood plastic | 2026-12-28
+> Kesme tahtası bıçağın çalıştığı zemindir; malzemesi ve bakımı hem ağzın ömrünü hem mutfağın temizliğini belirler.
+Ahşap tahta bıçağa yumuşak davranır ama suyu emebilir; bulaşık makinesinde ya da uzun süre suda kalınca eğilip çatlayabilir. Plastik tahta iyice temizlenip dezenfekte edilmesi kolay olduğu için çiğ ete uygundur, çoğu makinede yıkanır. Bambu makinede zarar görebilir ve ağzı zamanla köreltebilir. Cam, mermer ve taş kolay silinir ama bıçağı çabuk köreltir; bunların üstünde doğrama.
+Bakım sırası sabittir: her işten sonra sıcak sabunlu suyla yıka, gerekiyorsa dezenfekte et, hemen kurula ve iki yüzü de hava alacak biçimde dik bırak. Dezenfektan olarak kokusuz çamaşır suyu kullanacaksan şişedeki gıda yüzeyi talimatına uy; ürünlerin gücü aynı değildir.
+~ Bıçak her kesişte yüzeyde iz açar. İzler derinleştikçe içlerine yerleşen bakteriye fırça ulaşamaz. Kör bıçak daha çok bastırmanı ister; keskin bıçak hem işi hem tahtayı kollar.
+= Tahta sayısı :: en az 2; biri taze sebze ve meyve, öteki çiğ et, tavuk ve deniz ürünü için
+= Yenileme zamanı :: derin oluk ya da çatlak artık temizlenemiyorsa
+= Kurutma :: hemen kurula, dik ya da rafta hava aldır
++ Tahta tezgâhta kaymadan duruyor, yüzeyi kuru ve kokusuz.
+- Çiğ tavuktan sonra aynı tahtada salata doğramak :: bakteri pişmeyecek yiyeceğe geçer. Tahtayı değiştir; bıçağı ve tezgâhı da yıka.
+- Ahşap tahtayı suda bekletmek ya da makineye atmak :: eğilir ve çatlar. Elde yıka, hemen kurula.
+- Yıkanan tahtayı yatık ve ıslak bırakmak :: alt yüz nemli kalır. Dik koy.
+* Altına nemli bez ser :: Tahta kaymaz, bıçağa güvenle yüklenirsin. Bedeli sonunda yıkanacak bir bez daha olmasıdır.
+* Sırayı temizden kirliye kur :: Önce sebzeyi, en son çiğ eti doğra; arada yıkama sayısı azalır. Bedeli hazırlığı baştan planlamaktır.
+! Ahşabı yağlayacaksan gıdaya uygun mineral yağ ya da balmumu kullan; zeytinyağı gibi mutfak yağları yapışır ve zamanla acır.
+? Bir soğanın yarısını ahşap, yarısını plastik tahtada doğra; bıçağın sesini ve eline gelen sertliği karşılaştır.
 `);
 
 V('temel', String.raw`
@@ -818,6 +835,8 @@ izgara | Yedek köz sepeti :: Ana ızgaranın yanında küçük bir ateş yak ve
 yesil-soslar | Ete fırça niyetine ot demeti :: Tuzlu suyu biberiye demetiyle sür; fırça aramazsın ve et hafif koku alır. Bedeli yaprakların bir kısmının ızgaraya dökülmesidir.
 blanching | Sosu serviste dök :: Blanşe yeşil sebzeye limonlu sosu tabağa giderken ekle; renk donmaz, yeniden pişirmek gerekmez. Bedeli sosun içine az işlemesidir.
 buhar | Renge göre ayrı koy :: Kırmızı lahanayı yeşil sebzeden ayrı pişir; akan rengi ötekine bulaşmaz. Bedeli ikinci bir tur ya da kattır.
+sogan-dograma | Kabuk kâsesi :: Tahtanın yanına bir kâse koy, kabuk ve kökleri hemen içine at; tahta açık kalır. Bedeli yıkanacak bir kâsedir.
+bileme | Sırtla süpür :: Doğradığını tahtadan bıçağın ağzıyla değil sırtıyla it; ağız tahtaya sürtüp yıpranmaz. Bedeli elini buna alıştırmaktır.
 `);
 
 SORU(String.raw`
@@ -893,4 +912,6 @@ S: Parrillam yok, evde asado tadını nasıl yaklaştırırım?
 C: Kömürlü mangalda közü bir yana topla, eti iri tuzla dolaylı ısıda pişir, sonunda közün üstünde kızart. Chimichurriyi sofrada ver.
 S: Kırmızı lahanam pişerken neden maviye döndü?
 C: Rengi veren antosiyanin bazik ortamda maviye kayar; sert su ya da karbonat buna yol açabilir. Biraz sirke ya da limon ekle, renk kırmızıya döner.
+S: Ahşap kesme tahtasında çiğ et doğranır mı?
+C: İyi temizlenip tam kurutulursa kullanılabilir, ama plastiği dezenfekte etmek daha kolaydır. Hangisini seçersen seç, çiğ ete ayrı tahta ayır.
 `);
