@@ -578,6 +578,24 @@ Kıvamı yemişin öğütülme derecesi belirler. Kısa çalıştırırsan tanel
 * Toplu kavur :: Yemişi bir kerede kavurup soğut ve dondur. Bedeli dondurucuda yer ayırmaktır.
 ! Tuzu ve asidi sosu biraz beklettikten sonra bir kez daha tat; sosu oda sıcaklığında servis et.
 ? Aynı taratoru yarı kavrulmuş, yarı çiğ cevizle iki kâse yap ve ekmekle yan yana tat.
+
+# toum | Toum (Lübnan sarımsak sosu) | toum sosu, sarımsak sosu, sarımsaklı sos, lübnan sarımsak sosu | 2 | oran:Sarımsak 4;Yağ 12;Limon suyu 1 | 2026-12-29 | toum lebanese garlic sauce
+> Toum, sarımsak, nötr yağ, limon suyu ve tuzun çırpılmasıyla kurulan, yumurtasız, bembeyaz ve kabarık bir emülsiyondur.
+Mayonezin akrabasıdır ama burada yağı tutan şey yumurta sarısı değil, ezilen sarımsağın kendisidir. Izgara tavuk ve etin, kızarmış patatesin, dürümün yanına gider.
+Sarımsak tuzla pürüzsüz bir ezme olana kadar parçalanır, sonra yağ çok ince akıtılır ve limon suyuyla sırayla verilir. Sos giderek beyazlar, koyulaşır ve kaşıkta dik durur.
+~ Parçalanan sarımsak, yağ damlacıklarını sulu kısımda asılı tutan maddeler salar. Bu tutucu güç yumurtanınkinden zayıftır; yağ hızlı gelirse damlacıklar birleşir ve sos ayrılır.
+= Sarımsak ve yağ (hacimce) :: 1 ölçü ayıklanmış sarımsağa 2,5-3 ölçü nötr yağ
+= Limon suyu :: 1 su bardağı sarımsağa yaklaşık çeyrek su bardağı
+= Buzdolabında saklama :: 4 °C ve altında en çok 4 gün; taze sarımsaklı yağ karışımlarının resmi sınırıdır
++ Sos mat beyaz, hacimli ve kalın mayonez kıvamında; kaşıktan akmıyor.
+- Yağı hızlı dökmek :: emülsiyon kırılır. İnce iplik gibi akıt, koyulaştığını gördükçe devam et.
+- Limonu sona bırakmak :: ağırlaşan karışım ayrılabilir. Yağla sırayla, azar azar ver.
+- Sızma zeytinyağı kullanmak :: sosa acılık ve renk verir. Tadı ve rengi nötr bir yağ seç.
+- Oda sıcaklığında bekletmek :: çiğ sarımsak ve yağ botulizm riski taşır. Hemen soğut; internette gördüğün haftalarca saklama sürelerine güvenme.
+* Kesileni yeni ezmeyle topla :: Yeni bir sarımsak ezmesi hazırla ve ayrılan sosu ona azar azar yedir. Bedeli sosun çoğalmasıdır.
+* Nohut suyuyla kurtar :: Robota biraz nohut haşlama suyu koy, kesilen sosu ince ince akıt. Bedeli tadın bir miktar yumuşamasıdır.
+! Az miktarı büyük robotta yapma; bıçak ezmeyi yakalayamaz. Robotu durdurup kenarları sık sık sıyır.
+? Sostan bir kaşık yoğurda, bir kaşık mayoneze karıştır; sarımsağın keskinliğinin nasıl değiştiğini karşılaştır.
 `);
 
 V('ferment', String.raw`
@@ -1049,6 +1067,8 @@ enzimatik-kararma | Sıkılan limonu suda bırak :: Suyunu sıktığın limon ya
 mise-en-place | Atık kabını tezgâha al :: Çok fire veren sebzeyi ayıklarken kabuk kabını tahtanın yanına koy, çöpe gidip gelme. Bedeli tezgâhta bir kap daha yer tutmasıdır.
 kizartma | Patatesi önce suda beklet :: Kestiğin çiğ patatesi suda beklet, süz ve iyice kurula; kızarırken akrilamid oluşumu azalır. Bedeli önceden başlamak ve kurulamaktır.
 kolay-temizlik | Sepeti kazıma, ıslat :: Yapışmaz fritöz sepetinde yanmış artığı sıcak sabunlu suda bekleterek çöz; metal alet kullanma. Bedeli beklemektir.
+mayonez | Kesileni patatesle topla :: Sarımsaklı sos ayrıldıysa robotta küçük bir haşlanmış patatesi döndür ve kesik sosu azar azar yedir. Bedeli daha ağır bir doku ve daha kısa ömürdür.
+kolay-saklama | Sarımsaklı yağı porsiyonla dondur :: Taze sarımsaklı yağ karışımını 4 günde bitiremeyeceksen küçük porsiyonlarda dondur. Bedeli dondurucuda yer ve etiketlemektir.
 `);
 
 SORU(String.raw`
@@ -1146,4 +1166,6 @@ S: Limonlu suda beklettiğim enginar yine de biraz karardı, kullanılır mı?
 C: Hafif kararma enzimatik tepkimedir, bozulma işareti değildir ve pişince büyük ölçüde belirsizleşir. Kötü koku ya da yumuşayıp kayganlaşma varsa kullanma.
 S: Sıcak hava fritözünden beyaz duman çıkıyor, ne yapayım?
 C: Çoğunlukla alta damlayan fazla yağdandır. Alt haznedeki yağı partiler arasında sil; yağlı yiyecekte hazneye biraz su ya da bir dilim ekmek koymak da dumanı azaltır.
+S: Evde yaptığım sarımsak sosunu buzdolabında kaç gün tutabilirim?
+C: İçinde çiğ sarımsak ve yağ varsa 4 °C ve altında en çok 4 gün tut; daha uzun saklayacaksan dondur. Limon suyu eklemiş olman, ölçüsü sınanmış bir asitlendirme yerine geçmez.
 `);
