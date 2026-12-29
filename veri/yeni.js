@@ -428,6 +428,24 @@ Yeşil sebze kaynar suda önce parlar, sonra zeytin yeşiline, griye döner. Ant
 * Asidi ikiye böl :: Limonlu ya da domatesli yemekte asidin azını başta, kalanını sebze yumuşayınca ekle. Asit yumuşamayı geciktirdiği için süre uzamaz; bedeli ocak başında ikinci kez tatmaktır.
 ! Keskin kokulu sebzede (lahana, brokoli, karnabahar, Brüksel lahanası) bol su ve açık tencere kokunun bir kısmını uzaklaştırır. Karşılığında suya tat ve besin de geçer; amacına göre seç.
 ? Kırmızı lahanayı ince doğra, üç küçük tencereye az suyla böl. Birine sirke, birine bir tutam karbonat koy, birini sade bırak. Renkleri ve dokuyu karşılaştır.
+
+# termometre-kalibrasyonu | Termometre doğrulama ve ölçüm yeri | termometre kalibrasyonu, termometre ayarı, prob termometre, buz testi | 1 | olcek:0-100 | how to calibrate a food thermometer ice water method | 2026-12-29
+> Termometrenin doğru gösterdiğini bilinen bir sıcaklıkta sınama ve ucu yemeğin doğru yerine sokma işidir.
+En kolay sınama buzlu sudur. Bardağı ince kırılmış buzla doldur, soğuk su ekle, karıştır ve ucu ortasına daldır. Kaynar su yöntemi üst aralığı sınar, ama kaynama noktası yükseklikle düştüğü için bulunduğun rakımı hesaba kat.
+Kadranlı modellerin çoğunda kadranın altında ayar somunu bulunur. Dijitallerin bir kısmı ayarlanır, bir kısmı ayarlanmaz; kullanım kılavuzuna bak. Ayarlanmayanda ya sapmayı her ölçümde hesaba kat ya da sapma büyükse cihazı yenile.
+Yemekte ucu en kalın yere sok; kemiğe, yağa ve kıkırdağa değdirme. İnce parçaya yandan gir. Rosto ve güveç gibi büyük işlerde birkaç yerden ölç.
+~ Buz ile su bir arada durdukça karışımın sıcaklığı sabit kalır, bu yüzden elinde her zaman bilinen bir nokta olur. Termometre ucundan değil sensör bölümünden okur; o bölüm yemeğin içine girmezse gördüğün sayı yüzeyle merkezin karışımıdır.
+= Buzlu suda okuma :: 0 °C
+= Daldırma derinliği :: en az 5 cm, ucu bardağın dibine ve kenarına değmeden
+= Okumadan önce bekleme :: en az 30 saniye
++ Buzlu suda değer durulmuş ve 0 °C gösteriyor.
+- Ucu bardağın dibine ya da kenarına dayamak :: suyu değil camı ölçersin. Ucu karışımın ortasında tut.
+- Kemiğin yanından ölçmek :: okuma etin merkezini göstermez. Kemikten uzak, en kalın yerden gir.
+- Kadranlı termometreyi ince köfteye tepeden batırmak :: sensör dışarıda kalır. Yandan, boylamasına gir.
+* Bardağı ölçümden önce hazırla :: Buzlu su bardağı tezgâhta dururken termometreyi işe başlamadan yokla. Bedeli bir avuç buz ve kısa bir beklemedir.
+* Sapmayı üstüne yaz :: Ayarlanmayan cihazın farkını bir etikete yazıp kılıfına yapıştır. Bedeli her okumada toplama çıkarma yapmak ve farkı arada yeniden sınamaktır.
+! Termometre yere düştüyse ya da okuma sana tuhaf geliyorsa yemeği suçlamadan önce buz testini yap.
+? Aynı tavuk butunu önce kemiğin dibinden, sonra en kalın etten ölç. Sayıların farkını not et.
 `);
 
 V('sos', String.raw`
@@ -987,6 +1005,8 @@ seker-asamalari | Kenardaki kristali fırçayla indir :: Tencerenin iç duvarın
 kurutma-toz | Kuru tozu nem çekiciyle sakla :: Kavanozun içine yiyeceğe değmeyecek bir silika jel paketi koy; toz daha geç topaklanır. Bedeli paketi ayrıca takip etmektir.
 pane-dizisi | Bayat ekmeği kaplamaya çevir :: Küfsüz bayat ekmeği robottan geçir ve torbada dondur; pane için kırıntın hazır olur. Bedeli robotu yıkamaktır.
 kolay-saklama | Dilimlerin arasını ayır :: Ekmek dilimlerini torbaya yassı ve az üst üste diz, havasını bastırıp çıkar; istediğin kadarını koparıp alırsın. Bedeli dondurucuda biraz yer tutmasıdır.
+rosto | Birkaç noktadan ölç :: Fırından almadan önce en kalın yeri iki ayrı noktadan yokla ve düşük okumayı esas al. Bedeli ette fazladan bir delik açmaktır.
+gida-guvenligi | Sondayı ölçümler arasında yıka :: Çiğe batan ucu sabunlu suyla yıkamadan pişmişe sokma. Bedeli her ölçümde lavaboya uğramaktır.
 `);
 
 SORU(String.raw`
@@ -1078,4 +1098,6 @@ S: İzomalt döküm parçamda küçük kabarcıklar kalıyor, ne yapayım?
 C: Dökmeden önce şurubu kısa süre beklet ve ince, alçaktan akıt. Yüzeyde kalan kabarcıkları pürmüz alevini hızla gezdirerek patlat.
 S: Ekmeğin bir köşesi küflenmiş, o kısmı kesip kalanını yiyebilir miyim?
 C: Küflü parçayı at, kesip kurtarma. Ekmek gözenekli olduğu için küf görünenden öteye yayılabilir; aynı torbadaki öbür parçaları da tek tek kontrol et.
+S: Termometrem buzlu suda sıfır göstermiyor, atmalı mıyım?
+C: Önce ayarla: kadranlıda alttaki somunu, dijitalde varsa sıfırlama düğmesini kullan. Ayarlanmıyorsa farkı hesaba kat; sapma büyükse yenile.
 `);
