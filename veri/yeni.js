@@ -801,6 +801,24 @@ Her maltodekstrin bu işi görmez: aradığın, yağ için üretilmiş, hacmine 
 * Süzgeçten geçir :: Topakları ince süzgeçte kaşık ya da çırpma teliyle bastır. Toz incelir; bedeli süzgeç bulaşığıdır.
 ! Yağı önce tat. Zayıf bir yağ toz olunca daha da silikleşir; tuzu da karışımın içine küçük bir tutamla ayarla.
 ? Aynı zeytinyağından bir damla ve bir tutam toz tat. Aromanın ne kadar geç ve ne kadar hafif geldiğini karşılaştır.
+
+# izomalt | İzomaltla şeker süsleme | izomalt, isomalt, şeker heykeli, çekme şeker | 3 | olcek:160-170 | isomalt sugar work pulled sugar decoration | 2026-12-29
+> İzomalt, pancar şekerinden elde edilen, şeffaf süs ve şeker heykeli işinde sofra şekerinin yerine kullanılan bir şeker alkolüdür.
+Cam gibi levha, döküm parça, çekme ve üfleme süsler için kullanılır. Sofra şekerinden daha geç renk alır ve neme daha dayanıklıdır; bu yüzden berrak bir iş çıkarmak kolaylaşır. Tadı sofra şekerinin yaklaşık yarısı kadar tatlıdır, yani tatlandırıcıdan çok yapı malzemesidir.
+Toz ya da kristal hali az suyla eritilip pişirilir. Hazır pişirilmiş çubukları ya da taneleri ise yalnızca eritmen yeter. Çok miktarda yenirse bağırsağı rahatsız edebilir; süsü küçük tut.
+~ Geç renk aldığı için pişirme sırasında berrak kalır. Az nem çektiği için de bitmiş parça sofra şekerine göre daha geç yapışkanlaşır; yine de nem onun düşmanıdır.
+= Pişirme sıcaklığı :: 160-170 °C
+= Kristale eklenen su :: ağırlığının yaklaşık yüzde 10-20'si, tercihen arıtılmış su
+= Döküm öncesi bekletme :: yaklaşık 150 °C
+= Tatlılık :: sofra şekerinin yaklaşık yarısı
++ Kaynayan şurup berrak; döktüğün parçada sarılık ve hapsolmuş kabarcık yok.
+- Sıcak şurubu çıplak elle tutmak :: deriye yapışır ve ağır yakar. Isıya dayanıklı eldiven giy, uzun kol ve uzun spatula kullan.
+- Pişer pişmez dökmek :: kabarcıklar içinde kalır. Kısa süre beklet, kıvam biraz koyulaşsın.
+- Bitmiş süsü açıkta bırakmak :: nem yüzeyi matlaştırır ve yapışkan yapar. Kapalı kapta sakla.
+* Hazır pişirilmiş tane kullan :: Su ve pişirme derdi olmadan eritip dökersin. Bedeli kristale göre daha pahalı olmasıdır.
+* Saklama kabına nem çekici koy :: Silika jel paketi parçaları kuru tutar. Bedeli paketi yiyecekten ayrı tutmayı gözetmektir.
+! Parçaları birleştirirken iki yüzü de ısıtıp yapıştır; soğuk yüze sürülen sıcak şeker zayıf tutar.
+? Pişirdiğin izomalttan silikon mata iki küçük disk dök. Birini kapalı kapta, birini açıkta beklet; ertesi gün parlaklığını ve yapışkanlığını karşılaştır.
 `);
 
 V('kolay', String.raw`
@@ -948,6 +966,8 @@ salamura | Yüzeni tabakla bastır :: Salamuradaki sebze ya da meyvenin üstüne
 laktik-ferment | Kavanoza başlangıç tarihini yaz :: Etikete tarihi ve tuz miktarını yaz; tatmaya ne zaman başlayacağını ve neyi değiştireceğini bilirsin. Bedeli bir dakikalık iştir.
 gida-guvenligi | Alışverişte soğukları sona bırak :: Et, balık ve süt ürününü sepete en son al, eve gelince ilk onları kaldır. Bedeli market turunu buna göre planlamaktır.
 alerjen | Teslimatta etiketi karşılaştır :: Marka ya da ürün değiştiyse içindekiler listesini kapıda oku; yeni alerjen menüye habersiz girmez. Bedeli birkaç dakikadır.
+seker-asamalari | Kenardaki kristali fırçayla indir :: Tencerenin iç duvarını ıslak fırçayla sil; duvarda kalan kristal şurubu şekerlendiremez. Bedeli ocağın başında beklemektir.
+kurutma-toz | Kuru tozu nem çekiciyle sakla :: Kavanozun içine yiyeceğe değmeyecek bir silika jel paketi koy; toz daha geç topaklanır. Bedeli paketi ayrıca takip etmektir.
 `);
 
 SORU(String.raw`
@@ -1035,4 +1055,6 @@ S: Kurduğum zeytin yumuşadı, yenir mi?
 C: Yeme, tadına da bakma. Yumuşama, küf ya da kötü koku bozulma işaretidir; partiyi at.
 S: Donmuş teslimatta kolinin dibinde buz ve sıvı izi var, alayım mı?
 C: Alma. Sıvı izi ve iri buz kristalleri ürünün çözünüp yeniden donduğunu gösterir; geri gönder ve tedarikçiye bildir.
+S: İzomalt döküm parçamda küçük kabarcıklar kalıyor, ne yapayım?
+C: Dökmeden önce şurubu kısa süre beklet ve ince, alçaktan akıt. Yüzeyde kalan kabarcıkları pürmüz alevini hızla gezdirerek patlat.
 `);
