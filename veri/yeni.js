@@ -879,6 +879,23 @@ Paketinde yıkandığı yazan salata yeniden yıkanmadan kullanılabilir. Alırk
 * Havluyla döndür :: Salata kurutucun yoksa yaprakları temiz bir havluya sar, uçlarını tutup hafifçe salla. Bedeli ıslak bir havlu ve ezilmemesi için dikkattir.
 ! Yaprağı gününe göre al: ince ve körpe olanı önce kullan, her gün bak, yumuşayanı ayır.
 ? İki eş fesleğen demetinden birini dolaba, birini tezgâhta suya koy. Ertesi gün renklerini ve kokularını karşılaştır.
+
+# ekmek-saklama | Ekmek saklama ve bayat ekmeği canlandırma | ekmek saklama, bayat ekmek, ekmek bayatlaması | 1 | cubuk:Ekmek içinin yumuşadığı ısı (°C) 60;Canlandırma fırını (°C) 150 | how to store bread freeze and revive stale bread | 2026-12-29
+> Ekmeğin bayatlamasını yavaşlatma, küften koruma ve sertleşen içi ısıyla geri yumuşatma işidir.
+Kısa sürede yiyeceğin ekmek tezgâhta kalır: kesik somunu kesik yüzü tahtaya gelecek biçimde koy ya da sar. Sarmak içi yumuşak tutar ama çıtır kabuğu yumuşatır. Birkaç gün içinde bitmeyecek olanı dilimle, hava almayacak biçimde sar ve dondur.
+Buzdolabı ekmek için kötü yerdir, çünkü bayatlamayı hızlandırır. Tek istisna, ekmeğin tezgâhta çabucak küflendiği çok nemli ve sıcak mutfaktır; o zaman dolaptan çıkanı ısıtarak ye.
+~ Bayatlama yalnızca kuruma değildir. Pişerken yumuşayan nişasta soğudukça yeniden düzenli kristallere döner ve suyu içine hapseder. Dolap soğuğu bu dizilişi hızlandırır, dondurucu büyük ölçüde durdurur, ısı ise bir süreliğine çözer.
+= Dondurucuda bekleme :: en iyi sonuç için yaklaşık 1 ay
+= Canlandırma fırını :: yaklaşık 150 °C
+= İçin yeniden yumuşadığı ısı :: yaklaşık 60 °C
++ Canlandırılan somunun kabuğu çıtırdıyor, ortası sıcak ve bastırınca geri yaylanıyor.
+- Ekmeği buzdolabında saklamak :: içi erken sertleşir. Tezgâhta tut ya da dondur.
+- Canlandırılan ekmeği sonraya bırakmak :: yumuşaklık en çok birkaç saat sürer. Yiyeceğin kadarını ısıt ve hemen servis et.
+- Küflü yeri kesip kalanını yemek :: ekmek gözeneklidir, küf görünenden derine yayılabilir. Küflü parçayı at, yanındakileri de kontrol et.
+* Musluk altından geçir :: Sert kabuklu bütün somunu akan suyun altında kısaca ıslat, sıcak fırına koy. Kabuk çıtırlaşır, içi yumuşar; bedeli fırını yakmak ve ekmeği hemen tüketmektir. Dilimli ekmekte kullanma.
+* Donmuş dilimi doğrudan kızart :: Dilimleri çözdürmeden ekmek kızartıcıya at. Bedeli yumuşak dilim yerine kızarmış dilim almandır.
+! Ekmeği alır almaz ya da soğur soğumaz böl: bugün yiyeceğini tezgâha, kalanını tazeyken dondurucuya. Dondurucu bayat ekmeği tazelemez, yalnızca koyduğun hâlini korur.
+? Aynı somundan üç dilim al: birini sarılı olarak tezgâhta, birini dolapta, birini dondurucuda tut. Ertesi gün donanı çözdürüp üçünü parmağınla bastır ve tat.
 `);
 
 KOLAYLAR(String.raw`
@@ -968,6 +985,8 @@ gida-guvenligi | Alışverişte soğukları sona bırak :: Et, balık ve süt ü
 alerjen | Teslimatta etiketi karşılaştır :: Marka ya da ürün değiştiyse içindekiler listesini kapıda oku; yeni alerjen menüye habersiz girmez. Bedeli birkaç dakikadır.
 seker-asamalari | Kenardaki kristali fırçayla indir :: Tencerenin iç duvarını ıslak fırçayla sil; duvarda kalan kristal şurubu şekerlendiremez. Bedeli ocağın başında beklemektir.
 kurutma-toz | Kuru tozu nem çekiciyle sakla :: Kavanozun içine yiyeceğe değmeyecek bir silika jel paketi koy; toz daha geç topaklanır. Bedeli paketi ayrıca takip etmektir.
+pane-dizisi | Bayat ekmeği kaplamaya çevir :: Küfsüz bayat ekmeği robottan geçir ve torbada dondur; pane için kırıntın hazır olur. Bedeli robotu yıkamaktır.
+kolay-saklama | Dilimlerin arasını ayır :: Ekmek dilimlerini torbaya yassı ve az üst üste diz, havasını bastırıp çıkar; istediğin kadarını koparıp alırsın. Bedeli dondurucuda biraz yer tutmasıdır.
 `);
 
 SORU(String.raw`
@@ -1057,4 +1076,6 @@ S: Donmuş teslimatta kolinin dibinde buz ve sıvı izi var, alayım mı?
 C: Alma. Sıvı izi ve iri buz kristalleri ürünün çözünüp yeniden donduğunu gösterir; geri gönder ve tedarikçiye bildir.
 S: İzomalt döküm parçamda küçük kabarcıklar kalıyor, ne yapayım?
 C: Dökmeden önce şurubu kısa süre beklet ve ince, alçaktan akıt. Yüzeyde kalan kabarcıkları pürmüz alevini hızla gezdirerek patlat.
+S: Ekmeğin bir köşesi küflenmiş, o kısmı kesip kalanını yiyebilir miyim?
+C: Küflü parçayı at, kesip kurtarma. Ekmek gözenekli olduğu için küf görünenden öteye yayılabilir; aynı torbadaki öbür parçaları da tek tek kontrol et.
 `);
