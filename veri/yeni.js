@@ -351,6 +351,25 @@ Bakım sırası sabittir: her işten sonra sıcak sabunlu suyla yıka, gerekiyor
 * Sırayı temizden kirliye kur :: Önce sebzeyi, en son çiğ eti doğra; arada yıkama sayısı azalır. Bedeli hazırlığı baştan planlamaktır.
 ! Ahşabı yağlayacaksan gıdaya uygun mineral yağ ya da balmumu kullan; zeytinyağı gibi mutfak yağları yapışır ve zamanla acır.
 ? Bir soğanın yarısını ahşap, yarısını plastik tahtada doğra; bıçağın sesini ve eline gelen sertliği karşılaştır.
+
+# enginar | Enginar ayıklama | enginar, enginar ayıklama, enginar çanağı, enginar dibi | 2 | olcek:Dış yaprak-Çanak | how to trim artichoke hearts | 2026-12-29
+> Enginar ayıklamak, sert yaprakları, lifli sap kabuğunu ve ortadaki tüyü ayırıp yenen kısmı ortaya çıkarmaktır.
+Enginar bir çiçek tomurcuğudur. Yenen yerler çanak, sapın içi ve iç yaprakların etli dipleridir. Dıştaki koyu yeşil yapraklar serttir; soluk sarı, yumuşak yapraklara ulaşana kadar koparıp atarsın.
+Sapın lifli dış katını soyunca altındaki yumuşak öz yenir. Ortadaki tüylü bölüm büyük enginarda yenmez, küçük bir kaşıkla çanağı oymadan kazınır. Çok küçük körpe enginarda tüy henüz gelişmediği için dış yapraklar alınınca bütünü yenebilir.
+~ Kesilen yüzey havayla buluşunca enzimatik kararma başlar. Limonlu ya da sirkeli su bu tepkimeyi yavaşlatır.
+= Dış yapraklar :: soluk sarı, yumuşak yapraklar görünene kadar
+= Sap :: koyu, lifli dış kat gidene kadar soy
+= Tüy :: çanak pürüzsüz kalana kadar küçük kaşıkla kazı
+= Bekletme suyu :: soğuk su ve limon suyu ya da sirke
++ Parmağını çanakta gezdirdiğinde tek bir tüy teli kalmamış.
++ Soyduğun sapta iplik gibi sert lif görünmüyor.
+- Sapı baştan kesip atmak :: yenen özü de atarsın. Ucunu tazele, lifli kabuğu soy.
+- Tüyü bıçakla derinden oymak :: çanağın etli kısmı gider. Kaşığın kenarıyla sıyır.
+- Ayıklananları tezgâhta biriktirmek :: kararırlar. Her birini bitince asitli suya bırak.
+* Bütün pişirip sonra temizle :: Yaprakları uçlarından kırpıp bütün pişir, tüyü yumuşayınca kaşıkla al. Bedeli tabakta temiz bir çanak yerine dağılabilen bir enginar olmasıdır.
+* Körpe enginar seç :: Küçüklerde tüy ayıklama işi çoğunlukla kalkar. Bedeli tane başına az et çıkmasıdır.
+! Eldiven tak: enginar ellerini karartır ve tırnak diplerinden zor çıkar.
+? İki çanak ayıkla; birini havada, birini limonlu suda beklet ve bir süre sonra renklerini karşılaştır.
 `);
 
 V('temel', String.raw`
@@ -1007,6 +1026,8 @@ pane-dizisi | Bayat ekmeği kaplamaya çevir :: Küfsüz bayat ekmeği robottan 
 kolay-saklama | Dilimlerin arasını ayır :: Ekmek dilimlerini torbaya yassı ve az üst üste diz, havasını bastırıp çıkar; istediğin kadarını koparıp alırsın. Bedeli dondurucuda biraz yer tutmasıdır.
 rosto | Birkaç noktadan ölç :: Fırından almadan önce en kalın yeri iki ayrı noktadan yokla ve düşük okumayı esas al. Bedeli ette fazladan bir delik açmaktır.
 gida-guvenligi | Sondayı ölçümler arasında yıka :: Çiğe batan ucu sabunlu suyla yıkamadan pişmişe sokma. Bedeli her ölçümde lavaboya uğramaktır.
+enzimatik-kararma | Sıkılan limonu suda bırak :: Suyunu sıktığın limon yarımlarını da bekletme kabına at; kesik yüzeyleri onlarla ovabilirsin. Bedeli uzun beklemede limon tadının sebzeye geçebilmesidir.
+mise-en-place | Atık kabını tezgâha al :: Çok fire veren sebzeyi ayıklarken kabuk kabını tahtanın yanına koy, çöpe gidip gelme. Bedeli tezgâhta bir kap daha yer tutmasıdır.
 `);
 
 SORU(String.raw`
@@ -1100,4 +1121,6 @@ S: Ekmeğin bir köşesi küflenmiş, o kısmı kesip kalanını yiyebilir miyim
 C: Küflü parçayı at, kesip kurtarma. Ekmek gözenekli olduğu için küf görünenden öteye yayılabilir; aynı torbadaki öbür parçaları da tek tek kontrol et.
 S: Termometrem buzlu suda sıfır göstermiyor, atmalı mıyım?
 C: Önce ayarla: kadranlıda alttaki somunu, dijitalde varsa sıfırlama düğmesini kullan. Ayarlanmıyorsa farkı hesaba kat; sapma büyükse yenile.
+S: Limonlu suda beklettiğim enginar yine de biraz karardı, kullanılır mı?
+C: Hafif kararma enzimatik tepkimedir, bozulma işareti değildir ve pişince büyük ölçüde belirsizleşir. Kötü koku ya da yumuşayıp kayganlaşma varsa kullanma.
 `);
