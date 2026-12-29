@@ -86,6 +86,25 @@ Sulu sebze, balık ve yeniden ısıtma için güçlü bir araçtır. Kabuk ve ko
 * Büyük parçada gücü düşür :: Orta güçte daha uzun çalıştır; dış kısım kurumadan merkez yetişir. Bedeli süredir.
 ! Süreyi kısa tut, karıştır, bekle, ölç, gerekirse ekle. Fazla pişen geri dönmez.
 ? Aynı yemekten iki eş tabak hazırla. Birini açık ve karıştırmadan, ötekini örtülü ve yarıda karıştırarak aynı sürede ısıt; beş ayrı noktayı ölç.
+# hava-fritozu | Sıcak hava fritözü | air fryer, airfryer, hava fritözü | 1 | cubuk:Tavuk °C 74;Kıyma °C 71 | air fryer technique crispy batch cooking | 2026-12-29
+> Sıcak hava fritözü, küçük bir hazneye fanla kızgın hava üfleyen, az yağla çıtır kabuk veren tezgâh üstü bir konveksiyon fırınıdır.
+Yağa daldırma yoktur; ısıyı hava taşır. Hazne küçük, hava hareketi güçlü olduğu için yüzey büyük fırına göre hızlı kurur ve renk alır. Fırın tarifini aynen uygularsan dışı erken koyulaşabilir.
+Sonucu en çok yük belirler. Parçalar tek sıra ve aralıklı durmalı, küçük parçalar yolda bir kez sallanmalı ya da çevrilmelidir. Çok miktarı partiler hâlinde pişir.
+~ Kabuk ancak yüzeydeki su uzaklaşınca oluşur. Üst üste yığılan parçalar arasında hava dolaşamaz, buhar sıkışır ve yiyecek kızaracağına buğulanır.
+= Fırın tarifinden çevirme, ısı :: yaklaşık 15 °C düşür
+= Fırın tarifinden çevirme, süre :: yaklaşık %20 kısalt, erken kontrol et
+= Kanatlı, merkez sıcaklığı :: en az 74 °C
+= Kıyma, merkez sıcaklığı :: en az 71 °C
++ Yüzey kuru ve altın sarısı; sepeti salladığında parçalar tıkırdıyor.
++ Et ve tavukta en kalın yerden, kemiğe değmeden ölçtüğün sıcaklık hedefe ulaşmış.
+- Sepeti tıka basa doldurmak :: ortası soluk ve yumuşak kalır, eşit pişmez. Partilere böl.
+- Dış renge bakıp eti hazır saymak :: merkez çiğ kalabilir. Termometreyle ölç.
+- Yapışmaz sepete aerosol yağ sıkmak :: kaplamaya zarar verebilir. Yağı yiyeceğe fırça ya da elle sür.
+* Azıcık yağ yeter :: Parçaları kapta bir iki tatlı kaşığı yağla harmanla; spreyle uğraşmazsın. Bedeli kirlenen bir kaptır.
+* Panayı elinle bastır :: Güçlü hava gevşek kırıntıyı uçurur; kaplamayı avuçla iyice yapıştır. Bedeli kalın bir kat verirsen içte unlu yerler kalabilmesidir.
+* Uçan dilimi sabitle :: Hafif ekmek ya da peynir dilimini kürdanla tuttur. Bedeli servisten önce kürdanı çıkarmayı unutmamaktır.
+! Tarifteki süreyi başlangıç say. Her cihazın gücü ve haznesi farklıdır; ilk denemede erken bak ve kendi süreni not et. Patateste koyu kahveyi değil altın sarısını hedefle, fazla kızarma akrilamidi artırır.
+? Aynı miktar patatesi bir kez tek partide yığarak, bir kez iki partide tek sıra pişir. Renk, çıtırlık ve toplam süreyi karşılaştır.
 `);
 
 V('hamur', String.raw`
@@ -1028,6 +1047,8 @@ rosto | Birkaç noktadan ölç :: Fırından almadan önce en kalın yeri iki ay
 gida-guvenligi | Sondayı ölçümler arasında yıka :: Çiğe batan ucu sabunlu suyla yıkamadan pişmişe sokma. Bedeli her ölçümde lavaboya uğramaktır.
 enzimatik-kararma | Sıkılan limonu suda bırak :: Suyunu sıktığın limon yarımlarını da bekletme kabına at; kesik yüzeyleri onlarla ovabilirsin. Bedeli uzun beklemede limon tadının sebzeye geçebilmesidir.
 mise-en-place | Atık kabını tezgâha al :: Çok fire veren sebzeyi ayıklarken kabuk kabını tahtanın yanına koy, çöpe gidip gelme. Bedeli tezgâhta bir kap daha yer tutmasıdır.
+kizartma | Patatesi önce suda beklet :: Kestiğin çiğ patatesi suda beklet, süz ve iyice kurula; kızarırken akrilamid oluşumu azalır. Bedeli önceden başlamak ve kurulamaktır.
+kolay-temizlik | Sepeti kazıma, ıslat :: Yapışmaz fritöz sepetinde yanmış artığı sıcak sabunlu suda bekleterek çöz; metal alet kullanma. Bedeli beklemektir.
 `);
 
 SORU(String.raw`
@@ -1123,4 +1144,6 @@ S: Termometrem buzlu suda sıfır göstermiyor, atmalı mıyım?
 C: Önce ayarla: kadranlıda alttaki somunu, dijitalde varsa sıfırlama düğmesini kullan. Ayarlanmıyorsa farkı hesaba kat; sapma büyükse yenile.
 S: Limonlu suda beklettiğim enginar yine de biraz karardı, kullanılır mı?
 C: Hafif kararma enzimatik tepkimedir, bozulma işareti değildir ve pişince büyük ölçüde belirsizleşir. Kötü koku ya da yumuşayıp kayganlaşma varsa kullanma.
+S: Sıcak hava fritözünden beyaz duman çıkıyor, ne yapayım?
+C: Çoğunlukla alta damlayan fazla yağdandır. Alt haznedeki yağı partiler arasında sil; yağlı yiyecekte hazneye biraz su ya da bir dilim ekmek koymak da dumanı azaltır.
 `);
