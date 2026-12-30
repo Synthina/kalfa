@@ -698,6 +698,24 @@ Sarımsak tuzla pürüzsüz bir ezme olana kadar parçalanır, sonra yağ çok i
 * Nohut suyuyla kurtar :: Robota biraz nohut haşlama suyu koy, kesilen sosu ince ince akıt. Bedeli tadın bir miktar yumuşamasıdır.
 ! Az miktarı büyük robotta yapma; bıçak ezmeyi yakalayamaz. Robotu durdurup kenarları sık sık sıyır.
 ? Sostan bir kaşık yoğurda, bir kaşık mayoneze karıştır; sarımsağın keskinliğinin nasıl değiştiğini karşılaştır.
+
+# beurre-noisette | Kahverengi tereyağı (beurre noisette) | beurre noisette, kahverengi tereyağı, fındık tereyağı, brown butter | 2 | tava:arroser | beurre noisette brown butter technique | 2026-12-30
+> Tereyağını suyu uçup süt katıları fındık rengine gelene kadar pişirerek yapılan, yemiş kokulu yağ.
+Tereyağı yağ, su ve süt katılarından oluşur. Isınınca önce erir, sonra suyu kaynayarak uçar ve köpürür. Su bitince sıcaklık yükselir, dipteki süt katıları renk alır. Tatlıda da tuzluda da sade tereyağının yerine derinlik verir.
+Açık renkli bir tava kullan ki dipteki rengi görebilesin. Sürekli karıştırırsan katılar dibe yapışmadan eşit renk alır. Renk tutunca yağı hemen başka kaba al; sıcak tavada pişmeye devam eder.
+~ Kokuyu veren süt katılarındaki protein ve şekerin kahverengileşmesidir. Katılar kütlenin çok küçük bir parçasıdır ama lezzetin çoğunu onlar taşır.
+= Tereyağının yapısı :: yaklaşık %80 yağ; kalanı büyük ölçüde su, %1-2 kadarı süt katıları
+= Renk alma :: su uçtuktan sonra, 130 °C'nin üstünde
+= Fire :: 115 g tereyağından yaklaşık 100 g kahverengi tereyağı; eksilen çoğunlukla sudur
++ Dipteki tortu fındık renginde, koku kavrulmuş yemiş gibi.
++ Cızırtı azalır; köpüğü aralayıp rengi kontrol etme vakti gelmiştir.
+- Tortuyu siyaha götürmek :: tat acılaşır. Siyah tortuyu süzüp at, acılık yağa geçtiyse baştan başla.
+- Koyu renkli tavada yapmak :: rengi seçemezsin. Açık renkli tava kullan ya da kaşıkla beyaz tabağa örnek al.
+- Tarifte doğrudan tereyağı yerine koymak :: su eksildiği için hamur kurur. 115 g tereyağı başına yaklaşık 1 yemek kaşığı sıvı geri ekle.
+* Süt tozuyla çoğalt :: Eriyen yağa biraz yağsız süt tozu kat, kısık ateşte karıştır; kahverengi tortu artar. Bedeli tozun çabuk yanmasıdır.
+* Toplu yap, dolapta tut :: Kapalı kapta buzdolabında saklanır, donunca yeniden hafifçe erit. Bedeli dokusunun taze tereyağından daha taneli olmasıdır.
+! Tortuyu süzme; lezzet oradadır. Süzersen elde ettiğin daha dayanıklı ama daha sade bir yağ olur.
+? Aynı tereyağının yarısını yalnız erit, yarısını kahverengileştir; iki kaşığı yan yana kokla ve tat.
 `);
 
 V('ferment', String.raw`
@@ -1181,6 +1199,8 @@ seker-asamalari | Rakımda soğuk su testine güven :: Damlanın suda aldığı 
 kizartma | Rakımda önce bir parça dene :: Yağı biraz düşük tut, tek parça kızartıp ortasını kes, süreyi ona göre ayarla. Bedeli bir parça ve birkaç dakikadır.
 mayonez | Artan sarıyı sosa çevir :: Tuz kabuğu ya da mereng için akı ayırınca kalan sarıyı aynı gün mayoneze kat. Bedeli çiğ yumurtalı sosun bekletmeye gelmemesidir.
 izgara-balik | Izgara yoksa tuza göm :: Derisi yapışır ya da dağılır diye çekiniyorsan bütün balığı tuz kabuğunda fırınla. Bedeli ızgaranın is kokusu ve çıtır derisinin olmamasıdır.
+puree-coulis | Püreyi kahverengi yağla bitir :: Sebze püresine sade tereyağı yerine beurre noisette kat; ek malzeme olmadan yemiş tadı gelir. Bedeli rengin koyulaşmasıdır.
+makarna-baglama | Üç malzemelik sos :: Kahverengi tereyağını biraz makarna suyuyla çalkala, adaçayı ya da rendelenmiş peynir ekle. Bedeli sosun bekleyince ayrılmasıdır.
 `);
 
 SORU(String.raw`
@@ -1290,4 +1310,6 @@ S: Yaylada kekim neden ortadan çöküyor?
 C: Düşük basınçta gaz hızlı genleşir ve yapı tutmadan söner. Kabartıcıyı ve şekeri biraz azalt, sıvıyı ve fırın sıcaklığını biraz artır.
 S: Tuz kabuğunda pişen balık neden aşırı tuzlu oldu?
 C: Büyük olasılıkla deri yırtıktı, karın boşluğuna tuz girdi ya da kırarken ete tuz döküldü. Açıklığı kapat, kabuğu kapak gibi kaldır ve kırıntıları fırçayla al.
+S: Kahverengi tereyağıyla yaptığım kurabiye neden kuru oldu?
+C: Tereyağının suyu piştiği için hamurda sıvı eksildi. 115 g tereyağı başına yaklaşık 1 yemek kaşığı su ya da süt geri ekle.
 `);
