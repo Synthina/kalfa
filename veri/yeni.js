@@ -313,6 +313,31 @@ Izgara dışında empanada ve locro da temel duraklardır. Empanadanın iç harc
 % Orta :: Isıyı köz ve yükseklikle ayarlar, empanadayı akıtmadan kapatırsın.
 % İleri :: Farklı kalınlıkta parçaları aynı ızgarada sırayla yetiştirirsin.
 % Usta :: Bütün bir asadoyu ateşten sofraya tek ritimle yönetirsin.
+
+# ozbek | Özbek mutfağı | özbek mutfağı, özbek pilavı, zirvak, somsa, samsa, lagman, devzira | 2 | kase:Havuç#d9822b;Pirinç#ece3cc;Kuzu eti#8c3b2a;Kimyon#8a6a3b | uzbek plov kazan zirvak technique | 2026-12-30
+> Kazanda katman katman kurulan pilavı, tandır ekmeğini, elde açılan erişteyi ve buharda mantıyı merkeze alan bir Orta Asya mutfağıdır.
+Sofranın simgesi plovdur. Önce et yağda kızartılır, soğan ve elde uzun şeritler halinde doğranmış havuç eklenir; su ve baharatla pişen bu tabana zirvak denir. Yıkanmış pirinç en üste yayılır ve karıştırılmadan, kapalı kazanda buharla tamamlanır. Kimyon temel baharattır; bütün sarımsak başı, nohut, kuru üzüm ya da kadın tuzluğu eklenebilir.
+Plovun yanında geniş bir hamur geleneği vardır. Lagman, erişteli ve etli-sebzeli bir yemektir; çorba kıvamında ya da ana yemek olarak gelir. Mantı çok katlı buhar tenceresinde pişer, samsa ise geleneksel olarak tandırda pişen dolgulu bir hamurdur. Non denen yassı ekmeğin ortası ince ve desenli, kenarı kalındır.
+Şurpa iri et parçaları ve taze sebzeyle yapılan çorbadır. Sofrada en çok yeşil çay içilir, Taşkent'te siyah çay yeğlenir; ikisi de sütsüz ve şekersizdir.
+~ Zirvak etin, soğanın ve havucun tadını yağa ve suya geçirir. Üstte duran pirinç bu sıvıyı alttan çeker, sonra buharda pişer; karıştırmadığın için taneler ezilmez.
+= Pirinç üstündeki su :: yaklaşık 1-2 cm
+= Kapalı buharda pişirme :: kısık ateşte 25-30 dakika
+= Havuç kesimi :: rende değil, elde doğranmış şerit
++ Kapağı açtığında pirinç taneleri ayrı, dipte göllenen su yok.
++ Et yumuşak, havuç şeklini koruyor ama kolayca eziliyor.
+- Pirinci zirvakla karıştırmak :: taneler kırılır, dip tutar. Pirinci üste yay ve servise kadar katmanı bozma.
+- Pirinci yıkamadan eklemek :: yüzeydeki nişasta taneleri yapıştırır. Suyu berraklaşana kadar yıka.
+- Havucu rendelemek :: pişerken dağılır ve pilavın içinde kaybolur. Bıçakla şerit kes.
+* Kazan yerine ağır döküm tencere :: Kalın taban ve sıkı kapak işi görür. Bedeli daha küçük parti ve açık ateşin vermediği is kokusudur.
+* Zirvakı önceden pişir :: Tabanı bir gün önce hazırlayıp hemen soğut, dolapta tut; ertesi gün kaynatıp pirinci ekle. Bedeli işi iki güne bölmektir.
+! Suyun tuzunu pirinçten önce ayarla. Sıvı ağzında biraz fazla tuzlu gelmeli, çünkü pirinç tuzun bir kısmını çeker.
+? Aynı zirvakla iki küçük pilav yap; birinde havucu rendele, diğerinde şerit kes. Doku ve tat farkını karşılaştır.
+@ Dilbilgisi :: Ana tat et, yağ, tatlı havuç ve kimyondur. Kuyruk yağı derinlik verir; ekşiliği kadın tuzluğu, ferahlığı yeşil çay sağlar.
+@ Ana teknikler :: Kazanda kızartma, zirvak kurma, pirinci buharda tamamlama, erişte açma, hamur doldurma, tandırda ve buharda pişirme.
+% Temel :: Havucu eşit şeritler keser, zirvakı dibini yakmadan kurarsın.
+% Orta :: Su payını ve ateşi ayarlayıp taneleri ayrı bir plov çıkarırsın.
+% İleri :: Pirincin cinsine göre ıslatmayı ve suyu değiştirirsin, mantı ve samsa hamurunu rahat açarsın.
+% Usta :: Büyük kazanda kalabalığa dibi tutmadan, eşit pişmiş plov yaparsın.
 `);
 
 V('bicak', String.raw`
@@ -1092,6 +1117,8 @@ mayonez | Kesileni patatesle topla :: Sarımsaklı sos ayrıldıysa robotta kü�
 kolay-saklama | Sarımsaklı yağı porsiyonla dondur :: Taze sarımsaklı yağ karışımını 4 günde bitiremeyeceksen küçük porsiyonlarda dondur. Bedeli dondurucuda yer ve etiketlemektir.
 gluten | Yumuşak istiyorsan dinlendir :: Akışkan hamuru topaklar kaybolunca bırak ve dolapta beklet; gluten gevşer, ürün yumuşar. Bedeli beklemektir.
 kolay-saklama | Krebi aralarına kâğıt koyup dondur :: Soğuyan krepleri pişirme kâğıdıyla ayırıp paketle ve dondur, gerektiği kadar al. Bedeli dondurucuda yer ve çözdürürken yırtılma riskidir.
+dinlendirmeli-pilav | Buhar deliği aç :: Sıvı yüzeyden çekilince kaşık sapıyla pirinçte dibe kadar birkaç delik aç, sonra kapat; buhar eşit yükselir. Bedeli derin karıştırırsan katmanın bozulmasıdır.
+kolay-misafir | Tek kazanda ana yemek :: Etli ve sebzeli katmanlı pilavı seç; et ve pirinç aynı kapta biter, yanına yalnızca salata koyarsın. Bedeli ocağın başında zamanlamayı tutturmaktır.
 `);
 
 SORU(String.raw`
@@ -1193,4 +1220,6 @@ S: Evde yaptığım sarımsak sosunu buzdolabında kaç gün tutabilirim?
 C: İçinde çiğ sarımsak ve yağ varsa 4 °C ve altında en çok 4 gün tut; daha uzun saklayacaksan dondur. Limon suyu eklemiş olman, ölçüsü sınanmış bir asitlendirme yerine geçmez.
 S: Kreplerim tavada yırtılıyor, neden?
 C: Çoğunlukla erken çevirirsin ya da tava yeterince ısınmamıştır. Kenarlar kuruyup tavadan ayrılana kadar bekle, tavayı hafifçe yağla ve hamuru pişirmeden önce dinlendir.
+S: Plovda pirinç diri kaldı ama su bitti, ne yapayım?
+C: Karıştırma. Delikler açıp dibe az miktarda sıcak su gezdir, kapağı sıkıca kapat ve en kısık ateşte biraz daha buharda tut.
 `);
