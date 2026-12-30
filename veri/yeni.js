@@ -105,6 +105,25 @@ Sonucu en çok yük belirler. Parçalar tek sıra ve aralıklı durmalı, küç�
 * Uçan dilimi sabitle :: Hafif ekmek ya da peynir dilimini kürdanla tuttur. Bedeli servisten önce kürdanı çıkarmayı unutmamaktır.
 ! Tarifteki süreyi başlangıç say. Her cihazın gücü ve haznesi farklıdır; ilk denemede erken bak ve kendi süreni not et. Patateste koyu kahveyi değil altın sarısını hedefle, fazla kızarma akrilamidi artırır.
 ? Aynı miktar patatesi bir kez tek partide yığarak, bir kez iki partide tek sıra pişir. Renk, çıtırlık ve toplam süreyi karşılaştır.
+# tuz-kabugu | Tuz kabuğunda pişirme | tuz kabuğu, tuz kabuğunda, tuzda balık, salt crust | 3 | firin:rosto | salt crust baked whole fish technique | 2026-12-30
+> Bütün balığı ya da başka bir parçayı nemli tuzdan bir kabuğun içine kapatıp fırında pişirmektir.
+İri tuz, yumurta akı ya da suyla karıştırılır ve yiyeceğin her yanını örter. Fırında kabuk sertleşir, nemi içeride tutar ve ısıyı yiyeceğe yumuşak biçimde iletir.
+Balığın içi temizlenir, derisi üstünde bırakılır. Karın boşluğuna limon ve ot koyabilirsin ama tuz kaçırma. Kabuk masada kırılır, deri sıyrılır ve et kılçıktan alınır.
+~ Deri, tuzla et arasında bir perde kurar; kabuk da buharın kaçmasını yavaşlatır. Bu yüzden et nemli kalır ve doğru yapılırsa aşırı tuzlanmaz.
+= Tuz miktarı :: 1 kg bütün balık için yaklaşık 1,5 kg iri tuz
+= Fırın :: 200 °C iyi bir başlangıçtır
+= Süre :: 1 kg'a kadar balıkta yaklaşık 20-30 dakika; kararı termometre verir
+= Güvenli iç sıcaklık :: balığın en kalın yerinde 63 °C (resmi öneri)
+= Dinlenme :: kabuğu kırmadan önce yaklaşık 5 dakika
++ Karışım avucunda sıkınca dağılmadan şekil tutuyor.
++ Et mat görünüyor ve çatalla kolayca ayrılıyor.
+- Deriyi yırtmak ya da karın açıklığına tuz kaçırmak :: et tuzlanır. Açıklığı kapat, servis ederken kırıntıları fırçayla temizle.
+- Yalnızca süreye güvenmek :: kabuğun altını göremezsin. Termometreyi kabuktan en kalın yere batır.
+- Kabuğu ince ya da delikli bırakmak :: buhar kaçar, pişme eşitsiz olur. Boşlukları elinle kapat.
+* Akın yerine su :: Yumurta harcamak istemiyorsan tuzu az suyla nemlendir. Bedeli kabuğun daha kolay dağılabilmesidir.
+* Kırma çizgisi aç :: Fırından önce kabuğa balığın çevresi boyunca sığ bir çizgi çek; kapak daha düzgün kalkar. Bedeli fazla derin çizersen buharın kaçmasıdır.
+! Bazı tarifler balığı 57 °C civarında çıkarır; doku daha sulu olur ama bu resmi güvenli sınırın altındadır. Hassas kişilere pişiriyorsan 63 °C'den şaşma.
+? Eş iki küçük balıktan birini tuz kabuğunda, birini açık tepside aynı iç sıcaklığa kadar pişir. Nemi ve tuzu yan yana tat.
 `);
 
 V('hamur', String.raw`
@@ -1160,6 +1179,8 @@ kolay-saklama | Limon suyunu küp küp dondur :: Artan suyu buz kalıbında dond
 vinaigrette | Narenciye suyunu sosa kat :: Suprême sonrası zarlardan sıktığın suyu sirkenin bir kısmının yerine kullan. Bedeli ekşiliğin daha yumuşak kalmasıdır; tadıp ayarla.
 seker-asamalari | Rakımda soğuk su testine güven :: Damlanın suda aldığı kıvam her yükseklikte aynı şeyi söyler. Bedeli sık sık yoklaman ve o sırada tencereyi ateşten çekmendir.
 kizartma | Rakımda önce bir parça dene :: Yağı biraz düşük tut, tek parça kızartıp ortasını kes, süreyi ona göre ayarla. Bedeli bir parça ve birkaç dakikadır.
+mayonez | Artan sarıyı sosa çevir :: Tuz kabuğu ya da mereng için akı ayırınca kalan sarıyı aynı gün mayoneze kat. Bedeli çiğ yumurtalı sosun bekletmeye gelmemesidir.
+izgara-balik | Izgara yoksa tuza göm :: Derisi yapışır ya da dağılır diye çekiniyorsan bütün balığı tuz kabuğunda fırınla. Bedeli ızgaranın is kokusu ve çıtır derisinin olmamasıdır.
 `);
 
 SORU(String.raw`
@@ -1267,4 +1288,6 @@ S: Limon rendem neden acı oldu?
 C: Büyük olasılıkla renkli kabuğun altındaki beyaz katmana indin. Hafif bastır, renk gidince meyveyi çevir.
 S: Yaylada kekim neden ortadan çöküyor?
 C: Düşük basınçta gaz hızlı genleşir ve yapı tutmadan söner. Kabartıcıyı ve şekeri biraz azalt, sıvıyı ve fırın sıcaklığını biraz artır.
+S: Tuz kabuğunda pişen balık neden aşırı tuzlu oldu?
+C: Büyük olasılıkla deri yırtıktı, karın boşluğuna tuz girdi ya da kırarken ete tuz döküldü. Açıklığı kapat, kabuğu kapak gibi kaldır ve kırıntıları fırçayla al.
 `);
