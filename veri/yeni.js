@@ -188,6 +188,27 @@ Ev fırını odun fırınının sıcaklığına ulaşmaz. Pizza daha uzun pişer
 * Taş yoksa ters tepsi :: Tepsiyi ters çevirip fırınla birlikte iyice ısıt, pizzayı üstüne kaydır. Bedeli, taban taştaki kadar çabuk renk almaz.
 ! Hamuru saate göre değil eline göre kullan: geri çekiliyorsa üstünü örtüp biraz daha dinlendir.
 ? Aynı hamurdan iki top yap. Birini elle, birini merdaneyle aç, aynı koşulda pişir ve kenarları kesip gözenekleri karşılaştır.
+
+# krep-hamuru | Krep hamuru | krep hamuru, krepler, crêpe, akıtma hamuru | 2 | oran:Un 2;Sıvı 3 | crepe batter technique resting | 2026-12-30
+> Krep hamuru un, yumurta, süt ve az yağla yapılan, tavaya ince bir tabaka hâlinde yayılan akışkan hamurdur.
+Ekmek hamurunun tersine burada güçlü gluten istemezsin. Un sıvıyla birleşecek kadar karıştırılır, pürüz kalmayınca bırakılır. Fazlası lastik gibi bir krep verir.
+Kalınlığı iki şey belirler: hamurun akışkanlığı ve tavayı çevirme hızın. Hamuru dök, tavayı hemen eğip döndür ve tabanı ince bir katla kapla. Orta ateşle başla, rengine göre ayarla. İlk krep çoğunlukla ayar krebidir.
+~ Dinlenen hamurda un sıvıyı emer ve gluten gevşer. Krep daha yumuşak olur, hamurun kıvamı da her kepçede daha tutarlı kalır.
+= Un ve sıvı :: hacimce 1 ölçü una yaklaşık 1,5 ölçü süt ya da süt ve su
+= Yumurta :: 1 su bardağı una 2-3 yumurta
+= Dinlendirme :: buzdolabında en az 30 dakika
+= Çiğ hamuru bekletme :: buzdolabında en çok 24 saat tut
+= İkinci yüz :: 15-30 saniye
+= Pişmiş krep :: buzdolabında en çok 3 gün
++ Üst yüz matlaştı, kenarlar kurudu ve alt yüz altın benekli: çevirme zamanı.
++ Hamur kaşığın sırtını ince bir perde gibi kaplıyor, krema gibi ağır akmıyor.
+- Hamuru uzun uzun çırpmak :: gluten gelişir, krep sertleşir. Un kaybolunca dur.
+- Soğuk tavaya dökmek :: hamur yapışır ve soluk kalır. Yağ değince hafif cızırdayana kadar bekle.
+- Erken çevirmek :: ıslak orta yırtılır. Kenarlar kuruyup tavadan ayrılmadan dokunma.
+* El blenderıyla karıştır :: Sıvıları ve unu kısa süre blenderdan geçir, topak süzmekle uğraşma. Bedeli köpüktür, dinlendirince söner.
+* Akşamdan hazırla :: Hamuru gece kapalı kapta dolaba koy, sabah dibini karıştırıp dök. Bedeli dolapta yer ve önceden düşünmektir.
+! Her seferinde aynı kepçeyi kullan ve ilk krepten sonra hamuru ayarla: kalın yayılıyorsa bir kaşık süt ekle.
+? Hamurun yarısını hemen, yarısını bir gece dinlendirip pişir. Yumuşaklığı ve rengi yan yana karşılaştır.
 `);
 
 V('mutfak', String.raw`
@@ -1069,6 +1090,8 @@ kizartma | Patatesi önce suda beklet :: Kestiğin çiğ patatesi suda beklet, s
 kolay-temizlik | Sepeti kazıma, ıslat :: Yapışmaz fritöz sepetinde yanmış artığı sıcak sabunlu suda bekleterek çöz; metal alet kullanma. Bedeli beklemektir.
 mayonez | Kesileni patatesle topla :: Sarımsaklı sos ayrıldıysa robotta küçük bir haşlanmış patatesi döndür ve kesik sosu azar azar yedir. Bedeli daha ağır bir doku ve daha kısa ömürdür.
 kolay-saklama | Sarımsaklı yağı porsiyonla dondur :: Taze sarımsaklı yağ karışımını 4 günde bitiremeyeceksen küçük porsiyonlarda dondur. Bedeli dondurucuda yer ve etiketlemektir.
+gluten | Yumuşak istiyorsan dinlendir :: Akışkan hamuru topaklar kaybolunca bırak ve dolapta beklet; gluten gevşer, ürün yumuşar. Bedeli beklemektir.
+kolay-saklama | Krebi aralarına kâğıt koyup dondur :: Soğuyan krepleri pişirme kâğıdıyla ayırıp paketle ve dondur, gerektiği kadar al. Bedeli dondurucuda yer ve çözdürürken yırtılma riskidir.
 `);
 
 SORU(String.raw`
@@ -1168,4 +1191,6 @@ S: Sıcak hava fritözünden beyaz duman çıkıyor, ne yapayım?
 C: Çoğunlukla alta damlayan fazla yağdandır. Alt haznedeki yağı partiler arasında sil; yağlı yiyecekte hazneye biraz su ya da bir dilim ekmek koymak da dumanı azaltır.
 S: Evde yaptığım sarımsak sosunu buzdolabında kaç gün tutabilirim?
 C: İçinde çiğ sarımsak ve yağ varsa 4 °C ve altında en çok 4 gün tut; daha uzun saklayacaksan dondur. Limon suyu eklemiş olman, ölçüsü sınanmış bir asitlendirme yerine geçmez.
+S: Kreplerim tavada yırtılıyor, neden?
+C: Çoğunlukla erken çevirirsin ya da tava yeterince ısınmamıştır. Kenarlar kuruyup tavadan ayrılana kadar bekle, tavayı hafifçe yağla ve hamuru pişirmeden önce dinlendir.
 `);
