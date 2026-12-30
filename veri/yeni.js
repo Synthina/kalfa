@@ -547,6 +547,26 @@ Yemekte ucu en kalın yere sok; kemiğe, yağa ve kıkırdağa değdirme. İnce 
 * Sapmayı üstüne yaz :: Ayarlanmayan cihazın farkını bir etikete yazıp kılıfına yapıştır. Bedeli her okumada toplama çıkarma yapmak ve farkı arada yeniden sınamaktır.
 ! Termometre yere düştüyse ya da okuma sana tuhaf geliyorsa yemeği suçlamadan önce buz testini yap.
 ? Aynı tavuk butunu önce kemiğin dibinden, sonra en kalın etten ölç. Sayıların farkını not et.
+
+# rakim | Yüksek rakımda pişirme | yüksek rakım, rakım ayarı, yüksek irtifa | 2 | cubuk:Deniz seviyesi 100;1500 m 95 | high altitude cooking baking adjustments | 2026-12-30
+> Rakım yükseldikçe hava basıncı düşer; su daha düşük sıcaklıkta kaynar, daha hızlı buharlaşır ve hamurdaki gaz daha çok genleşir.
+Ayar gereği kabaca 900-1000 metreden sonra başlar. Suda pişen her şey uzar: haşlama, makarna, yumurta, ağır ateşte et. Fırındaki sıcaklık ise rakımdan etkilenmez, bu yüzden fırında kavrulan et için deniz seviyesi bilgisi geçerlidir.
+Kek ve ekmek başka davranır. Gaz hızlı genleşir; hamur erken kabarıp yapısı tutmadan çökebilir. Çare kabartıcıyı ve şekeri biraz kısmak, sıvıyı artırmak ve fırını biraz yükseltmektir. Mayalı hamuru saate göre değil hacmine göre izle.
+Konserve yapıyorsan deniz seviyesi süresi ve basıncı yetmez; rakımına göre hazırlanmış resmi bir konserve tablosu kullan.
+~ Basınç düşünce su molekülleri sıvıdan daha kolay ayrılır. Kaynama erken başlar ama su daha soğuktur; fokurdaması seni aldatmasın. Düdüklü tencere basıncı yükselterek bu kaybı geri alır.
+= Suyun kaynaması, yaklaşık 1500 m :: 95 °C
+= Kek fırını, 900-1000 m üstü :: deniz seviyesinden yaklaşık 8-14 °C yüksek
+= Kızartma yağı :: her 300 m için yaklaşık 1,5-2 °C düşük
+= Ağır ateşte et, 1500 m :: süre yaklaşık dörtte bir kadar uzayabilir
++ Kekin ortası çökmeden pişiyor, kürdan temiz çıkıyor.
++ Şurup, soğuk suya damlatınca istediğin kıvamı veriyor.
+- Şurubu deniz seviyesi derecesine kadar kaynatmak :: fazla koyulaşır. Kendi suyunun kaynama noktasını ölç, 100 °C'den farkını tarifteki dereceden düş.
+- Mayalı hamuru tarifteki süre kadar bekletmek :: fazla mayalanır. İki katına çıkınca ilerle.
+- Kızartmayı aynı yağ sıcaklığında yapmak :: içi pişmeden dışı fazla kızarır. Yağı biraz düşür, süreyi uzat.
+* Ağır yemeği düdüklüde pişir :: Et ve bakliyatta uzayan süreyi büyük ölçüde geri alırsın. Bedeli kapağı açmadan yoklayamamandır.
+* Kek ayarını kalıbın yanına yaz :: Her denemede tek şeyi değiştir ve sonucu not et. Bedeli ilk birkaç kekin deneme olmasıdır.
+! Rakımını bir kez öğren ve suyunun kaç derecede kaynadığını ölç. Sonraki bütün ayarların dayanağı bu iki sayıdır.
+? Bir tencere suyu fokur fokur kaynat ve termometreyle ölç. 100 °C ile arasındaki farkı mutfak defterine yaz.
 `);
 
 V('sos', String.raw`
@@ -1138,6 +1158,8 @@ dinlendirmeli-pilav | Buhar deliği aç :: Sıvı yüzeyden çekilince kaşık s
 kolay-misafir | Tek kazanda ana yemek :: Etli ve sebzeli katmanlı pilavı seç; et ve pirinç aynı kapta biter, yanına yalnızca salata koyarsın. Bedeli ocağın başında zamanlamayı tutturmaktır.
 kolay-saklama | Limon suyunu küp küp dondur :: Artan suyu buz kalıbında dondur, gerektikçe küp al. Bedeli taze sıkılmış kokunun bir kısmını yitirmesidir.
 vinaigrette | Narenciye suyunu sosa kat :: Suprême sonrası zarlardan sıktığın suyu sirkenin bir kısmının yerine kullan. Bedeli ekşiliğin daha yumuşak kalmasıdır; tadıp ayarla.
+seker-asamalari | Rakımda soğuk su testine güven :: Damlanın suda aldığı kıvam her yükseklikte aynı şeyi söyler. Bedeli sık sık yoklaman ve o sırada tencereyi ateşten çekmendir.
+kizartma | Rakımda önce bir parça dene :: Yağı biraz düşük tut, tek parça kızartıp ortasını kes, süreyi ona göre ayarla. Bedeli bir parça ve birkaç dakikadır.
 `);
 
 SORU(String.raw`
@@ -1243,4 +1265,6 @@ S: Plovda pirinç diri kaldı ama su bitti, ne yapayım?
 C: Karıştırma. Delikler açıp dibe az miktarda sıcak su gezdir, kapağı sıkıca kapat ve en kısık ateşte biraz daha buharda tut.
 S: Limon rendem neden acı oldu?
 C: Büyük olasılıkla renkli kabuğun altındaki beyaz katmana indin. Hafif bastır, renk gidince meyveyi çevir.
+S: Yaylada kekim neden ortadan çöküyor?
+C: Düşük basınçta gaz hızlı genleşir ve yapı tutmadan söner. Kabartıcıyı ve şekeri biraz azalt, sıvıyı ve fırın sıcaklığını biraz artır.
 `);
