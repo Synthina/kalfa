@@ -435,6 +435,23 @@ Sapın lifli dış katını soyunca altındaki yumuşak öz yenir. Ortadaki tüy
 * Körpe enginar seç :: Küçüklerde tüy ayıklama işi çoğunlukla kalkar. Bedeli tane başına az et çıkmasıdır.
 ! Eldiven tak: enginar ellerini karartır ve tırnak diplerinden zor çıkar.
 ? İki çanak ayıkla; birini havada, birini limonlu suda beklet ve bir süre sonra renklerini karşılaştır.
+
+# narenciye | Narenciye: rende, su ve dilim çıkarma | narenciye, suprême, suprem, narenciye dilimleme, limon kabuğu rendesi | 2 | olcek:1-3 | how to supreme citrus segment zest | 2026-12-30
+> Narenciyeden üç ayrı malzeme çıkar: kokulu renkli kabuk, ekşi su ve zarından ayrılmış temiz dilim (suprême).
+Kabuğun renkli dış katmanı kokuyu taşır, altındaki beyaz katman acıdır. Rende alırken rengi al, beyaz görününce meyveyi çevir. Kabuğu soyulmuş meyveden rende alamazsın; bu yüzden sıra önce rende, sonra kesim, en son sıkmadır.
+Suprême için iki ucu kesip meyveyi düz oturt. Kabuğu ve beyaz katmanı meyvenin kavisini izleyerek şeritler hâlinde indir. Sonra meyveyi bir kâsenin üstünde tutup her dilimin iki yanından, zara yapışık biçimde merkeze doğru kes. Portakal ve greyfurt öğrenmek için limon ve mandalinadan daha rahattır.
+~ Dilimleri birbirinden ayıran zar ağızda lifli kalır. Bıçağı zarın iki yanından indirdiğinde yalnızca sulu etli kısım çıkar.
+= Bir orta limonun rendesi :: yaklaşık 1 yemek kaşığına kadar
+= Bir orta limonun suyu :: yaklaşık 2-3 yemek kaşığı, meyveye göre değişir
++ Soyulmuş meyvede beyaz leke kalmamış, etli kısım da kalın kalın gitmemiş.
++ Dilimler bütün çıkıyor, elinde yalnızca ince zarlardan bir yelpaze kalıyor.
+- Beyaz katmana kadar rendelemek :: rende acılaşır. Aynı yerden bir kez geç, meyveyi çevir.
+- Kör bıçakla kesmek :: dilim ezilir, suyu akar. İnce ve keskin bir bıçak kullan.
+- Önce sıkıp sonra rende istemek :: ezilmiş meyve rendeye direnç göstermez. Rendeyi en başta al.
+* Sıkmadan önce yuvarla :: Oda sıcaklığındaki limonu tezgâhta hafifçe bastırarak yuvarla; zarlar ezilir, su daha kolay çıkar. Bu meyveyi suprême için yumuşatır, dilimleyeceğin meyveye yapma.
+* Zarı boşa atma :: Kesim bitince kalan zar yelpazesini kâsenin üstünde sık; suyu sosa gider.
+! Rendeyi kullanacağın anda al; kokusu en güçlü hâlindedir.
+? Bir portakalı dilim dilim elle ayır, birini suprême çıkar; ikisini yan yana tadıp zarın dokuya etkisine bak.
 `);
 
 V('temel', String.raw`
@@ -1119,6 +1136,8 @@ gluten | Yumuşak istiyorsan dinlendir :: Akışkan hamuru topaklar kaybolunca b
 kolay-saklama | Krebi aralarına kâğıt koyup dondur :: Soğuyan krepleri pişirme kâğıdıyla ayırıp paketle ve dondur, gerektiği kadar al. Bedeli dondurucuda yer ve çözdürürken yırtılma riskidir.
 dinlendirmeli-pilav | Buhar deliği aç :: Sıvı yüzeyden çekilince kaşık sapıyla pirinçte dibe kadar birkaç delik aç, sonra kapat; buhar eşit yükselir. Bedeli derin karıştırırsan katmanın bozulmasıdır.
 kolay-misafir | Tek kazanda ana yemek :: Etli ve sebzeli katmanlı pilavı seç; et ve pirinç aynı kapta biter, yanına yalnızca salata koyarsın. Bedeli ocağın başında zamanlamayı tutturmaktır.
+kolay-saklama | Limon suyunu küp küp dondur :: Artan suyu buz kalıbında dondur, gerektikçe küp al. Bedeli taze sıkılmış kokunun bir kısmını yitirmesidir.
+vinaigrette | Narenciye suyunu sosa kat :: Suprême sonrası zarlardan sıktığın suyu sirkenin bir kısmının yerine kullan. Bedeli ekşiliğin daha yumuşak kalmasıdır; tadıp ayarla.
 `);
 
 SORU(String.raw`
@@ -1222,4 +1241,6 @@ S: Kreplerim tavada yırtılıyor, neden?
 C: Çoğunlukla erken çevirirsin ya da tava yeterince ısınmamıştır. Kenarlar kuruyup tavadan ayrılana kadar bekle, tavayı hafifçe yağla ve hamuru pişirmeden önce dinlendir.
 S: Plovda pirinç diri kaldı ama su bitti, ne yapayım?
 C: Karıştırma. Delikler açıp dibe az miktarda sıcak su gezdir, kapağı sıkıca kapat ve en kısık ateşte biraz daha buharda tut.
+S: Limon rendem neden acı oldu?
+C: Büyük olasılıkla renkli kabuğun altındaki beyaz katmana indin. Hafif bastır, renk gidince meyveyi çevir.
 `);
