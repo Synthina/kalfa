@@ -1032,6 +1032,24 @@ Toz ya da kristal hali az suyla eritilip pişirilir. Hazır pişirilmiş çubukl
 * Saklama kabına nem çekici koy :: Silika jel paketi parçaları kuru tutar. Bedeli paketi yiyecekten ayrı tutmayı gözetmektir.
 ! Parçaları birleştirirken iki yüzü de ısıtıp yapıştır; soğuk yüze sürülen sıcak şeker zayıf tutar.
 ? Pişirdiğin izomalttan silikon mata iki küçük disk dök. Birini kapalı kapta, birini açıkta beklet; ertesi gün parlaklığını ve yapışkanlığını karşılaştır.
+
+# yag-yikama | Yağ yıkama (fat washing) | yağ yıkama, fat washing, fat-washing | 2 | oran:İçki 10;Yağ 1 | fat washing spirits technique bacon butter bourbon | 2026-12-31
+> Yağ yıkama, erimiş yağın aromasını içkiye geçirip yağı soğukta katılaştırarak geri alma tekniğidir.
+Yağ ile içki bir kapta buluşur, ara sıra çalkalanır, sonra soğutulur. Yağ üstte sert bir tabaka olur; altındaki içki süzülür. Elinde yağın tadını ve dolgunluğunu taşıyan ama yağlı olmayan bir sıvı kalır.
+Tereyağı, pastırma yağı gibi soğukta donan yağlar en kolay ayrılanlardır. Güçlü kokulu yağdan daha az, yumuşak tatlı yağdan biraz daha fazla gerekir. İlk denemede az yağla başla; artırmak, fazlasını geri almaktan kolaydır.
+~ Alkol, aroma bileşiklerinin bir kısmını yağdan çözüp alır. Soğuyan yağ katılaştığı için sıvıdan bütün olarak ayrılır; kalan küçük parçacıkları da ince süzgeç tutar.
+= Başlangıç oranı :: yaklaşık 1 ölçü yağ, 10 ölçü içki
+= Demlenme :: oda sıcaklığında birkaç saatten bir geceye kadar
+= Saklama (et ve süt yağıyla) :: buzdolabında, yaklaşık 2 hafta içinde tüket
++ Yağ üstte tek parça, sert bir kapak oluşturdu; süzülen içkide yüzen damla yok.
++ Yudumda yağın kokusu belli, ağızda yağlı bir film kalmıyor.
+- Kızgın yağı içkiye dökmek :: sıçrar ve tutuşma riski doğar. Yağı ocaktan al, akışkan ama ılık olana kadar beklet.
+- Katılaşmadan süzmek :: yağ içkiye karışır. Yüzey sertleşene kadar soğukta tut.
+- Konuğa söylemeden sunmak :: süt, yemiş ya da et yağının izi içkide kalabilir. Alerjiyi ve beslenme kısıtını önceden sor.
+* Kapağı delip dök :: Donmuş yağ tabakasında küçük bir delik aç, içkiyi oradan filtreye aktar; yağ kapta kalır. Bedeli kırılan parçaları ayrıca süzmen gerekebilmesidir.
+* Kahve filtresini önce ıslat :: Filtreyi az suyla ıslatıp süz; kâğıda daha az içki gider. Bedeli süzmenin yine de yavaş olmasıdır.
+! Geri aldığın yağı atma; içki kokusu taşır. Uygun düştüğü bir sosta ya da hamur işinde kullan.
+? Aynı içkiden iki küçük kavanoz hazırla; birine kahverengi tereyağı, birine hindistancevizi yağı koy. Süzdükten sonra sade içkiyle yan yana tat.
 `);
 
 V('kolay', String.raw`
@@ -1222,6 +1240,8 @@ puree-coulis | Püreyi kahverengi yağla bitir :: Sebze püresine sade tereyağ�
 makarna-baglama | Üç malzemelik sos :: Kahverengi tereyağını biraz makarna suyuyla çalkala, adaçayı ya da rendelenmiş peynir ekle. Bedeli sosun bekleyince ayrılmasıdır.
 bakliyat | Haşlamayı mayaya ayır :: Soya haşlarken bir bölümünü diri hâlde süzüp kurut ve tempeh için kullan. Bedeli kabuk ayıklama ve kurutma zahmetidir.
 koji-garum | Kuluçka kutusunu ortak kullan :: Koji için kurduğun ılık kutu tempehe de yarar; yalnızca ısıyı yeniden ayarla. Bedeli iki küfü aynı anda değil, sırayla ve temizlik yaparak çalıştırmandır.
+beurre-noisette | Fazlasıyla içki yıka :: Kahverengi tereyağından bir miktar ayırıp içkiyle yağ yıkama yap; aynı pişirme iki işe yarar. Bedeli süzme için soğukta beklemektir.
+yag | Kavurmadan kalan yağı değerlendir :: Temiz süzülmüş pastırma ya da ördek yağını içkiye aroma vermek için kullan. Bedeli içkinin raf ömrünün kısalmasıdır.
 `);
 
 SORU(String.raw`
@@ -1335,4 +1355,6 @@ S: Kahverengi tereyağıyla yaptığım kurabiye neden kuru oldu?
 C: Tereyağının suyu piştiği için hamurda sıvı eksildi. 115 g tereyağı başına yaklaşık 1 yemek kaşığı su ya da süt geri ekle.
 S: Tempehin üstünde siyah benekler çıktı, atmalı mıyım?
 C: Hava deliklerine yakın gri-siyah benekler küfün sporlarıdır ve olağandır. Yapışkanlık, ekşimiş koku ya da pembe, yeşil, turuncu küf varsa at.
+S: Yağ yıkadığım içki neden hâlâ yağlı?
+C: Yağ tam katılaşmadan süzmüş ya da kaba süzgeç kullanmış olabilirsin. Yeniden soğut, sertleşen yağı al ve kahve filtresinden geçir.
 `);
