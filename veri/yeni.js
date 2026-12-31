@@ -1127,6 +1127,25 @@ Buzdolabı ekmek için kötü yerdir, çünkü bayatlamayı hızlandırır. Tek 
 * Donmuş dilimi doğrudan kızart :: Dilimleri çözdürmeden ekmek kızartıcıya at. Bedeli yumuşak dilim yerine kızarmış dilim almandır.
 ! Ekmeği alır almaz ya da soğur soğumaz böl: bugün yiyeceğini tezgâha, kalanını tazeyken dondurucuya. Dondurucu bayat ekmeği tazelemez, yalnızca koyduğun hâlini korur.
 ? Aynı somundan üç dilim al: birini sarılı olarak tezgâhta, birini dolapta, birini dondurucuda tut. Ertesi gün donanı çözdürüp üçünü parmağınla bastır ve tat.
+
+# yumurta-saklama | Artan yumurta akı ve sarısını dondurmak | yumurta saklama, yumurta dondurma, artan yumurta akı, artan yumurta sarısı | 1 | cubuk:Bir sarı (yemek kaşığı) 1;Bir ak (yemek kaşığı) 2;Bir bütün yumurta (yemek kaşığı) 3 | how to freeze egg whites and egg yolks | 2026-12-31
+> Tariften artan akı, sarıyı ya da çırpılmış yumurtayı kabuksuz olarak dondurup sonra ölçerek kullanma yöntemidir.
+Yumurta kabuğunda dondurulmaz. Akı ve sarıyı ayırıp ayrı kaplara al; akı yalnızca hafifçe karıştır, köpürtme, hiçbir şey ekleme. Sarıya ise dondurmadan önce tuz ya da şeker kat: tuzlusunu sos ve makarna hamuruna, şekerlisini tatlıya ayır.
+Kabın üstüne içeriği, adedi, tarihi ve tuzlu mu şekerli mi olduğunu yaz. Çözdürmeyi buzdolabında yap. Sıkı kapalı kabı soğuk akan suyun altında da çözdürebilirsin. Çözülen yumurtayı bekletmeden, tam pişecek bir yemekte kullan.
+~ Sarı, hiçbir katkı olmadan donarsa çözülünce koyu ve pütürlü kalır. Az miktarda tuz ya da şeker bu pütürlenmeyi önler. Akta böyle bir katkıya gerek yoktur.
+= Sarıya katkı (1 su bardağı, yaklaşık 240 ml) :: yarım çay kaşığı tuz ya da 1,5 yemek kaşığı şeker
+= Ölçüyle karşılık :: 1 yemek kaşığı sarı = 1 sarı, 2 yemek kaşığı ak = 1 ak
+= Bütün yumurta karşılığı :: 3 yemek kaşığı çırpılmış karışım = 1 yumurta
+= Dondurucuda bekleme :: en çok 1 yıl
+= Yumurtalı yemeğin pişme sıcaklığı :: 71 °C
++ Çözülen sarı pürüzsüz akıyor, kaşıkta topak bırakmıyor.
+- Yumurtayı kabuğuyla dondurmak :: kabuksuz dondur.
+- Sert haşlanmış yumurtayı dondurmak :: akı sertleşir ve sulanır. Haşlanmışı buzdolabında tut.
+- Dondurmanın mikrobu öldürdüğünü sanmak :: salmonella donmaya dayanır. Çözülen yumurtayı iyice pişir.
+* Buz kalıbında porsiyonla :: Her göze bir adetlik ölçü koy, donunca küpleri kapaklı kaba al. Bedeli kalıbı ayrıca yıkaman ve aktarmayı unutmamandır.
+* Kabı tarife göre böl :: Sık yaptığın tarifin istediği adedi tek kapta dondur, ölçmeden kullan. Bedeli küçük miktar gerektiğinde bütün kabı çözdürmendir.
+! Ak ve sarıyı ayırır ayırmaz kaplayıp etiketle. Etiketsiz tuzlu sarı bir tatlıyı bozar.
+? Bir sarıyı tuzla, birini katkısız dondur. Buzdolabında çözdürüp ikisini kaşıkla karıştır ve kıvam farkına bak.
 `);
 
 KOLAYLAR(String.raw`
@@ -1242,6 +1261,8 @@ bakliyat | Haşlamayı mayaya ayır :: Soya haşlarken bir bölümünü diri hâ
 koji-garum | Kuluçka kutusunu ortak kullan :: Koji için kurduğun ılık kutu tempehe de yarar; yalnızca ısıyı yeniden ayarla. Bedeli iki küfü aynı anda değil, sırayla ve temizlik yaparak çalıştırmandır.
 beurre-noisette | Fazlasıyla içki yıka :: Kahverengi tereyağından bir miktar ayırıp içkiyle yağ yıkama yap; aynı pişirme iki işe yarar. Bedeli süzme için soğukta beklemektir.
 yag | Kavurmadan kalan yağı değerlendir :: Temiz süzülmüş pastırma ya da ördek yağını içkiye aroma vermek için kullan. Bedeli içkinin raf ömrünün kısalmasıdır.
+mayonez | Artan akı boşa atma :: Mayonezden kalan akı etiketleyip dondur; merenge ya da pane için sonra kullanırsın. Bedeli kullanmadan önce buzdolabında çözdürmeyi planlamandır.
+mereng | Akları adediyle dondur :: Mereng için biriktirdiğin akı 2 yemek kaşığı bir ak hesabıyla ölç. Bedeli çözdürme süresini beklemektir.
 `);
 
 SORU(String.raw`
@@ -1357,4 +1378,6 @@ S: Tempehin üstünde siyah benekler çıktı, atmalı mıyım?
 C: Hava deliklerine yakın gri-siyah benekler küfün sporlarıdır ve olağandır. Yapışkanlık, ekşimiş koku ya da pembe, yeşil, turuncu küf varsa at.
 S: Yağ yıkadığım içki neden hâlâ yağlı?
 C: Yağ tam katılaşmadan süzmüş ya da kaba süzgeç kullanmış olabilirsin. Yeniden soğut, sertleşen yağı al ve kahve filtresinden geçir.
+S: Dondurduğum yumurta sarısı neden macun gibi oldu?
+C: Sarı katkısız donunca koyulaşıp pütürlenir. Bir dahaki sefer dondurmadan önce az tuz ya da şeker karıştır.
 `);
