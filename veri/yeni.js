@@ -471,6 +471,22 @@ Suprême için iki ucu kesip meyveyi düz oturt. Kabuğu ve beyaz katmanı meyve
 * Zarı boşa atma :: Kesim bitince kalan zar yelpazesini kâsenin üstünde sık; suyu sosa gider.
 ! Rendeyi kullanacağın anda al; kokusu en güçlü hâlindedir.
 ? Bir portakalı dilim dilim elle ayır, birini suprême çıkar; ikisini yan yana tadıp zarın dokuya etkisine bak.
+
+# lif-yonu | Lifine karşı dilimleme | lifine karşı, lifine dik, lif yönü, dilimleme yönü | 2 | olcek:0-90 | how to slice meat against the grain | 2026-12-31
+> Pişmiş eti kas liflerinin uzandığı yöne dik keserek her lokmadaki lifleri kısaltmaktır.
+Lifler etin yüzeyinde yan yana giden ince çizgiler olarak görünür. Bıçağı bu çizgilere paralel değil, onları enine kesecek şekilde tut. Flank ve etek gibi iri lifli parçalarda yön sonucu belirgin biçimde değiştirir; bonfile gibi zaten yumuşak parçalarda o kadar önemli değildir.
+Uzun bir etek parçasını önce kısa bölümlere ayır, sonra her bölümü çevirip life dik dilimle. Döşte (brisket) yağsız düz kısım ile yağlı uç kısmın lifleri farklı yöne gider. İkisini ayır ve her birinin yönüne ayrı bak.
+~ Kas lifi demetleri çiğnerken kopmaya direnir. Enine kesim bu demetleri kısa parçalara böler, dişine daha az iş kalır.
+= Bıçağın life açısı :: 90°, yani dik
+= Döş (brisket) dilimi :: yaklaşık bir kurşun kalem kalınlığı
++ Dilimin kesik yüzünde uzun çizgiler yerine kısa lif uçları görüyorsun.
++ Dilim dişle kolay ayrılıyor, ağızda ip gibi uzamıyor.
+- Parçayı hiç çevirmeden baştan sona kesmek :: lif yönü değişebilir. Birkaç dilimde bir kesik yüze bak ve eti döndür.
+- Yumuşak olsun diye yalnızca ince kesmek :: life paralel dilim ince de olsa sakız gibi kalabilir. Önce yönü bul, sonra kalınlığı ayarla.
+* Yönü pişirmeden işaretle :: Kabuk lifleri gizlemeden fotoğrafını çek ya da bir köşeye lif yönünde küçük bir çentik at. Bedeli, çentikten biraz su kaybıdır.
+* Uzun parçayı önce böl :: Liflerin uzun gittiği parçayı kısa bloklara ayır; her bloğu çevirip rahatça dilimle. Bedeli dilimlerin daha kısa çıkmasıdır.
+! Konuk masasında kesilecek eti önce mutfakta incele; yönü bilmeden ilk dilimi atma.
+? Pişmiş bir flank parçasından aynı kalınlıkta iki dilim kes: biri life paralel, biri dik. Gözün kapalı tadıp çiğneme farkını karşılaştır.
 `);
 
 V('temel', String.raw`
@@ -1304,6 +1320,8 @@ maliyet | Katsayıyı kâğıdın başına yaz :: Verimi değiştirirken katsay�
 mise-en-place | Büyük partide tuzun bir kısmını ayır :: Tuzu ve baharatı eksik koy, kalanı küçük bir kapta yanında tut; tadarak eklersin. Bedeli bir kez daha tatmaktır.
 haslama | Dağılmasın istediğine asit kat :: Salatada kullanacağın sebzenin haşlama suyuna az sirke ekle; dilimler şeklini daha iyi korur. Bedeli sürenin uzamasıdır.
 puree-coulis | Limonu püreden sonra ekle :: Sebzeyi önce tam yumuşat ve ez, asidi en son kat; pürüzsüz püreye daha kolay varırsın. Bedeli tadı sonda yeniden ayarlamaktır.
+et-parcalari | İri lifliyi dilimlenecek parça diye al :: Flank ya da etek alırken life dik, ince dilimlemeyi planla; tabakta belirgin biçimde yumuşar. Bedeli bütün porsiyon olarak sunamamaktır.
+rosto | Kesmeden önce ipi ve lifi kontrol et :: İpi aldıktan sonra uç kısımdan lif yönüne bak, parçayı tahtada bıçağa dik gelecek şekilde çevir. Bedeli birkaç saniyedir.
 `);
 
 SORU(String.raw`
@@ -1425,4 +1443,6 @@ S: Tarifi ikiye katladım, pişme süresi de iki katı mı?
 C: Hayır. Süre kabın derinliğine ve parçanın kalınlığına bağlıdır. Aynı derinlikte iki kap kullan ve pişme durumunu erkenden yoklamaya başla.
 S: Domatesli yemekte havuç ve patates neden bir türlü yumuşamıyor?
 C: Domatesin asidi pektinin çözülmesini yavaşlatır. Sebzeyi önce yağda ya da az suda yumuşat, domatesi sonra ekle.
+S: Eti doğru pişirdim ama dilimler neden sakız gibi?
+C: Büyük olasılıkla life paralel kestin. Kesik yüzde uzun çizgiler görüyorsan dilimleri çevir ve onları enine kısa parçalara böl.
 `);
