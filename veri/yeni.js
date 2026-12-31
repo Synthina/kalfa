@@ -935,6 +935,24 @@ Soğuk dolapta yerleşimi pişirme sıcaklığı belirler. En üstte yenmeye haz
 * Alta tepsi koy :: Çiğ eti ve tavuğu derin bir tepside tut; sızıntı tek yerde kalır, temizlik kısalır. Bedeli biraz raf yeridir.
 ! Faturayı imzalamadan önce ölç ve bak. Geri çevirmek kapıda en kolaydır.
 ? Kendi dolabını raf raf yaz ve bu sırayla karşılaştır. Yanlış yerde duran her kabı taşı.
+
+# tarif-olcekleme | Tarif ölçekleme | tarif ölçekleme, tarifi büyütme, tarifi ikiye katlama, çevirme katsayısı | 3 | cubuk:Ana malzeme 100;Maya 75;Baharat 65 | how to scale a recipe professional kitchen conversion factor | 2026-12-31
+> Tarif ölçekleme, bir tarifi daha çok ya da daha az porsiyona, tadını ve yapısını koruyarak çevirmektir.
+Hesabın temeli çevirme katsayısıdır: istediğin verimi tarifin verimine bölersin, her miktarı bu sayıyla çarparsın. Ana malzemeler bu hesaba iyi uyar. Baharat, aroma, tuz, mayalar, kabartıcılar ve kıvam vericiler ise çoğu zaman düz oranla davranmaz.
+Büyüyen yalnızca malzeme değildir. Kap, yiyeceğin derinliği, karıştırıcının kapasitesi ve pişme süresi de değişir. Süreyi katsayıyla çarpma; pişme durumunu erken yoklamaya başla.
+~ Derinlik artarsa ısının merkeze gideceği yol uzar. Aynı derinliği korumak için tek büyük kap yerine birkaç eş kap kullanırsan ilk tarifin davranışına yakın kalırsın.
+= Çevirme katsayısı :: istenen verim ÷ tarifin verimi
+= Büyütürken baharat ve aroma :: hesaplanan miktarın yaklaşık üçte ikisiyle başla, tadarak tamamla
+= Büyütürken maya :: hesaplanan miktarın yaklaşık yüzde 75'iyle başla
++ Büyütülen yemek, küçük tarifle yan yana tadıldığında aynı dengeyi veriyor.
++ Kaptaki yiyeceğin derinliği ilk tarifle hemen hemen aynı.
+- Her şeyi katsayıyla çarpıp geçmek :: baharat baskın çıkabilir, hamur taşabilir. Bunları eksik başlat.
+- Tek büyük kaba doldurmak :: dışı fazla pişerken ortası geride kalır. Eş kaplara böl.
+- Davet günü ilk kez büyütmek :: hatayı düzeltecek zaman kalmaz. Önce deneme partisi yap.
+* Tartıyla çalış :: Tarifi bir kez grama çevir; sonraki her çarpım kolaylaşır ve kepçe ya da bardak farkı kalkar. Bedeli ilk seferde her malzemeyi tartmaktır.
+* İki parti yap :: Tarifi büyütmek yerine aynı tarifi iki kez hazırla; bildiğin kap ve süre değişmez. Bedeli daha uzun çalışma ve daha çok bulaşıktır.
+! Ölçeklediğin tarifi yeni bir tarif say: kullandığın miktarı, kabı ve süreyi yanına yaz.
+? Bildiğin bir sosu dört katına çıkar, baharatın üçte ikisini koy. Küçük partiyle yan yana tadıp eksik kalanı azar azar ekle ve son miktarı not et.
 `);
 
 V('modern', String.raw`
@@ -1263,6 +1281,8 @@ beurre-noisette | Fazlasıyla içki yıka :: Kahverengi tereyağından bir mikta
 yag | Kavurmadan kalan yağı değerlendir :: Temiz süzülmüş pastırma ya da ördek yağını içkiye aroma vermek için kullan. Bedeli içkinin raf ömrünün kısalmasıdır.
 mayonez | Artan akı boşa atma :: Mayonezden kalan akı etiketleyip dondur; merenge ya da pane için sonra kullanırsın. Bedeli kullanmadan önce buzdolabında çözdürmeyi planlamandır.
 mereng | Akları adediyle dondur :: Mereng için biriktirdiğin akı 2 yemek kaşığı bir ak hesabıyla ölç. Bedeli çözdürme süresini beklemektir.
+maliyet | Katsayıyı kâğıdın başına yaz :: Verimi değiştirirken katsayıyı bir kez hesapla ve yeni miktarları ayrı bir sütuna yaz; kafadan çarpma hatası azalır. Bedeli birkaç dakikalık ön hazırlıktır.
+mise-en-place | Büyük partide tuzun bir kısmını ayır :: Tuzu ve baharatı eksik koy, kalanı küçük bir kapta yanında tut; tadarak eklersin. Bedeli bir kez daha tatmaktır.
 `);
 
 SORU(String.raw`
@@ -1380,4 +1400,6 @@ S: Yağ yıkadığım içki neden hâlâ yağlı?
 C: Yağ tam katılaşmadan süzmüş ya da kaba süzgeç kullanmış olabilirsin. Yeniden soğut, sertleşen yağı al ve kahve filtresinden geçir.
 S: Dondurduğum yumurta sarısı neden macun gibi oldu?
 C: Sarı katkısız donunca koyulaşıp pütürlenir. Bir dahaki sefer dondurmadan önce az tuz ya da şeker karıştır.
+S: Tarifi ikiye katladım, pişme süresi de iki katı mı?
+C: Hayır. Süre kabın derinliğine ve parçanın kalınlığına bağlıdır. Aynı derinlikte iki kap kullan ve pişme durumunu erkenden yoklamaya başla.
 `);
