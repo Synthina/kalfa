@@ -586,6 +586,25 @@ Konserve yapıyorsan deniz seviyesi süresi ve basıncı yetmez; rakımına gör
 * Kek ayarını kalıbın yanına yaz :: Her denemede tek şeyi değiştir ve sonucu not et. Bedeli ilk birkaç kekin deneme olmasıdır.
 ! Rakımını bir kez öğren ve suyunun kaç derecede kaynadığını ölç. Sonraki bütün ayarların dayanağı bu iki sayıdır.
 ? Bir tencere suyu fokur fokur kaynat ve termometreyle ölç. 100 °C ile arasındaki farkı mutfak defterine yaz.
+
+# sebze-yumusamasi | Sebze neden yumuşar, neden diri kalır? | sebze dokusu, sebze yumuşaması, hücre duvarı | 2 | tava:hasla | why vegetables soften when cooked pectin | 2026-12-31
+> Sebzenin yumuşaması, hücreleri birbirine yapıştıran pektinin ısıyla çözülmesidir; ortamın asidi, bazı ve mineralleri bunu hızlandırır ya da yavaşlatır.
+Çiğ sebzenin çıtırlığı sağlam hücre duvarlarından ve hücreleri bir arada tutan pektinden gelir. Pişirdikçe pektin parçalanıp suya geçer, hücreler birbirinden ayrılır ve doku gevşer.
+İki yardımcın var: ortam ve sıcaklık. Asit pektini korur, sebze geç yumuşar. Karbonat gibi bazlar parçalanmayı hızlandırır. Tuzun sodyumu yumuşamayı kolaylaştırır, kalsiyum ise pektin zincirlerini birbirine bağlayıp dokuyu tutar.
+Ilık bir ön ısıtma ters yönde çalışır: sebze sonradan kaynasa bile daha diri kalır.
+~ Sebzenin içindeki pektin metilesteraz enzimi ılık ısıda çalışır ve pektini kalsiyumla bağlanmaya hazırlar. Bağlanan pektin sonraki pişirmede daha zor parçalanır.
+= Sertleştiren ön ısıtma :: yaklaşık 60 °C; en uygun sıcaklık sebzeye göre biraz değişir
+= Diri kalsın istiyorsan :: domates, sirke ya da limonu baştan kat
+= Çabuk dağılsın istiyorsan :: asidi sona bırak; püre ve çorbada bir tutam karbonat
++ Bıçağın ucu hafif bir dirençle giriyorsa sebze pişmiş ama dağılmamıştır.
++ Kenarlar yuvarlanıp suyu bulandırmaya başladıysa pektin çözülüyor demektir.
+- Sebzeyi domatesli sosa çiğ atıp yumuşamasını beklemek :: asit yumuşamayı yavaşlatır. Önce sade suda ya da yağda yumuşat, asidi sonra ekle.
+- Karbonatı ölçüsüz katmak :: doku lapaya döner, tat sabunsu olur. Bir tutamla başla.
+- Haşlama suyuna sirkeyi düşünmeden eklemek :: sebze geç pişer ve yeşil renk solar.
+* Patatesi şeklini koruyacaksa sirkeli suda haşla :: Suya az sirke kat; salatalık patates kolay dağılmaz. Bedeli pişmenin uzaması ve hafif ekşiliktir.
+* Çorbada karbonatla süreyi kısalt :: Sert sebzeye bir tutam karbonat kat, daha çabuk ezilir. Bedeli fazlasında bozulan tattır.
+! Asidi ne zaman kattığın bir doku kararıdır. Tadı sonda ayarlayabilirsin ama dağılmış sebzeyi toplayamazsın.
+? Eş büyüklükte havuç dilimlerini üç küçük tencerede pişir: sade su, sirkeli su, bir tutam karbonatlı su. Aynı anda çıkar ve çatalla karşılaştır.
 `);
 
 V('sos', String.raw`
@@ -1283,6 +1302,8 @@ mayonez | Artan akı boşa atma :: Mayonezden kalan akı etiketleyip dondur; mer
 mereng | Akları adediyle dondur :: Mereng için biriktirdiğin akı 2 yemek kaşığı bir ak hesabıyla ölç. Bedeli çözdürme süresini beklemektir.
 maliyet | Katsayıyı kâğıdın başına yaz :: Verimi değiştirirken katsayıyı bir kez hesapla ve yeni miktarları ayrı bir sütuna yaz; kafadan çarpma hatası azalır. Bedeli birkaç dakikalık ön hazırlıktır.
 mise-en-place | Büyük partide tuzun bir kısmını ayır :: Tuzu ve baharatı eksik koy, kalanı küçük bir kapta yanında tut; tadarak eklersin. Bedeli bir kez daha tatmaktır.
+haslama | Dağılmasın istediğine asit kat :: Salatada kullanacağın sebzenin haşlama suyuna az sirke ekle; dilimler şeklini daha iyi korur. Bedeli sürenin uzamasıdır.
+puree-coulis | Limonu püreden sonra ekle :: Sebzeyi önce tam yumuşat ve ez, asidi en son kat; pürüzsüz püreye daha kolay varırsın. Bedeli tadı sonda yeniden ayarlamaktır.
 `);
 
 SORU(String.raw`
@@ -1402,4 +1423,6 @@ S: Dondurduğum yumurta sarısı neden macun gibi oldu?
 C: Sarı katkısız donunca koyulaşıp pütürlenir. Bir dahaki sefer dondurmadan önce az tuz ya da şeker karıştır.
 S: Tarifi ikiye katladım, pişme süresi de iki katı mı?
 C: Hayır. Süre kabın derinliğine ve parçanın kalınlığına bağlıdır. Aynı derinlikte iki kap kullan ve pişme durumunu erkenden yoklamaya başla.
+S: Domatesli yemekte havuç ve patates neden bir türlü yumuşamıyor?
+C: Domatesin asidi pektinin çözülmesini yavaşlatır. Sebzeyi önce yağda ya da az suda yumuşat, domatesi sonra ekle.
 `);
