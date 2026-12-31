@@ -816,6 +816,25 @@ Yöntemi meyvenin olgunluğu belirler. Yeşil zeytin sıkınca sütlü beyaz bir
 * Küçük parti, ayrı kavanoz :: Zeytinleri boy ve renge göre ayır; aynı anda hazır olurlar. Bedeli daha çok kap ve etikettir.
 ! Tuz ve saklama süresi yönteme göre değişir. Tuzu göz kararı azaltma; denenmiş bir tarifin oranına uy ve emin değilsen zeytini buzdolabında tut.
 ? Bir avuç yeşil zeytinin yarısını kır, yarısını çiz. Suyu her gün değiştir, iki günde bir birer tane tat ve hangisinin önce tatlandığını not et.
+
+# tempeh-yapimi | Tempeh yapımı | tempeh yapımı, tempe yapımı, rhizopus | 3 | cubuk:Kuluçka süresi alt (saat) 24;Kuluçka süresi üst (saat) 48 | how to make tempeh at home incubation | 2026-12-31
+> Tempeh, kabuğu ayrılıp pişirilmiş soyanın Rhizopus küfüyle sıkı bir kalıba dönüştürülmesidir.
+Soyayı ıslat, kabuklarını ovarak ayır ve diri kalacak kadar haşla. Taneleri iyice kurut, ılıyınca sirke ve tempeh mayasıyla karıştır. İnce bir tabaka hâlinde, delikli bir poşete ya da kaba yay ve ılık yerde beklet.
+İlk saatlerde gözle görülür bir şey olmaz. Küf uyanınca kendi ısısını üretmeye başlar; o andan sonra işin ısıtmak değil, fazla ısınmayı önlemektir. Pazardan gelmeyen bu kalıp çiğ yenecek bir ürün değildir: her zaman pişir.
+~ Küfün beyaz iplikleri taneleri birbirine bağlar. Küf hava ister, bu yüzden delik açılır. Islak yüzey ve aşırı sıcak istenmeyen bakterilere yarar; kurutmak, sirke katmak ve ısıyı izlemek küfe öncelik kazandırır.
+= Kuluçka sıcaklığı :: yaklaşık 30-31 °C
+= Kuluçka süresi :: çoğunlukla 24-48 saat
+= Tabaka kalınlığı :: en çok yaklaşık 2,5-3 cm
+= Buzdolabında saklama :: yaklaşık 1 hafta
++ Bütün taneler beyaz örtüyle kaplanmış, kalıp dağılmadan tek parça kalkıyor ve mantar ya da yemiş gibi kokuyor.
++ Hava deliklerinin çevresindeki gri-siyah benekler küfün sporlarıdır ve olağandır.
+- Taneleri ıslakken mayalamak :: kalıp bozulabilir. Yüzeyleri dokununca kuru olana dek havluyla kurut.
+- Isıtmayı açık bırakıp gitmek :: küf kendi ısısıyla fazla ısınır. Yarım gün dolayında yokla, gerekirse ısıyı kıs.
+- Yapışkan, ekşimiş ya da pembe, yeşil, turuncu küflü kalıbı kurtarmaya çalışmak :: tadına bakmadan bütününü at.
+* Kabuğu ayrılmış soya al :: Kuru ve kabuksuz soya en zahmetli işi ortadan kaldırır. Bedeli her yerde bulunmamasıdır.
+* Fazlasını dondur :: Taze kalıbı dilimle, sar ve dondurucuya koy. Bedeli dokunun biraz değişebilmesidir.
+! Termometrenin ucunu odanın havasına değil, kalıbın içine bakacak biçimde yerleştir. Seni yanıltan genellikle ortam değil, tanenin kendi ısısıdır.
+? Aynı karışımdan biri ince, biri kalın iki paket yap. Ortalarının ne zaman ısındığını ve hangisinin daha sıkı bağlandığını not et.
 `);
 
 V('usta', String.raw`
@@ -1201,6 +1220,8 @@ mayonez | Artan sarıyı sosa çevir :: Tuz kabuğu ya da mereng için akı ayı
 izgara-balik | Izgara yoksa tuza göm :: Derisi yapışır ya da dağılır diye çekiniyorsan bütün balığı tuz kabuğunda fırınla. Bedeli ızgaranın is kokusu ve çıtır derisinin olmamasıdır.
 puree-coulis | Püreyi kahverengi yağla bitir :: Sebze püresine sade tereyağı yerine beurre noisette kat; ek malzeme olmadan yemiş tadı gelir. Bedeli rengin koyulaşmasıdır.
 makarna-baglama | Üç malzemelik sos :: Kahverengi tereyağını biraz makarna suyuyla çalkala, adaçayı ya da rendelenmiş peynir ekle. Bedeli sosun bekleyince ayrılmasıdır.
+bakliyat | Haşlamayı mayaya ayır :: Soya haşlarken bir bölümünü diri hâlde süzüp kurut ve tempeh için kullan. Bedeli kabuk ayıklama ve kurutma zahmetidir.
+koji-garum | Kuluçka kutusunu ortak kullan :: Koji için kurduğun ılık kutu tempehe de yarar; yalnızca ısıyı yeniden ayarla. Bedeli iki küfü aynı anda değil, sırayla ve temizlik yaparak çalıştırmandır.
 `);
 
 SORU(String.raw`
@@ -1312,4 +1333,6 @@ S: Tuz kabuğunda pişen balık neden aşırı tuzlu oldu?
 C: Büyük olasılıkla deri yırtıktı, karın boşluğuna tuz girdi ya da kırarken ete tuz döküldü. Açıklığı kapat, kabuğu kapak gibi kaldır ve kırıntıları fırçayla al.
 S: Kahverengi tereyağıyla yaptığım kurabiye neden kuru oldu?
 C: Tereyağının suyu piştiği için hamurda sıvı eksildi. 115 g tereyağı başına yaklaşık 1 yemek kaşığı su ya da süt geri ekle.
+S: Tempehin üstünde siyah benekler çıktı, atmalı mıyım?
+C: Hava deliklerine yakın gri-siyah benekler küfün sporlarıdır ve olağandır. Yapışkanlık, ekşimiş koku ya da pembe, yeşil, turuncu küf varsa at.
 `);
