@@ -1262,6 +1262,27 @@ Kabın üstüne içeriği, adedi, tarihi ve tuzlu mu şekerli mi olduğunu yaz. 
 * Kabı tarife göre böl :: Sık yaptığın tarifin istediği adedi tek kapta dondur, ölçmeden kullan. Bedeli küçük miktar gerektiğinde bütün kabı çözdürmendir.
 ! Ak ve sarıyı ayırır ayırmaz kaplayıp etiketle. Etiketsiz tuzlu sarı bir tatlıyı bozar.
 ? Bir sarıyı tuzla, birini katkısız dondur. Buzdolabında çözdürüp ikisini kaşıkla karıştır ve kıvam farkına bak.
+
+# meyve-sebze-saklama | Meyve ve sebze nerede durur: etilen ve soğuk | etilen, soğuk zararı, meyve olgunlaştırma, sebze saklama | 2 | cubuk:Yeşil domates alt sınırı (°C) 13;Olgun domates alt sınırı (°C) 7;Salatalık ve biber alt sınırı (°C) 7;Patates alt sınırı (°C) 3 | which fruits and vegetables not to refrigerate ethylene | 2027-01-01
+> Bir ürünün tezgâhta mı dolapta mı, kimin yanında duracağını iki şey belirler: soğuğa dayanıklılığı ve olgunlaştırıcı bir gaz olan etilene tepkisi.
+Elma, armut, avokado, şeftali ve kayısı bol etilen verir. Muz, domates ve biber de tam olgunlaşınca gaz salar. Havuç, brokoli, lahana, marul, ıspanak, salatalık, kabak ve maydanoz ise bu gazdan zarar görür: sararır, pörsür ya da acılaşır.
+Soğuk her ürünü korumaz. Domates, salatalık, biber, patlıcan ve muz gibi sıcak iklim ürünleri fazla soğukta zarar görür. Patatesi de buzdolabına koyma; tezgâhtan uzakta, karanlık ve serin bir dolapta tut.
+Olgunlaşmayı hasattan sonra sürdüren meyveyi oda sıcaklığında beklet, olunca dolaba al. Yıkamayı yemeden hemen önceye bırak. Kesilmiş ürün ise her zaman dolaba girer.
+~ Etilen meyveye olgunlaşmayı hızlandıran sinyaldir. Kapalı torba gazı içeride tutar: ham meyvede işine yarar, olgun meyvede ömrü kısaltır.
+~ Buzdolabında patatesin nişastası şekere döner. Bu patates kızartılınca ya da fırınlanınca daha çok akrilamid oluşur.
+= Olgun domates :: yaklaşık 7-10 °C altında sulanır ve yumuşar
+= Olgunlaşmamış yeşil domates :: 13 °C altında rengini düzgün almaz
+= Salatalık, biber, patlıcan :: 7 °C altında çukurlanma ve lekelenme riski
+= Patates :: 3 °C dolayında tatlanır
++ Olgunlaşan avokado hafif bastırınca esniyor; artık dolaba alabilirsin.
++ Soğuktan zarar gören salatalıkta çukurlar ve sulu lekeler görünür; belirti çoğu zaman ürün ısınınca ortaya çıkar.
+- Elmayı yeşilliklerle aynı çekmeceye koymak :: etilen yaprakları sarartır. Ayrı çekmece kullan.
+- Ham domatesi dolaba atmak :: olgunlaşması bozulur. Oda sıcaklığında beklet.
+- Patatesi buzdolabında tutmak :: tatlanır ve yüksek ısıda daha çok akrilamid verir. Karanlık, serin dolaba koy.
+* Torbayla olgunlaştır :: Ham avokadoyu olgun bir muzla kâğıt torbaya koyup ağzını katla. Bedeli her gün bakman gerekmesidir; unutursan fazla yumuşar.
+* Çekmeceleri ayır :: Bir çekmeceyi gaz verenlere, ötekini hassas yeşilliklere ayır ve etiketle. Bedeli alıştığın dizilimi değiştirmendir.
+! Alışverişi boşaltırken her ürün için iki soru sor: soğuğa dayanır mı, yanındakine gaz verir mi? Fire büyük ölçüde burada başlar.
+? İki ham domatesten birini tezgâhta, birini buzdolabında beklet. Birkaç gün sonra ikisini oda sıcaklığına getirip renk, koku ve dokusunu karşılaştır.
 `);
 
 KOLAYLAR(String.raw`
@@ -1391,6 +1412,8 @@ mereng | Akları temiz kapta ayır :: Her akı önce küçük bir kâseye al, so
 custard | Kremanın yüzeyine film kapat :: Streç filmi doğrudan kremaya değdir; kabuk oluşmaz, süzmekle uğraşmazsın. Bedeli biraz kremanın filme yapışmasıdır.
 bakliyat | Suyunu tanesiyle koyulaştır :: Bir kepçe pişmiş taneyi soğanlı tabanda ezip tencereye geri kat; un gerekmez. Bedeli bir tava daha yıkamaktır.
 kolay-saklama | Peynirli hamur toplarını çiğ dondur :: Pão de queijo toplarını tepside dondurup torbaya al, çözdürmeden pişir. Bedeli birkaç dakika daha uzun pişirmedir.
+domates-sosu | Yumuşayanı sosa ayır :: Fazla olgunlaşan ama bozulmamış domatesleri ayrı bir kapta topla ve aynı gün sosa çevir. Küflü olanı at. Bedeli o gün ocağa zaman ayırmandır.
+yesillik-saklama | Yeşilliği meyveden uzak koy :: Marul ve maydanozu elma ile armudun olmadığı çekmeceye yerleştir; daha geç sararır. Bedeli çekmeceleri yeniden düzenlemektir.
 `);
 
 SORU(String.raw`
@@ -1520,4 +1543,6 @@ S: Suflem fırından çıkınca indi, yanlış mı yaptım?
 C: Hayır. İçindeki gaz soğudukça her sufle iner. Fırında hiç kabarmadıysa akların çırpımına, katlamaya ve fırın sıcaklığına bak.
 S: Feijoada'nın suyu ince kaldı, ne yapayım?
 C: Bir kepçe fasulyeyi ezip tencereye geri kat ve kapağı açık, dibini karıştırarak tıkırdat. Tuzu koyulaştıktan sonra ayarla.
+S: Domatesi buzdolabına koymalı mıyım?
+C: Hamsa hayır, oda sıcaklığında olgunlaşsın. Olgun ya da kesilmiş domates dolaba girebilir; kesilmemiş olanı yemeden önce oda sıcaklığına getir.
 `);
