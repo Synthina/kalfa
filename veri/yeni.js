@@ -395,6 +395,31 @@ Plovun yanında geniş bir hamur geleneği vardır. Lagman, erişteli ve etli-se
 % Orta :: Su payını ve ateşi ayarlayıp taneleri ayrı bir plov çıkarırsın.
 % İleri :: Pirincin cinsine göre ıslatmayı ve suyu değiştirirsin, mantı ve samsa hamurunu rahat açarsın.
 % Usta :: Büyük kazanda kalabalığa dibi tutmadan, eşit pişmiş plov yaparsın.
+
+# brezilya | Brezilya mutfağı | brezilya mutfağı, feijoada, farofa, moqueca, pão de queijo, polvilho, mandioca, acarajé | 2 | kase:Siyah fasulye#2e2430;Farofa#d9b56a;Pirinç#ece3cc;Portakal#e8891c | brazilian feijoada farofa moqueca technique | 2027-01-01
+> Manyok, fasulye ve pirinci temel alan; yerli, Portekiz ve Afrika etkilerinin bölge bölge farklı karıştığı bir mutfaktır.
+Ulusal yemek sayılan feijoada, siyah fasulyenin tuzlanmış, tütsülenmiş etler ve sosislerle ağır ağır pişmesidir. Yanında pirinç, sote karalahana, portakal dilimleri ve farofa gelir. Farofa, manyok ununun yağda kavrulmuş hâlidir; soğan, pastırma benzeri yağlı et ya da sosisle zenginleştirilir. Fasulyenin rengi de bölgeye göre değişir: güneydoğuda siyah, Bahia çevresinde kahverengi ya da kırmızı fasulye kullanılır.
+Bahia mutfağında Afrika etkisi belirgindir: dendê denen palmiye yağı, hindistancevizi sütü, kurutulmuş karides ve acı biber. Buranın moqueca'sı toprak kapta pişen bir deniz ürünü yahnisidir. Espírito Santo yorumu dendê yerine zeytinyağı ve annatto kullanır. Güneyde şişte köz üstünde pişen churrasco öne çıkar.
+Minas Gerais'in simgesi pão de queijo'dur: manyok nişastası, yumurta, yağ ve peynirle yapılan, mayasız, küçük ekmek topları.
+~ Manyok nişastası gluten içermez. Sıcak sıvıyla haşlanınca nişasta kısmen jelleşir ve hamur toparlanır; fırında buhar topu kabartır, içi sakızımsı kalır.
+= Pão de queijo fırını :: yaklaşık 175-200 °C
+= Kuru fasulyeyi ıslatma :: bir gece, buzdolabında
+= Feijoada'yı tıkırdatma :: yaklaşık 2 saat, taneler yumuşayana kadar
++ Feijoada'nın suyu koyu ve kaşığı kaplayacak kıvamda; fasulye yumuşak, et çatalla ayrılıyor.
++ Pão de queijo kabarmış, dışı hafif altın renkli, içi süngerimsi ve sakızımsı.
+- Tuzlu etleri doğrudan tencereye atmak :: yemek aşırı tuzlu olur. Önce suda beklet, suyu değiştir; tuzu en sonda ayarla.
+- Farofa'yı yüksek ateşte bırakmak :: un bir anda yanar. Orta ateşte karıştır, altın rengini alınca tavadan al.
+- Manyok unu ile nişastasını karıştırmak :: pão de queijo için nişasta (tapyoka unu diye de satılır) gerekir; kök unu aynı sonucu vermez.
+* Fasulyenin bir kısmını ez :: Bir kepçe taneyi soğanlı tabanda ezip tencereye geri kat; uzun süre beklemeden koyulaşır. Bedeli tanelerin bir kısmının kaybolmasıdır.
+* Topları dondur :: Pão de queijo hamurunu yuvarlayıp dondur, çözdürmeden pişir. Bedeli birkaç dakika daha uzun pişirme ve dolapta yer.
+! Feijoada ağır bir yemektir. Yanındaki portakalı ve yeşilliği süs sayma; yağı onlar dengeler.
+? Aynı farofa'yı biri tereyağıyla, biri dendê ya da başka bir yağla kavur. Renk ve koku farkını karşılaştır.
+@ Dilbilgisi :: Soğan ve sarımsakla kurulan taban, tütsülü et, manyok ve fasulye ortak dildir. Bahia'da dendê ve hindistancevizi sütü, güneyde köz ve kaya tuzu öne geçer.
+@ Ana teknikler :: Ağır tıkırdatma, manyok unu kavurma, nişasta hamurunu haşlama, toprak kapta yahni, köz üstünde şişte pişirme, derin kızartma.
+% Temel :: Fasulyeyi dağıtmadan yumuşatır, farofa'yı yakmadan kavurursun.
+% Orta :: Feijoada'da etleri sırasıyla katar, tuzu ve kıvamı dengelersin.
+% İleri :: Moqueca'da balığı dağıtmadan pişirir, pão de queijo hamurunun kıvamını elinle okursun.
+% Usta :: Bölge yorumlarını ayırır, tam bir sofrayı aynı anda servise çıkarırsın.
 `);
 
 V('bicak', String.raw`
@@ -1364,6 +1389,8 @@ deglacer | İçkiyi ateş dışında ekle :: Dibi sert içkiyle çözeceksen tav
 jus | İçkiyi önceden ölç :: Sosa girecek içkiyi pişirmeye başlamadan küçük bir kaba koy; servis telaşında şişeyle ocağa gitmezsin. Bedeli bir kap daha yıkamaktır.
 mereng | Akları temiz kapta ayır :: Her akı önce küçük bir kâseye al, sonra çırpma kabına aktar; bir sarı kaçarsa bütün parti bozulmaz. Bedeli bir kâse daha yıkamaktır.
 custard | Kremanın yüzeyine film kapat :: Streç filmi doğrudan kremaya değdir; kabuk oluşmaz, süzmekle uğraşmazsın. Bedeli biraz kremanın filme yapışmasıdır.
+bakliyat | Suyunu tanesiyle koyulaştır :: Bir kepçe pişmiş taneyi soğanlı tabanda ezip tencereye geri kat; un gerekmez. Bedeli bir tava daha yıkamaktır.
+kolay-saklama | Peynirli hamur toplarını çiğ dondur :: Pão de queijo toplarını tepside dondurup torbaya al, çözdürmeden pişir. Bedeli birkaç dakika daha uzun pişirmedir.
 `);
 
 SORU(String.raw`
@@ -1491,4 +1518,6 @@ S: Flambé yaptım, yemekte alkol kalmadı diyebilir miyim?
 C: Hayır. Alevlendirmeden sonra alkolün yaklaşık yüzde 75'i yemekte kalabilir. Alkolden kaçınan biri için içkisiz pişir.
 S: Suflem fırından çıkınca indi, yanlış mı yaptım?
 C: Hayır. İçindeki gaz soğudukça her sufle iner. Fırında hiç kabarmadıysa akların çırpımına, katlamaya ve fırın sıcaklığına bak.
+S: Feijoada'nın suyu ince kaldı, ne yapayım?
+C: Bir kepçe fasulyeyi ezip tencereye geri kat ve kapağı açık, dibini karıştırarak tıkırdat. Tuzu koyulaştıktan sonra ayarla.
 `);
