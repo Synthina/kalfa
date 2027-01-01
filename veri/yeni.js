@@ -550,6 +550,23 @@ Uzun bir etek parçasını önce kısa bölümlere ayır, sonra her bölümü ç
 * Uzun parçayı önce böl :: Liflerin uzun gittiği parçayı kısa bloklara ayır; her bloğu çevirip rahatça dilimle. Bedeli dilimlerin daha kısa çıkmasıdır.
 ! Konuk masasında kesilecek eti önce mutfakta incele; yönü bilmeden ilk dilimi atma.
 ? Pişmiş bir flank parçasından aynı kalınlıkta iki dilim kes: biri life paralel, biri dik. Gözün kapalı tadıp çiğneme farkını karşılaştır.
+
+# bicak-celigi | Bıçak çeliği ve sertlik | bıçak çeliği, çelik sertliği, Rockwell, karbon çeliği | 2 | cubuk:Alman tipi (HRC) 57;Japon tipi (HRC) 61 | knife steel hardness HRC japanese vs german | 2027-01-01
+> Bıçağın keskinliği ne kadar koruyacağını ve ne kadar hırpalanmaya dayanacağını büyük ölçüde çeliğinin sertliği ve türü belirler.
+Sertlik Rockwell C ölçeğiyle (HRC) yazılır. Alman tipi bıçaklar genellikle daha yumuşak, Japon tipi bıçaklar daha sert çelikten yapılır. Bu bir eğilimdir, kural değildir; alaşımlar geliştikçe aradaki fark daralabiliyor.
+Karbon çeliği ile paslanmaz çelik ayrı bir seçimdir. Karbon çeliği leke tutar ve paslanabilir; zamanla üstünde koyu bir patina oluşur. Paslanmaz çelik korozyona çok daha iyi dayanır ve ihmali daha kolay affeder.
+~ Sert çelik ince ağzını daha uzun süre korur ama daha kırılgandır; zorlanınca bükülmek yerine küçük parçalar koparabilir. Yumuşak çelik daha çabuk körelir, buna karşılık darbeye daha dayanıklıdır.
+= Alman tipi sertlik :: yaklaşık 56-58 HRC
+= Japon tipi sertlik :: yaklaşık 60 HRC ve üstü
+= Japon tipi ağız açısı :: her yüzde yaklaşık 15°
+= Batı tipi ağız açısı :: her yüzde yaklaşık 20°, bazı modeller daha dar
++ Bıçağı işine göre seçiyorsun: ince dilim için sert ve ince ağız, kabuklu ve kemikli iş için dayanıklı ağız.
+- Sert ve ince ağızla kemik ya da sert kabuklu kış kabağı zorlamak :: ağız kırılabilir. Bu işi daha kalın ve dayanıklı bir bıçağa ver.
+- Karbon bıçağı asitli malzemeden sonra ıslak bırakmak :: kararır ve paslanır. Hemen sil ve kurula.
+* Tek bıçak alacaksan bakımına göre seç :: Bıçağı hemen kurulama alışkanlığın yoksa paslanmaz al. Bedeli karbon çeliğinin sevilen keskinliğinden vazgeçebilmendir.
+* İki bıçakla iş böl :: Sert işleri dayanıklı bir bıçağa, ince dilimi sert çelikli bıçağa bırak. İnce ağız daha az yıpranır; bedeli ikinci bir bıçak ve çekmecede yer.
+! Kutudaki HRC sayısı tek başına kalite göstermez. Sapın eline oturmasına, ağzın inceliğine ve bileyebileceğin bir çelik olmasına da bak.
+? Mutfağındaki bıçakların çelik türünü ve HRC değerini üreticiden öğren. Bir hafta aynı işlerde kullanıp hangisinin keskinliği daha uzun koruduğunu not et.
 `);
 
 V('temel', String.raw`
@@ -1433,6 +1450,8 @@ domates-sosu | Yumuşayanı sosa ayır :: Fazla olgunlaşan ama bozulmamış dom
 yesillik-saklama | Yeşilliği meyveden uzak koy :: Marul ve maydanozu elma ile armudun olmadığı çekmeceye yerleştir; daha geç sararır. Bedeli çekmeceleri yeniden düzenlemektir.
 mal-kabul | Mor vakum etini hemen geri çevirme :: Vakum paketteki kırmızı etin morumsu olması olağandır. Paketin sağlamlığına, sıcaklığa ve açınca kokusuna bak.
 tutsu | Pembe halkayı pişmişlik sanma, çiğlik de sanma :: Tütsülenen etin dışındaki pembelik dumanın gazlarından gelir. Kararı merkezden ölçtüğün sıcaklıkla ver.
+bileme | Açıyı bıçağın geldiği gibi koru :: Bilemeden önce üreticinin ağız açısını öğren ve onu izle. Daha az çelik aşındırırsın; bedeli her bıçak için açıyı ayrı hatırlamaktır.
+tavuk-parcalama | Parçalamaya dayanıklı bıçakla gir :: Kemiğe değecek işlerde sert ve ince ağızlı bıçağını kenara koy, daha dayanıklı olanı al. Eklemden geçmek ağzı yine korur.
 `);
 
 SORU(String.raw`
@@ -1566,4 +1585,6 @@ S: Domatesi buzdolabına koymalı mıyım?
 C: Hamsa hayır, oda sıcaklığında olgunlaşsın. Olgun ya da kesilmiş domates dolaba girebilir; kesilmemiş olanı yemeden önce oda sıcaklığına getir.
 S: Köftenin içi hâlâ pembe, yenir mi?
 C: Renge göre karar verme. Merkezde 71 °C ölçtüysen pembe olsa da güvenlidir; ölçemiyorsan pembe ya da kırmızı köfteyi pişirmeyi sürdür, ama kahverengiye dönmesinin de güvence olmadığını bil.
+S: Karbon bıçağım karardı, bozuldu mu?
+C: Hayır, koyu ve düzgün renk patinadır, olağandır. Turuncu-kahverengi pas görürsen hemen temizle, sonra bıçağı kurulayarak sakla.
 `);
