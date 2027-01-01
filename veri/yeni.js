@@ -124,6 +124,24 @@ Balığın içi temizlenir, derisi üstünde bırakılır. Karın boşluğuna li
 * Kırma çizgisi aç :: Fırından önce kabuğa balığın çevresi boyunca sığ bir çizgi çek; kapak daha düzgün kalkar. Bedeli fazla derin çizersen buharın kaçmasıdır.
 ! Bazı tarifler balığı 57 °C civarında çıkarır; doku daha sulu olur ama bu resmi güvenli sınırın altındadır. Hassas kişilere pişiriyorsan 63 °C'den şaşma.
 ? Eş iki küçük balıktan birini tuz kabuğunda, birini açık tepside aynı iç sıcaklığa kadar pişir. Nemi ve tuzu yan yana tat.
+
+# flambe | Flambé (alevlendirme) | flambé, flambe, flambeleme, alevlendirme | 2 | cubuk:Alevlenen yemekte kalan alkol 75;2,5 saat kaynayan yemekte kalan 5 | how to flambe safely technique | 2027-01-01
+> Tavaya eklenen sert içkinin buharını tutuşturup kısa süre yakmaktır.
+Alev alan şey sıvının üstündeki alkol buharıdır. Konyak, rom ve viski gibi damıtık içkiler bu işe uygundur; şarap ve bira tutuşmaz.
+Ocakta sıra önemlidir: tava ateşten alınır, önceden ölçülmüş içki eklenir, uzun kibrit ya da uzun çakmakla tutuşturulur. Alev kendi sönene kadar tava sabit tutulur. Davlumbaz kapalı, tavaya uyan kapak elinin altında olur.
+~ Alkol oranı düşükse yüzeyde alevi besleyecek kadar buhar oluşmaz. Oran çok yükselince de alev denetlenemeyecek kadar güçlenir.
+= İçkinin gücü :: yaklaşık yüzde 40 alkol (80 proof)
+= Üst sınır :: yüzde 60 (120 proof) ve üstünü kullanma
+= Alevden sonra kalan alkol :: yaklaşık yüzde 75
+= 2,5 saat kaynayan yemekte kalan alkol :: yaklaşık yüzde 5
++ Alev tavanın içinde kalıyor ve kendiliğinden sönüyor.
+- Şişeden doğrudan dökmek :: alev akan içkiyi izleyip şişeye ulaşabilir. Önce küçük bir kaba ölç, şişeyi ocaktan uzaklaştır.
+- Alevin alkolü tümüyle uçurduğunu sanmak :: büyük bölümü yemekte kalır. Alkolden kaçınan birine bunu söyle ya da içkisiz pişir.
+- Açık ocağın üstünde dökmek :: buhar sen hazır olmadan tutuşur. Önce ateşi kapat, tavayı kenara al.
+* Kapakla söndür :: Alev fazla büyürse kapağı yandan kaydırıp tavayı ört. Bedeli yeniden başlamadan önce içkinin soğumasını beklemendir.
+* Alevsiz yol :: İçkiyle dibi çözüp birkaç dakika kaynat; aromayı alırsın, alev riski azalır. Bedeli gösterinin kaybolması ve alkolün yine bir kısmının kalmasıdır.
+! Alevi lezzetin garantisi sayma. Önce sosun dengesini kur; alevlendirme küçük bir dokunuştur.
+? Aynı tava sosunu iki kez yap: birinde içkiyi alevlendir, ötekinde yalnızca kaynat. Kimin hangisi olduğunu bilmeden tattır.
 `);
 
 V('hamur', String.raw`
@@ -1322,6 +1340,8 @@ haslama | Dağılmasın istediğine asit kat :: Salatada kullanacağın sebzenin
 puree-coulis | Limonu püreden sonra ekle :: Sebzeyi önce tam yumuşat ve ez, asidi en son kat; pürüzsüz püreye daha kolay varırsın. Bedeli tadı sonda yeniden ayarlamaktır.
 et-parcalari | İri lifliyi dilimlenecek parça diye al :: Flank ya da etek alırken life dik, ince dilimlemeyi planla; tabakta belirgin biçimde yumuşar. Bedeli bütün porsiyon olarak sunamamaktır.
 rosto | Kesmeden önce ipi ve lifi kontrol et :: İpi aldıktan sonra uç kısımdan lif yönüne bak, parçayı tahtada bıçağa dik gelecek şekilde çevir. Bedeli birkaç saniyedir.
+deglacer | İçkiyi ateş dışında ekle :: Dibi sert içkiyle çözeceksen tavayı önce ocaktan al; istemeden alevlenme olasılığı azalır. Bedeli tavanın biraz soğumasıdır.
+jus | İçkiyi önceden ölç :: Sosa girecek içkiyi pişirmeye başlamadan küçük bir kaba koy; servis telaşında şişeyle ocağa gitmezsin. Bedeli bir kap daha yıkamaktır.
 `);
 
 SORU(String.raw`
@@ -1445,4 +1465,6 @@ S: Domatesli yemekte havuç ve patates neden bir türlü yumuşamıyor?
 C: Domatesin asidi pektinin çözülmesini yavaşlatır. Sebzeyi önce yağda ya da az suda yumuşat, domatesi sonra ekle.
 S: Eti doğru pişirdim ama dilimler neden sakız gibi?
 C: Büyük olasılıkla life paralel kestin. Kesik yüzde uzun çizgiler görüyorsan dilimleri çevir ve onları enine kısa parçalara böl.
+S: Flambé yaptım, yemekte alkol kalmadı diyebilir miyim?
+C: Hayır. Alevlendirmeden sonra alkolün yaklaşık yüzde 75'i yemekte kalabilir. Alkolden kaçınan biri için içkisiz pişir.
 `);
