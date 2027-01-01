@@ -246,6 +246,26 @@ Kalınlığı iki şey belirler: hamurun akışkanlığı ve tavayı çevirme h�
 * Akşamdan hazırla :: Hamuru gece kapalı kapta dolaba koy, sabah dibini karıştırıp dök. Bedeli dolapta yer ve önceden düşünmektir.
 ! Her seferinde aynı kepçeyi kullan ve ilk krepten sonra hamuru ayarla: kalın yayılıyorsa bir kaşık süt ekle.
 ? Hamurun yarısını hemen, yarısını bir gece dinlendirip pişir. Yumuşaklığı ve rengi yan yana karşılaştır.
+
+# sufle | Sufle (soufflé) | sufle, soufflé, peynirli sufle, çikolatalı sufle | 3 | oran:Sarı 4;Ak 5 | souffle technique egg whites folding | 2027-01-01
+> Sufle, lezzetli bir tabanın çırpılmış yumurta akıyla hafifletilip fırında kabartıldığı yemektir.
+İki parçadan oluşur. Taban tadı ve gövdeyi verir: tuzluda çoğunlukla sarı eklenmiş beşamel, tatlıda pastacı kreması ya da çikolata karışımı. Ak köpüğü ise hacmi verir. Tabanı yoğun tatlandır ve tuzla, çünkü aklar tadı seyreltir.
+Akları tepeleri dik durana kadar çırp. Önce küçük bir bölümünü tabana yedirip onu gevşet, kalanını alttan üste katla. Düz kenarlı kap eşit yükselmeye yardım eder. Kabı yağlayıp rendelenmiş sert peynir, ince galeta ya da tatlıda şekerle kaplarsan karışım kenara daha az yapışır.
+~ Akın içindeki hava kabarcıkları fırında genişler, ısı yumurta proteinlerini pişirip yapıyı tutar. Fırından çıkınca gaz soğuyup büzülür ve sufle iner. Bu kusur değil, doğasıdır.
+= Yumurta (4 kişilik) :: sarıdan bir fazla ak, örneğin 4 sarıya 5 ak
+= 2 litrelik kapta pişirme :: 175 °C'de yaklaşık 30-35 dakika
+= Kapta üst boşluk :: en az 2,5 cm
+= Yumurtalı yemekte güvenli iç sıcaklık :: 71 °C
+= Artan pişmiş sufle :: buzdolabında en çok 3-4 gün
++ Kabın ağzını aşmış, üstü koyu altın; hafif sallayınca ortası titriyor ama çorba gibi akmıyor.
++ Katlanan karışım hacimli ve akıcı değil; içinde büyük beyaz ak topakları kalmamış.
+- Akları gevşek bırakmak ya da kuru ve pütürlü olana kadar çırpmak :: ilki hacim tutmaz, ikincisi tabana zor karışır ve söner. Dik ama parlak tepede dur.
+- Tabanı çok koyu bırakmak :: karışım ağır kalır, az yükselir. Katlamadan önce bir bölüm akla gevşet.
+- Pişerken kapağı erken açmak :: sıcaklık düşer, sufle çökebilir. Işığı yakıp camdan bak.
+* Tabanı önceden yap :: Beşameli önceden pişirip kapalı kapta dolaba koy, akları pişirmeye yakın çırp. Bedeli tabanı yumuşayana kadar karıştırmaktır.
+* Küçük kaplar kullan :: Kişilik kaplar daha çabuk pişer ve servis kolaylaşır. Bedeli fazladan bulaşık ve süreyi yeniden ayarlamaktır.
+! Önce konuğu sofraya oturt, sonra sufleyi çıkar. Ortası yumuşak servis 71 °C'nin altında kalabilir; hamile, yaşlı, küçük çocuk ya da bağışıklığı zayıf biri için termometreyle 71 °C'yi gör.
+? Aynı karışımı iki kaba böl; birini ortası titrerken, diğerini birkaç dakika sonra çıkar. Dokuyu ve inme hızını karşılaştır.
 `);
 
 V('mutfak', String.raw`
@@ -1342,6 +1362,8 @@ et-parcalari | İri lifliyi dilimlenecek parça diye al :: Flank ya da etek alı
 rosto | Kesmeden önce ipi ve lifi kontrol et :: İpi aldıktan sonra uç kısımdan lif yönüne bak, parçayı tahtada bıçağa dik gelecek şekilde çevir. Bedeli birkaç saniyedir.
 deglacer | İçkiyi ateş dışında ekle :: Dibi sert içkiyle çözeceksen tavayı önce ocaktan al; istemeden alevlenme olasılığı azalır. Bedeli tavanın biraz soğumasıdır.
 jus | İçkiyi önceden ölç :: Sosa girecek içkiyi pişirmeye başlamadan küçük bir kaba koy; servis telaşında şişeyle ocağa gitmezsin. Bedeli bir kap daha yıkamaktır.
+mereng | Akları temiz kapta ayır :: Her akı önce küçük bir kâseye al, sonra çırpma kabına aktar; bir sarı kaçarsa bütün parti bozulmaz. Bedeli bir kâse daha yıkamaktır.
+custard | Kremanın yüzeyine film kapat :: Streç filmi doğrudan kremaya değdir; kabuk oluşmaz, süzmekle uğraşmazsın. Bedeli biraz kremanın filme yapışmasıdır.
 `);
 
 SORU(String.raw`
@@ -1467,4 +1489,6 @@ S: Eti doğru pişirdim ama dilimler neden sakız gibi?
 C: Büyük olasılıkla life paralel kestin. Kesik yüzde uzun çizgiler görüyorsan dilimleri çevir ve onları enine kısa parçalara böl.
 S: Flambé yaptım, yemekte alkol kalmadı diyebilir miyim?
 C: Hayır. Alevlendirmeden sonra alkolün yaklaşık yüzde 75'i yemekte kalabilir. Alkolden kaçınan biri için içkisiz pişir.
+S: Suflem fırından çıkınca indi, yanlış mı yaptım?
+C: Hayır. İçindeki gaz soğudukça her sufle iner. Fırında hiç kabarmadıysa akların çırpımına, katlamaya ve fırın sıcaklığına bak.
 `);
