@@ -684,6 +684,23 @@ Ilık bir ön ısıtma ters yönde çalışır: sebze sonradan kaynasa bile daha
 * Çorbada karbonatla süreyi kısalt :: Sert sebzeye bir tutam karbonat kat, daha çabuk ezilir. Bedeli fazlasında bozulan tattır.
 ! Asidi ne zaman kattığın bir doku kararıdır. Tadı sonda ayarlayabilirsin ama dağılmış sebzeyi toplayamazsın.
 ? Eş büyüklükte havuç dilimlerini üç küçük tencerede pişir: sade su, sirkeli su, bir tutam karbonatlı su. Aynı anda çıkar ve çatalla karşılaştır.
+
+# et-rengi | Et rengi: miyoglobin | miyoglobin, myoglobin, et rengi, metmiyoglobin, duman halkası | 2 | olcek:63-74 | meat color myoglobin doneness | 2027-01-01
+> Etin rengini büyük ölçüde kasta duran miyoglobin pigmenti belirler; bu renk tek başına ne tazeliği ne de pişmişliği kanıtlar.
+Miyoglobin kendi halinde morumsudur. Oksijenle buluşunca parlak kırmızıya döner. Işık ve uzun süreli temasla metmiyoglobine dönüşür ve kahverengimsi kırmızı olur. Vakum paketteki etin mor görünmesi bu yüzden olağandır.
+Pişerken renk her ette aynı anda dönmez. Kıyma güvenli sıcaklığa gelmeden kahverengileşebilir, yağsız kıyma ise bu sıcaklığın epey üstünde pembe kalabilir. Nitritli kür ürünleri pişince de pembe kalır. Izgara ve tütsüde yüzeyin altında oluşan pembe halka da çiğlik işareti değildir.
+~ Rengi, miyoglobinin ortasındaki demirin durumu ve ona neyin bağlandığı belirler. Isı pigmenti bozar ve et kahverengiye döner; nitrit ya da yanma gazları bağlandığında pembe ton kalır.
+= Bütün parça (dana, kuzu, domuz) :: merkezde 63 °C, ardından en az 3 dakika dinlendirme
+= Kıyma (kırmızı et) :: merkezde 71 °C
+= Tavuk ve hindi (kıyması dahil) :: 74 °C
++ Termometre en kalın yerin ortasında hedef sıcaklığı gösteriyor; kararı renge göre vermiyorsun.
+- Kahverengileşen köfteyi pişmiş saymak :: renk erken dönebilir. Merkezden termometreyle ölç.
+- Pembe kalan eti pişmemiş sanıp kurutmak :: sıcaklık hedefe ulaştıysa pembelik tek başına sorun değildir.
+- Vakumdan mor çıkan eti bozuk sanmak :: mor renk havasızlıktandır. Bozulmayı kötü koku, yapışkanlık ve sümüksü yüzeyden anla.
+* Rengi değil termometreyi oku :: Köfteyi yandan, ortasına kadar sokarak ölç. Bedeli bir termometre almak ve her partide ölçmektir.
+* Vakum etine biraz hava ver :: Paketi açtıktan sonra eti kısa süre açıkta tut; yüzeyi kırmızıya dönebilir. Bekleyemiyorsan renge bakmadan kokla ve dokun.
+! Müşteri ya da sofradaki biri pembelik için sorarsa gözünle savunma yapma; ölçtüğün sıcaklığı söyle.
+? Çiğ kıymadan bir parçayı sıkıca kapat, bir parçayı açıkta bırak. Bir süre dolapta tuttuktan sonra yüzeylerinin ve içlerinin rengini karşılaştır.
 `);
 
 V('sos', String.raw`
@@ -1414,6 +1431,8 @@ bakliyat | Suyunu tanesiyle koyulaştır :: Bir kepçe pişmiş taneyi soğanlı
 kolay-saklama | Peynirli hamur toplarını çiğ dondur :: Pão de queijo toplarını tepside dondurup torbaya al, çözdürmeden pişir. Bedeli birkaç dakika daha uzun pişirmedir.
 domates-sosu | Yumuşayanı sosa ayır :: Fazla olgunlaşan ama bozulmamış domatesleri ayrı bir kapta topla ve aynı gün sosa çevir. Küflü olanı at. Bedeli o gün ocağa zaman ayırmandır.
 yesillik-saklama | Yeşilliği meyveden uzak koy :: Marul ve maydanozu elma ile armudun olmadığı çekmeceye yerleştir; daha geç sararır. Bedeli çekmeceleri yeniden düzenlemektir.
+mal-kabul | Mor vakum etini hemen geri çevirme :: Vakum paketteki kırmızı etin morumsu olması olağandır. Paketin sağlamlığına, sıcaklığa ve açınca kokusuna bak.
+tutsu | Pembe halkayı pişmişlik sanma, çiğlik de sanma :: Tütsülenen etin dışındaki pembelik dumanın gazlarından gelir. Kararı merkezden ölçtüğün sıcaklıkla ver.
 `);
 
 SORU(String.raw`
@@ -1545,4 +1564,6 @@ S: Feijoada'nın suyu ince kaldı, ne yapayım?
 C: Bir kepçe fasulyeyi ezip tencereye geri kat ve kapağı açık, dibini karıştırarak tıkırdat. Tuzu koyulaştıktan sonra ayarla.
 S: Domatesi buzdolabına koymalı mıyım?
 C: Hamsa hayır, oda sıcaklığında olgunlaşsın. Olgun ya da kesilmiş domates dolaba girebilir; kesilmemiş olanı yemeden önce oda sıcaklığına getir.
+S: Köftenin içi hâlâ pembe, yenir mi?
+C: Renge göre karar verme. Merkezde 71 °C ölçtüysen pembe olsa da güvenlidir; ölçemiyorsan pembe ya da kırmızı köfteyi pişirmeyi sürdür, ama kahverengiye dönmesinin de güvence olmadığını bil.
 `);
