@@ -142,6 +142,25 @@ Ocakta sıra önemlidir: tava ateşten alınır, önceden ölçülmüş içki ek
 * Alevsiz yol :: İçkiyle dibi çözüp birkaç dakika kaynat; aromayı alırsın, alev riski azalır. Bedeli gösterinin kaybolması ve alkolün yine bir kısmının kalmasıdır.
 ! Alevi lezzetin garantisi sayma. Önce sosun dengesini kur; alevlendirme küçük bir dokunuştur.
 ? Aynı tava sosunu iki kez yap: birinde içkiyi alevlendir, ötekinde yalnızca kaynat. Kimin hangisi olduğunu bilmeden tattır.
+
+# fanli-firin | Fanlı mı fansız mı? | fanlı fırın, fansız pişirme, turbo fan, konveksiyonlu fırın | 2 | cubuk:Fansız tarif °F 350;Fanlı ayar °F 325 | convection vs conventional oven baking | 2027-01-02
+> Fanlı ayarda bir vantilatör sıcak havayı fırının içinde dolaştırır; yiyecek daha hızlı ısınır ve daha çabuk renk alır.
+Tariflerin çoğu fansız fırına göre yazılır. Fanlıya geçince ısıyı düşür ve pişmeye tariften önce bakmaya başla. Bazı fırınlar dereceyi kendisi düşürür; ikinci kez düşürmemek için ekranı ve kullanma kılavuzunu kontrol et.
+Fan kızartmalık ete ve sebzeye, renk istediğin böreğe ve pizzaya, kurutma ve kavurma işlerine yarar. Birkaç tepsiyi birlikte pişirirken ısıyı daha eşit dağıtır.
+Kabarırken kırılgan olan kek ve sufle, renk almasını istemediğin cheesecake ve flan için fansız ayarı seç. Ekmek kırıntısı gibi çok hafif şeyler fanda uçuşur.
+~ Durgun fırında yiyeceğin çevresinde daha serin ve nemli bir hava katmanı kalır. Fan bu katmanı sürekli dağıtır, yüzeye daha çok ısı taşır ve nemi uzaklaştırır; kızarma bu yüzden hızlanır.
+= Isı ayarı :: fansız tarife göre 25 °F (yaklaşık 14 °C) düşük
+= Süre :: sabit bir kural yok, tariften önce kontrole başla
+= Kendiliğinden düşüren fırın :: tarifteki dereceyi gir, ayrıca düşürme
++ Tepsinin ön ve arka köşeleri birbirine yakın renkte.
++ Yüzey renk alırken iç de aynı anda pişmiş oluyor.
+- Fansız dereceyi fanda aynen kullanmak :: dış erken kızarır, iç geride kalır. Dereceyi düşür.
+- Süreyi tariften okumak :: fan pişmeyi hızlandırır. Erken bak, iç sıcaklığı ya da dokuyu ölç.
+- Tepsiyi tıka basa doldurmak :: hava dolaşamaz, yiyecek buğulanır. Parçaların arasında boşluk bırak.
+* Alçak kenarlı tepsi :: Kızartırken alçak kenarlı tepsi kullan; hava yüzeye daha rahat ulaşır. Bedeli akan suyun ve yağın taşma riskidir.
+* Kendi fırınının notu :: Sık yaptığın üç yemeğin fanlı derece ve süresini bir kâğıda yaz, fırının yanına as. İlk seferde daha sık bakman gerekir.
+! Fanı her tarifte açık bırakma. Önce neyi istediğine karar ver: hızlı renk mi, sakin ve yumuşak pişme mi?
+? Aynı kurabiye hamurundan iki tepsi pişir: biri fansız, biri fanlı ve düşük derecede. Rengi, yayılmayı ve ortadaki dokuyu yan yana karşılaştır.
 `);
 
 V('hamur', String.raw`
@@ -1452,6 +1471,8 @@ mal-kabul | Mor vakum etini hemen geri çevirme :: Vakum paketteki kırmızı et
 tutsu | Pembe halkayı pişmişlik sanma, çiğlik de sanma :: Tütsülenen etin dışındaki pembelik dumanın gazlarından gelir. Kararı merkezden ölçtüğün sıcaklıkla ver.
 bileme | Açıyı bıçağın geldiği gibi koru :: Bilemeden önce üreticinin ağız açısını öğren ve onu izle. Daha az çelik aşındırırsın; bedeli her bıçak için açıyı ayrı hatırlamaktır.
 tavuk-parcalama | Parçalamaya dayanıklı bıçakla gir :: Kemiğe değecek işlerde sert ve ince ağızlı bıçağını kenara koy, daha dayanıklı olanı al. Eklemden geçmek ağzı yine korur.
+rosto | Fanı renk için kullan :: Derisi çıtır olsun istediğin tavukta fanlı ayarı aç ve fansız dereceden biraz aşağı in. Daha erken kontrol et; kararı yine iç sıcaklık verir.
+kurutma-toz | Hafif kırıntıyı fansız kavur :: Ekmek kırıntısı ya da hindistancevizi gibi uçuşan malzemede fanı kapat. Bedeli ara sıra karıştırman gerekmesidir.
 `);
 
 SORU(String.raw`
@@ -1587,4 +1608,6 @@ S: Köftenin içi hâlâ pembe, yenir mi?
 C: Renge göre karar verme. Merkezde 71 °C ölçtüysen pembe olsa da güvenlidir; ölçemiyorsan pembe ya da kırmızı köfteyi pişirmeyi sürdür, ama kahverengiye dönmesinin de güvence olmadığını bil.
 S: Karbon bıçağım karardı, bozuldu mu?
 C: Hayır, koyu ve düzgün renk patinadır, olağandır. Turuncu-kahverengi pas görürsen hemen temizle, sonra bıçağı kurulayarak sakla.
+S: Kekimi fanlı ayarda pişirebilir miyim?
+C: Kabarması kırılgan kekte fansız ayar daha güvenlidir. Yalnızca fanın varsa dereceyi düşür, erken kontrol et ve sonucu not al.
 `);
