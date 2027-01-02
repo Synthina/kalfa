@@ -1004,6 +1004,25 @@ Soyayı ıslat, kabuklarını ovarak ayır ve diri kalacak kadar haşla. Taneler
 * Fazlasını dondur :: Taze kalıbı dilimle, sar ve dondurucuya koy. Bedeli dokunun biraz değişebilmesidir.
 ! Termometrenin ucunu odanın havasına değil, kalıbın içine bakacak biçimde yerleştir. Seni yanıltan genellikle ortam değil, tanenin kendi ısısıdır.
 ? Aynı karışımdan biri ince, biri kalın iki paket yap. Ortalarının ne zaman ısındığını ve hangisinin daha sıkı bağlandığını not et.
+
+# boza | Boza | boza, boza mayalama, bulgur bozası | 2 | kase:Bulgur#c9a15a;Su#9fc5e8;Şeker#f2f2f2;Maya#e8d9a0 | boza yapımı evde turkish boza fermentation | 2027-01-02
+> Boza, pişirilip ezilmiş tahılın şekerle birlikte mayalanmasıyla yapılan koyu, mayhoş ve az alkollü bir içecektir.
+Darı, bulgur, buğday ve mısır kullanılan başlıca tahıllardır. Evde bulgur ya da darı iyi bir başlangıçtır; yanına biraz pirinç konabilir. Tahıl bol suda iyice dağılana kadar pişirilir, süzülür ya da ezilir ve pürüzsüz bir bulamaca çevrilir.
+Mayalanmayı başlatmanın yolları mayadır, önceki partiden ayrılan boza ya da kendiliğinden fermentasyondur. Maya ya da eski boza, bulamaç soğuyup ılıklaştıktan sonra katılır.
+Boza canlı bir içecektir: dolapta da yavaşça ekşimeyi sürdürür. Az da olsa alkol içerdiğini, sunacağın kişiye göre aklında tut.
+~ Laktik asit bakterileri ortamı ekşitir, mayalar aroma, hafif gaz ve az miktarda alkol üretir. Pişirme nişastayı açtığı için bulamaç koyulaşır.
+= Tahılı pişirme :: yaklaşık 1 saat, taneler yumuşayıp dağılana kadar
+= Maya ile mayalama :: yaklaşık 20-24 saat, ara sıra karıştırarak
+= Önceki partiyle ya da karışık kültürle oda sıcaklığında :: 1-2 gün
++ Yüzeyde kabarcıklar ve hafif köpük görülür; kıvam koyu, tat hoş bir mayhoşluktadır.
++ Koku taze, ekşimsi ve tahıllıdır.
+- Mayayı sıcak bulamaca katmak :: maya zarar görür, mayalanma başlamaz. Parmağını rahatça tutabileceğin ılıklığı bekle.
+- Sıcak yerde unutmak :: boza hızla fazla ekşir ve bozulur. Tadına sık bak, istediğin ekşilikte dolaba al.
+- Bütün şekeri baştan koymak :: tatlılığı sonradan ayarlayamazsın. Bir kısmını mayalanma bitince tada tada ekle.
+* Hazır bulgurla başla :: Darı aramadan iri bulgurla yap. Bedeli, tadın darı bozasından farklı olmasıdır.
+* Süzgeç yerine el blenderı :: Pişen tahılı tencerede ez, sonra gerekiyorsa süz. Bedeli, süzmezsen daha pütürlü bir içecektir.
+! Dolaba aldıktan sonra da tadı değişir; büyük parti yerine birkaç günde bitireceğin kadar yap. Küf, pembe leke ya da çürük koku görürsen tadına bakmadan at.
+? Bulamacı iki kavanoza böl. Birini 20 saatte, diğerini daha geç dolaba al; ekşilik, köpük ve kıvamı yan yana tat.
 `);
 
 V('usta', String.raw`
@@ -1493,6 +1512,8 @@ rosto | Fanı renk için kullan :: Derisi çıtır olsun istediğin tavukta fanl
 kurutma-toz | Hafif kırıntıyı fansız kavur :: Ekmek kırıntısı ya da hindistancevizi gibi uçuşan malzemede fanı kapat. Bedeli ara sıra karıştırman gerekmesidir.
 ekmek | Yumuşak iç için unun azını pişir :: Sandviç ekmeğinde tarifteki un ve sıvının küçük bir bölümünü ocakta macun yapıp hamura kat. Bedeli bir tencere fazla bulaşık ve macunun soğumasını beklemektir.
 ekmek-saklama | Bayatlamayı baştan geciktir :: Birkaç güne yayılacak yumuşak ekmeği tangzhong ile yoğur; içi daha geç kurur. Küf riskine karşı yine gözünle kontrol et.
+kefir | Kavanozu etiketle :: Mayalamayı kurduğun saati kapağa yaz; tadım zamanını tahminle değil kayıtla bulursun.
+tarhana | Mayalanma kabını büyük seç :: Hamurun kabaracağı payı baştan bırak; taşma temizliğinden kurtulursun. Bedeli daha fazla yer kaplamasıdır.
 `);
 
 SORU(String.raw`
@@ -1632,4 +1653,6 @@ S: Kekimi fanlı ayarda pişirebilir miyim?
 C: Kabarması kırılgan kekte fansız ayar daha güvenlidir. Yalnızca fanın varsa dereceyi düşür, erken kontrol et ve sonucu not al.
 S: Ekmeğim ertesi gün kuruyor, ne yapabilirim?
 C: Unun küçük bir bölümünü sütle ya da suyla macun kıvamında pişirip hamura kat (tangzhong). Tutulan nem içi daha uzun süre yumuşak bırakır.
+S: Evde yaptığım boza neden hiç mayhoşlaşmadı?
+C: Maya sıcak bulamaçta zarar görmüş ya da ortam çok serin olabilir. Bulamaç ılıkken maya ya da taze bir partiden boza kat, oda sıcaklığında bekletip ara ara tat.
 `);
