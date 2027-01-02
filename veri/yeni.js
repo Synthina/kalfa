@@ -1141,6 +1141,25 @@ Büyüyen yalnızca malzeme değildir. Kap, yiyeceğin derinliği, karıştırı
 * İki parti yap :: Tarifi büyütmek yerine aynı tarifi iki kez hazırla; bildiğin kap ve süre değişmez. Bedeli daha uzun çalışma ve daha çok bulaşıktır.
 ! Ölçeklediğin tarifi yeni bir tarif say: kullandığın miktarı, kabı ve süreyi yanına yaz.
 ? Bildiğin bir sosu dört katına çıkar, baharatın üçte ikisini koy. Küçük partiyle yan yana tadıp eksik kalanı azar azar ekle ve son miktarı not et.
+
+# tarih-etiketi | Tarih etiketi ve 7 gün kuralı | tarih etiketi, tarih etiketleme, date marking, son tüketim etiketi | 2 | olcek:0-5 | date marking ready to eat TCS food 7 day rule kitchen | 2027-01-02
+> Tarih etiketi, soğukta bekleyen yemeye hazır yiyeceğin en geç hangi gün tüketileceğini ya da atılacağını kabın üstünde gösterir.
+Buradaki ölçüler ABD gıda kodunun profesyonel mutfak kuralıdır; çalıştığın yerin mevzuatını ayrıca öğren. Kural, güvenli kalması soğuğa bağlı olan, yemeye hazır ve bir günden uzun tutulacak yiyecekleri kapsar: mutfakta hazırladıkların ve ambalajını açtığın hazır ürünler.
+Birleştirmek süreyi yenilemez. Tarihli bir malzemeden yeni bir şey yaparsan etiket, karışıma giren en eski malzemenin tarihini taşır. Başka kaba aktarmak ya da yeniden sarmak da tarihi uzatmaz.
+~ Soğuk bazı zararlı bakterileri durdurmaz, yalnızca yavaşlatır. Gün sayısını sınırlamak, çoğalmalarına tanınan süreyi sınırlar.
+= Etiket ne zaman gerekir :: yiyecek 24 saatten uzun tutulacaksa
+= Soğukta en uzun süre :: 5 °C (41 °F) ve altında 7 gün
+= İlk gün :: hazırlandığı ya da ambalajın açıldığı gün 1. gündür; son gün buna 6 gün eklenerek bulunur
+= Dondurucudan çıkan :: 7 günden, donmadan önce soğukta geçen gün sayısı çıkarılır
++ Dolaptaki her kabın üstünde, sormaya gerek bırakmadan okunan bir tarih var.
++ Karışımın etiketi, içindeki en eski malzemenin tarihini taşıyor.
+- Hazırlık gününü saymamak :: yiyecek bir gün fazla kalır. O gün 1. gündür.
+- Yeni kaba yeni tarih yazmak :: eski yiyecek taze görünür. İlk tarihi aynen taşı.
+- Süreyi koku ve görünüşle uzatmak :: zararlı bakteri belli olmayabilir. Günü geçeni at.
+* Son günü yaz :: Etikete yalnızca hazırlık gününü değil, atılacağı günü de yaz; servis ortasında gün saymazsın. Bedeli etiketlerken bir kez hesap yapmaktır.
+* Gün tablosu as :: Dolap kapağına hazırlık gününün karşısına son günü gösteren küçük bir tablo as. Bedeli tabloyu bir kez hazırlamaktır.
+! Yedi gün tavandır, tazelik sözü değildir. Üreticinin verdiği tarih daha önceyse o geçerlidir; kalitesi düşen yemeği süresi dolmadan da çıkar.
+? Dolabındaki açılmış ve pişmiş yiyeceklerin her biri için hangi gün hazırlandığını yazmayı dene. Hatırlayamadıkların etiketin neden gerektiğini gösterir.
 `);
 
 V('modern', String.raw`
@@ -1534,6 +1553,8 @@ kefir | Kavanozu etiketle :: Mayalamayı kurduğun saati kapağa yaz; tadım zam
 tarhana | Mayalanma kabını büyük seç :: Hamurun kabaracağı payı baştan bırak; taşma temizliğinden kurtulursun. Bedeli daha fazla yer kaplamasıdır.
 yag-yikama | Dar ve şeffaf kap kullan :: Yağ tabakasını ve altındaki sıvıyı görürsün; süzerken neyin geçtiğini izlersin.
 vinaigrette | Kavanozda çalkala :: Küçük miktar için malzemeyi kapaklı kavanozda çalkala, kalanı aynı kapta sakla. Bedeli emülsiyonun beklerken ayrılabilmesidir; servisten önce yeniden çalkala.
+sogutma-isitma | Etiketi soğutmadan önce hazırla :: Adı ve tarihi yazılı bandı boş kaba yapıştır; yemek dolaba kimliksiz girmez.
+mal-kabul | Yeni geleni arkaya koy :: Eski tarihliyi öne çek, yeniyi arkasına diz; ilk eline gelen ilk tüketilmesi gereken olur. Bedeli her teslimatta rafı yeniden dizmektir.
 `);
 
 SORU(String.raw`
@@ -1677,4 +1698,6 @@ S: Evde yaptığım boza neden hiç mayhoşlaşmadı?
 C: Maya sıcak bulamaçta zarar görmüş ya da ortam çok serin olabilir. Bulamaç ılıkken maya ya da taze bir partiden boza kat, oda sıcaklığında bekletip ara ara tat.
 S: Sütle berraklaştırdığım punç neden hâlâ bulanık?
 C: İlk süzülen kısmı geri dökmemiş ya da pıhtı yatağını bozmuş olabilirsin. Sıvıyı aynı pıhtıların üstünden yavaşça yeniden geçir ve karışımda yeterli asit olduğunu kontrol et.
+S: Yemeği dondurup çözersem yedi gün baştan mı başlar?
+C: Hayır. Donuk geçen süre sayılmaz ama sayaç sıfırlanmaz. Donmadan önce soğukta kaç gün geçtiyse yediden çıkar; kalan gün kadar hakkın vardır.
 `);
