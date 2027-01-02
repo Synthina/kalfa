@@ -1256,6 +1256,24 @@ Tereyağı, pastırma yağı gibi soğukta donan yağlar en kolay ayrılanlardı
 * Kahve filtresini önce ıslat :: Filtreyi az suyla ıslatıp süz; kâğıda daha az içki gider. Bedeli süzmenin yine de yavaş olmasıdır.
 ! Geri aldığın yağı atma; içki kokusu taşır. Uygun düştüğü bir sosta ya da hamur işinde kullan.
 ? Aynı içkiden iki küçük kavanoz hazırla; birine kahverengi tereyağı, birine hindistancevizi yağı koy. Süzdükten sonra sade içkiyle yan yana tat.
+
+# sutle-berraklastirma | Sütle berraklaştırma (milk punch) | milk punch, süt punçu, sütle berraklaştırma, clarified punch | 3 | oran:Punch 4;Süt 1 | clarified milk punch technique | 2027-01-02
+> Sütle berraklaştırma, ekşi bir karışımda sütü bilerek kestirip pıhtıları süzgeç gibi kullanarak berrak ve yumuşak içimli bir sıvı elde etmektir.
+Klasik hali alkol, şeker ve asitten oluşan punçtur. Karışım sütle buluşunca süt kesilir, pıhtılar dibe ya da yüze toplanır. Süzerken bu pıhtı yatağını bozmazsan sıvı her geçişte biraz daha açılır.
+Sütü punca değil, puncu süte ekle. Tersinde süt birden iri iri kesilir. Tarihi tariflerde kaynatılmış sütün punca döküldüğünü de görürsün; bugünkü yöntemlerde süt çoğunlukla ısıtılmadan kullanılır.
+~ Asit, sütteki kazeini pıhtılaştırır. Pıhtılar bulanıklık veren parçacıkları ve buruk tat veren fenolik maddelerin bir kısmını tutar. Bu yüzden sonuç hem berrak hem daha yumuşak olur.
+= Başlangıç oranı :: yaklaşık 4 ölçü punç, 1 ölçü süt
+= Süt :: tam yağlı inek sütü, küçük ve düzgün pıhtı için iyi bir başlangıç
+= Saklama :: kapalı şişede, buzdolabında
++ Pıhtılar belirgin biçimde ayrıldı; aralarındaki sıvı artık süt beyazı değil.
++ Süzgeçten gelen damlalar başta bulanık, pıhtı yatağı oturunca berrak.
+- Sütü punca dökmek :: iri topaklar oluşur. Puncu süte yavaşça ekle.
+- Dinlenen kabı sallamak ya da karıştırmak :: pıhtılar dağılır, süzme bulanır. Kabı yerinden az oynat.
+- İlk gelen sıvıyı ayırmamak :: bulanık kısım berrak olana karışır. Onu aynı pıhtı yatağından yeniden geçir.
+* İlk damlaları geri dök :: İnce süzgeci bez ya da filtreyle kapla, berraklaşana kadar çıkanı üstten yeniden ver. Bedeli süzmenin yavaş olmasıdır.
+* Bir gün önceden kur :: Kestirdiğin karışımı kapalı kapta buzdolabında bekletip ertesi gün süz; servis günü yalnızca şişeden dökersin.
+! Süt gözden kaybolsa da alerjen olarak kalır. Menüde ve serviste süt içerdiğini mutlaka belirt; alkollü olduğunu da söyle.
+? Demli çay, limon ve şekerden küçük bir karışım yap, yarısını sütle berraklaştır. İki bardağı yan yana tat; burukluk ve renk farkını not al.
 `);
 
 V('kolay', String.raw`
@@ -1514,6 +1532,8 @@ ekmek | Yumuşak iç için unun azını pişir :: Sandviç ekmeğinde tarifteki 
 ekmek-saklama | Bayatlamayı baştan geciktir :: Birkaç güne yayılacak yumuşak ekmeği tangzhong ile yoğur; içi daha geç kurur. Küf riskine karşı yine gözünle kontrol et.
 kefir | Kavanozu etiketle :: Mayalamayı kurduğun saati kapağa yaz; tadım zamanını tahminle değil kayıtla bulursun.
 tarhana | Mayalanma kabını büyük seç :: Hamurun kabaracağı payı baştan bırak; taşma temizliğinden kurtulursun. Bedeli daha fazla yer kaplamasıdır.
+yag-yikama | Dar ve şeffaf kap kullan :: Yağ tabakasını ve altındaki sıvıyı görürsün; süzerken neyin geçtiğini izlersin.
+vinaigrette | Kavanozda çalkala :: Küçük miktar için malzemeyi kapaklı kavanozda çalkala, kalanı aynı kapta sakla. Bedeli emülsiyonun beklerken ayrılabilmesidir; servisten önce yeniden çalkala.
 `);
 
 SORU(String.raw`
@@ -1655,4 +1675,6 @@ S: Ekmeğim ertesi gün kuruyor, ne yapabilirim?
 C: Unun küçük bir bölümünü sütle ya da suyla macun kıvamında pişirip hamura kat (tangzhong). Tutulan nem içi daha uzun süre yumuşak bırakır.
 S: Evde yaptığım boza neden hiç mayhoşlaşmadı?
 C: Maya sıcak bulamaçta zarar görmüş ya da ortam çok serin olabilir. Bulamaç ılıkken maya ya da taze bir partiden boza kat, oda sıcaklığında bekletip ara ara tat.
+S: Sütle berraklaştırdığım punç neden hâlâ bulanık?
+C: İlk süzülen kısmı geri dökmemiş ya da pıhtı yatağını bozmuş olabilirsin. Sıvıyı aynı pıhtıların üstünden yavaşça yeniden geçir ve karışımda yeterli asit olduğunu kontrol et.
 `);
