@@ -285,6 +285,24 @@ Akları tepeleri dik durana kadar çırp. Önce küçük bir bölümünü tabana
 * Küçük kaplar kullan :: Kişilik kaplar daha çabuk pişer ve servis kolaylaşır. Bedeli fazladan bulaşık ve süreyi yeniden ayarlamaktır.
 ! Önce konuğu sofraya oturt, sonra sufleyi çıkar. Ortası yumuşak servis 71 °C'nin altında kalabilir; hamile, yaşlı, küçük çocuk ya da bağışıklığı zayıf biri için termometreyle 71 °C'yi gör.
 ? Aynı karışımı iki kaba böl; birini ortası titrerken, diğerini birkaç dakika sonra çıkar. Dokuyu ve inme hızını karşılaştır.
+
+# tangzhong | Tangzhong ve yudane (pişmiş un hamuru) | tangzhong, yudane, su meyanesi, haşlanmış un | 2 | oran:Un 1;Sıvı 5 | tangzhong yudane milk bread technique | 2027-01-02
+> Tangzhong ve yudane, unun küçük bir bölümünü sıcakla jelleştirip hamura katarak daha yumuşak ekmek yapma yöntemleridir.
+Tangzhong Çin kökenli adıyla bilinen yoldur: un, su ya da sütle karıştırılır ve ocakta çırpılarak koyu, opak bir macuna dönüşene kadar pişirilir. Japon yudane yönteminde ise ocak yoktur; unun üstüne kaynar su dökülür, karıştırılır ve soğumaya bırakılır.
+Macunun unu ve sıvısı tarife ek değildir. İkisini de tarifteki miktardan ayır, yoksa hamurun oranı değişir. Bu un sıvıyı tuttuğu için hamur alıştığından sert gelebilir; tarifin sıvısını biraz artırman gerekebilir.
+Sütlü ekmek, tarçınlı çörek ve yumuşak sandviç ekmeği bu yöntemden en çok yararlananlardır. Çıtır kabuklu, açık gözenekli ekmek arıyorsan gerek yoktur.
+~ Nişasta ısınınca jelleşir ve soğuk sudakinden çok daha fazla sıvı tutar. Tutulan su ekmek içini yumuşak ve nemli bırakır, bayatlamayı geciktirir.
+= Tangzhong oranı :: ağırlıkça 1 ölçü una 5 ölçü sıvı
+= Yudane oranı :: ağırlıkça 1 ölçü una 1 ölçü kaynar su
+= Tangzhong sıcaklığı :: yaklaşık 65 °C
+= Önceden pişen un :: tarifteki toplam unun yaklaşık yüzde 5-8'i
++ Karışım koyulaşmış, matlaşmış ve macun kıvamına gelmiş; çırpıcı iz bırakıyor.
+- Macunun ununu ve sıvısını tarife fazladan eklemek :: oranlar kayar. Tarifteki un ve sıvıdan düş.
+- Ocağı açıp başından ayrılmak :: dibi tutar. Orta ateşte sürekli karıştır.
+* Mikrodalgada pişir :: Un ve sıvıyı büyük bir kapta çırp, kısa aralıklarla ısıtıp her arada yeniden çırp. Bedeli taşma ve topaklanmayı gözlemen gerekmesidir.
+* Akşamdan hazırla :: Soğuyan macunu kapatıp dolaba koy, ertesi gün hamura kat. Bedeli hamur sıcaklığını hesaplarken soğukluğunu da düşünmendir.
+! Termometreye bağlı kalma: macunun opaklaşıp koyulaştığı an gözle kolayca görülür.
+? Aynı tariften bir düz, bir tangzhonglu iki küçük ekmek yap. Ertesi gün ve iki gün sonra içlerini parmağınla bastırıp karşılaştır.
 `);
 
 V('mutfak', String.raw`
@@ -1473,6 +1491,8 @@ bileme | Açıyı bıçağın geldiği gibi koru :: Bilemeden önce üreticinin 
 tavuk-parcalama | Parçalamaya dayanıklı bıçakla gir :: Kemiğe değecek işlerde sert ve ince ağızlı bıçağını kenara koy, daha dayanıklı olanı al. Eklemden geçmek ağzı yine korur.
 rosto | Fanı renk için kullan :: Derisi çıtır olsun istediğin tavukta fanlı ayarı aç ve fansız dereceden biraz aşağı in. Daha erken kontrol et; kararı yine iç sıcaklık verir.
 kurutma-toz | Hafif kırıntıyı fansız kavur :: Ekmek kırıntısı ya da hindistancevizi gibi uçuşan malzemede fanı kapat. Bedeli ara sıra karıştırman gerekmesidir.
+ekmek | Yumuşak iç için unun azını pişir :: Sandviç ekmeğinde tarifteki un ve sıvının küçük bir bölümünü ocakta macun yapıp hamura kat. Bedeli bir tencere fazla bulaşık ve macunun soğumasını beklemektir.
+ekmek-saklama | Bayatlamayı baştan geciktir :: Birkaç güne yayılacak yumuşak ekmeği tangzhong ile yoğur; içi daha geç kurur. Küf riskine karşı yine gözünle kontrol et.
 `);
 
 SORU(String.raw`
@@ -1610,4 +1630,6 @@ S: Karbon bıçağım karardı, bozuldu mu?
 C: Hayır, koyu ve düzgün renk patinadır, olağandır. Turuncu-kahverengi pas görürsen hemen temizle, sonra bıçağı kurulayarak sakla.
 S: Kekimi fanlı ayarda pişirebilir miyim?
 C: Kabarması kırılgan kekte fansız ayar daha güvenlidir. Yalnızca fanın varsa dereceyi düşür, erken kontrol et ve sonucu not al.
+S: Ekmeğim ertesi gün kuruyor, ne yapabilirim?
+C: Unun küçük bir bölümünü sütle ya da suyla macun kıvamında pişirip hamura kat (tangzhong). Tutulan nem içi daha uzun süre yumuşak bırakır.
 `);
